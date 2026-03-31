@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite as below."
+title: "Characterizing LLM Scientific Concept Generation: A Multi-Dimensional Measurement Study"
+authors:
+  - family-names: Ahmadpour
+    given-names: Jalil
+    orcid: "https://orcid.org/0009-0008-4721-0271"
+type: dataset
+date-released: 2026-02-27
+url: "https://github.com/jalilahmadpour/llm-creativity-study"
+license: MIT
+keywords:
+  - large language models
+  - scientific concept generation
+  - sentence embeddings
+  - multi-dimensional characterization
+  - computational creativity
+  - text analysis

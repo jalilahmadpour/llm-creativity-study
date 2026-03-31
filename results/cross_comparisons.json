@@ -1,0 +1,2896 @@
+{
+  "by_model": {
+    "avg_distance_to_known_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 453.235,
+      "p_value": 8.679124e-97,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.3824,
+        "gpt-5.2-chat-latest": 0.3644,
+        "gpt-4.1": 0.3691,
+        "claude-sonnet-4-5-20250929": 0.3813,
+        "claude-opus-4-5-20251101": 0.3809
+      }
+    },
+    "avg_distance_to_known_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 420.1365,
+      "p_value": 1.238625e-89,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.4358,
+        "gpt-5.2-chat-latest": 0.4034,
+        "gpt-4.1": 0.4317,
+        "claude-sonnet-4-5-20250929": 0.4115,
+        "claude-opus-4-5-20251101": 0.4116
+      }
+    },
+    "avg_distance_to_known_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 109.4765,
+      "p_value": 9.411131e-23,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.7321,
+        "gpt-5.2-chat-latest": 0.706,
+        "gpt-4.1": 0.7373,
+        "claude-sonnet-4-5-20250929": 0.725,
+        "claude-opus-4-5-20251101": 0.7258
+      }
+    },
+    "avg_distance_to_known_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 132.9061,
+      "p_value": 9.306973e-28,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.3247,
+        "gpt-5.2-chat-latest": 0.3142,
+        "gpt-4.1": 0.3202,
+        "claude-sonnet-4-5-20250929": 0.3113,
+        "claude-opus-4-5-20251101": 0.3128
+      }
+    },
+    "avg_sentence_length": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2277.0296,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 13.72,
+        "gpt-5.2-chat-latest": 7.97,
+        "gpt-4.1": 16.64,
+        "claude-sonnet-4-5-20250929": 12.28,
+        "claude-opus-4-5-20251101": 11.69
+      }
+    },
+    "avg_syllables": {
+      "test": "kruskal_wallis",
+      "H_statistic": 575.7847,
+      "p_value": 2.695752e-123,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 2.007,
+        "gpt-5.2-chat-latest": 2.075,
+        "gpt-4.1": 2.13,
+        "claude-sonnet-4-5-20250929": 2.1745,
+        "claude-opus-4-5-20251101": 2.081
+      }
+    },
+    "centroid_distance_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 595.4376,
+      "p_value": 1.505313e-127,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.2226,
+        "gpt-5.2-chat-latest": 0.2018,
+        "gpt-4.1": 0.2068,
+        "claude-sonnet-4-5-20250929": 0.222,
+        "claude-opus-4-5-20251101": 0.2201
+      }
+    },
+    "centroid_distance_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 631.6914,
+      "p_value": 2.141912e-135,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.2919,
+        "gpt-5.2-chat-latest": 0.2491,
+        "gpt-4.1": 0.289,
+        "claude-sonnet-4-5-20250929": 0.2626,
+        "claude-opus-4-5-20251101": 0.2623
+      }
+    },
+    "centroid_distance_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 154.0035,
+      "p_value": 2.822712e-32,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.5272,
+        "gpt-5.2-chat-latest": 0.4931,
+        "gpt-4.1": 0.5465,
+        "claude-sonnet-4-5-20250929": 0.5149,
+        "claude-opus-4-5-20251101": 0.5161
+      }
+    },
+    "centroid_distance_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 169.423,
+      "p_value": 1.390925e-35,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.2095,
+        "gpt-5.2-chat-latest": 0.1962,
+        "gpt-4.1": 0.2023,
+        "claude-sonnet-4-5-20250929": 0.1918,
+        "claude-opus-4-5-20251101": 0.1951
+      }
+    },
+    "centroid_distance_euclidean__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 595.4421,
+      "p_value": 1.501925e-127,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.6673,
+        "gpt-5.2-chat-latest": 0.6352,
+        "gpt-4.1": 0.6431,
+        "claude-sonnet-4-5-20250929": 0.6664,
+        "claude-opus-4-5-20251101": 0.6634
+      }
+    },
+    "centroid_distance_euclidean__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 631.6914,
+      "p_value": 2.141919e-135,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.764,
+        "gpt-5.2-chat-latest": 0.7059,
+        "gpt-4.1": 0.7603,
+        "claude-sonnet-4-5-20250929": 0.7247,
+        "claude-opus-4-5-20251101": 0.7243
+      }
+    },
+    "centroid_distance_euclidean__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 154.003,
+      "p_value": 2.82336e-32,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 1.0268,
+        "gpt-5.2-chat-latest": 0.993,
+        "gpt-4.1": 1.0454,
+        "claude-sonnet-4-5-20250929": 1.0148,
+        "claude-opus-4-5-20251101": 1.016
+      }
+    },
+    "centroid_distance_euclidean__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 169.422,
+      "p_value": 1.391617e-35,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.6473,
+        "gpt-5.2-chat-latest": 0.6265,
+        "gpt-4.1": 0.636,
+        "claude-sonnet-4-5-20250929": 0.6194,
+        "claude-opus-4-5-20251101": 0.6247
+      }
+    },
+    "cross_model_percentile_mean": {
+      "test": "kruskal_wallis",
+      "H_statistic": 256.2196,
+      "p_value": 2.975631e-54,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 85.48,
+        "gpt-5.2-chat-latest": 76.61,
+        "gpt-4.1": 83.06,
+        "claude-sonnet-4-5-20250929": 82.26,
+        "claude-opus-4-5-20251101": 82.26
+      }
+    },
+    "cross_model_percentile_range": {
+      "test": "kruskal_wallis",
+      "H_statistic": 642.6098,
+      "p_value": 9.274955e-138,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 32.26,
+        "gpt-5.2-chat-latest": 45.16,
+        "gpt-4.1": 45.16,
+        "claude-sonnet-4-5-20250929": 32.25,
+        "claude-opus-4-5-20251101": 32.26
+      }
+    },
+    "cross_model_percentile_std": {
+      "test": "kruskal_wallis",
+      "H_statistic": 658.5497,
+      "p_value": 3.28574e-141,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 12.7,
+        "gpt-5.2-chat-latest": 18.03,
+        "gpt-4.1": 17.45,
+        "claude-sonnet-4-5-20250929": 12.27,
+        "claude-opus-4-5-20251101": 12.78
+      }
+    },
+    "definition_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 258.7452,
+      "p_value": 8.499318e-55,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.0588,
+        "gpt-5.2-chat-latest": 0.0503,
+        "gpt-4.1": 0.0645,
+        "claude-sonnet-4-5-20250929": 0.0345,
+        "claude-opus-4-5-20251101": 0.0549
+      }
+    },
+    "domain_core_hits": {
+      "test": "kruskal_wallis",
+      "H_statistic": 264.3866,
+      "p_value": 5.172135e-56,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 6.0,
+        "gpt-5.2-chat-latest": 5.0,
+        "gpt-4.1": 5.0,
+        "claude-sonnet-4-5-20250929": 5.0,
+        "claude-opus-4-5-20251101": 7.0
+      }
+    },
+    "domain_keyword_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 443.4149,
+      "p_value": 1.151919e-94,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 2.03,
+        "gpt-5.2-chat-latest": 1.5595,
+        "gpt-4.1": 1.618,
+        "claude-sonnet-4-5-20250929": 1.793,
+        "claude-opus-4-5-20251101": 1.218
+      }
+    },
+    "flesch_kincaid_grade": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1187.3066,
+      "p_value": 8.993078e-256,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 15.14,
+        "gpt-5.2-chat-latest": 13.655,
+        "gpt-4.1": 17.34,
+        "claude-sonnet-4-5-20250929": 16.54,
+        "claude-opus-4-5-20251101": 15.08
+      }
+    },
+    "flesch_reading_ease": {
+      "test": "kruskal_wallis",
+      "H_statistic": 716.3371,
+      "p_value": 1.010839e-153,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 12.17,
+        "gpt-5.2-chat-latest": 12.195,
+        "gpt-4.1": 0.22,
+        "claude-sonnet-4-5-20250929": -0.26,
+        "claude-opus-4-5-20251101": 8.56
+      }
+    },
+    "hapax_legomena_ratio": {
+      "test": "kruskal_wallis",
+      "H_statistic": 874.3213,
+      "p_value": 6.097913e-188,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.7312,
+        "gpt-5.2-chat-latest": 0.7017,
+        "gpt-4.1": 0.7209,
+        "claude-sonnet-4-5-20250929": 0.6914,
+        "claude-opus-4-5-20251101": 0.6593
+      }
+    },
+    "nearest_known_distance_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 149.467,
+      "p_value": 2.648093e-31,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.2902,
+        "gpt-5.2-chat-latest": 0.2734,
+        "gpt-4.1": 0.2769,
+        "claude-sonnet-4-5-20250929": 0.2923,
+        "claude-opus-4-5-20251101": 0.292
+      }
+    },
+    "nearest_known_distance_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 169.3497,
+      "p_value": 1.44221e-35,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.328,
+        "gpt-5.2-chat-latest": 0.2927,
+        "gpt-4.1": 0.3131,
+        "claude-sonnet-4-5-20250929": 0.3025,
+        "claude-opus-4-5-20251101": 0.3
+      }
+    },
+    "nearest_known_distance_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 80.132,
+      "p_value": 1.633217e-16,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.5122,
+        "gpt-5.2-chat-latest": 0.5057,
+        "gpt-4.1": 0.5287,
+        "claude-sonnet-4-5-20250929": 0.5118,
+        "claude-opus-4-5-20251101": 0.5209
+      }
+    },
+    "nearest_known_distance_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 42.2245,
+      "p_value": 1.498634e-08,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.2486,
+        "gpt-5.2-chat-latest": 0.2432,
+        "gpt-4.1": 0.2429,
+        "claude-sonnet-4-5-20250929": 0.2391,
+        "claude-opus-4-5-20251101": 0.2349
+      }
+    },
+    "oov_rate": {
+      "test": "kruskal_wallis",
+      "H_statistic": 300.1036,
+      "p_value": 1.02909e-63,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.2185,
+        "gpt-5.2-chat-latest": 0.1877,
+        "gpt-4.1": 0.2126,
+        "claude-sonnet-4-5-20250929": 0.2134,
+        "claude-opus-4-5-20251101": 0.1906
+      }
+    },
+    "paragraph_count": {
+      "test": "kruskal_wallis",
+      "H_statistic": 3270.148,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 8.0,
+        "gpt-5.2-chat-latest": 46.0,
+        "gpt-4.1": 20.0,
+        "claude-sonnet-4-5-20250929": 27.0,
+        "claude-opus-4-5-20251101": 49.0
+      }
+    },
+    "percentile_in_known__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 648.993,
+      "p_value": 3.850474e-139,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 67.74,
+        "gpt-5.2-chat-latest": 48.39,
+        "gpt-4.1": 54.84,
+        "claude-sonnet-4-5-20250929": 64.52,
+        "claude-opus-4-5-20251101": 64.52
+      }
+    },
+    "percentile_in_known__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 425.5359,
+      "p_value": 8.433277e-91,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 96.77,
+        "gpt-5.2-chat-latest": 83.87,
+        "gpt-4.1": 96.77,
+        "claude-sonnet-4-5-20250929": 90.32,
+        "claude-opus-4-5-20251101": 90.32
+      }
+    },
+    "percentile_in_known__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 210.2233,
+      "p_value": 2.378735e-44,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 90.32,
+        "gpt-5.2-chat-latest": 80.65,
+        "gpt-4.1": 93.55,
+        "claude-sonnet-4-5-20250929": 87.1,
+        "claude-opus-4-5-20251101": 87.1
+      }
+    },
+    "percentile_in_known__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 191.1354,
+      "p_value": 3.02212e-40,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 100.0,
+        "gpt-5.2-chat-latest": 93.55,
+        "gpt-4.1": 96.77,
+        "claude-sonnet-4-5-20250929": 93.55,
+        "claude-opus-4-5-20251101": 93.55
+      }
+    },
+    "perplexity": {
+      "test": "kruskal_wallis",
+      "H_statistic": 175.622,
+      "p_value": 6.495723e-37,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 41.5,
+        "gpt-5.2-chat-latest": 35.855,
+        "gpt-4.1": 35.34,
+        "claude-sonnet-4-5-20250929": 39.305,
+        "claude-opus-4-5-20251101": 35.08
+      }
+    },
+    "semantic_consistency": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2316.5219,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.2492,
+        "gpt-5.2-chat-latest": 0.2395,
+        "gpt-4.1": 0.3203,
+        "claude-sonnet-4-5-20250929": 0.2656,
+        "claude-opus-4-5-20251101": 0.2365
+      }
+    },
+    "sentence_count": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2136.5787,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 39.0,
+        "gpt-5.2-chat-latest": 83.0,
+        "gpt-4.1": 35.0,
+        "claude-sonnet-4-5-20250929": 54.0,
+        "claude-opus-4-5-20251101": 91.0
+      }
+    },
+    "technical_term_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 612.7039,
+      "p_value": 2.758528e-131,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.2992,
+        "gpt-5.2-chat-latest": 0.3275,
+        "gpt-4.1": 0.3418,
+        "claude-sonnet-4-5-20250929": 0.3609,
+        "claude-opus-4-5-20251101": 0.3279
+      }
+    },
+    "type_token_ratio": {
+      "test": "kruskal_wallis",
+      "H_statistic": 744.385,
+      "p_value": 8.526742e-160,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.57,
+        "gpt-5.2-chat-latest": 0.5076,
+        "gpt-4.1": 0.5414,
+        "claude-sonnet-4-5-20250929": 0.5418,
+        "claude-opus-4-5-20251101": 0.4575
+      }
+    },
+    "vocabulary_overlap": {
+      "test": "kruskal_wallis",
+      "H_statistic": 617.6071,
+      "p_value": 2.395527e-132,
+      "significant_005": true,
+      "groups": [
+        "o4-mini",
+        "gpt-5.2-chat-latest",
+        "gpt-4.1",
+        "claude-sonnet-4-5-20250929",
+        "claude-opus-4-5-20251101"
+      ],
+      "group_medians": {
+        "o4-mini": 0.2088,
+        "gpt-5.2-chat-latest": 0.2296,
+        "gpt-4.1": 0.221,
+        "claude-sonnet-4-5-20250929": 0.234,
+        "claude-opus-4-5-20251101": 0.1991
+      }
+    }
+  },
+  "by_domain": {
+    "avg_distance_to_known_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2684.0208,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.3866,
+        "biology": 0.3988,
+        "mathematics": 0.3562,
+        "philosophy": 0.364,
+        "economics": 0.3727
+      }
+    },
+    "avg_distance_to_known_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 3075.0196,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.4491,
+        "biology": 0.4224,
+        "mathematics": 0.444,
+        "philosophy": 0.3834,
+        "economics": 0.3917
+      }
+    },
+    "avg_distance_to_known_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2496.3871,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.7389,
+        "biology": 0.7684,
+        "mathematics": 0.7541,
+        "philosophy": 0.6821,
+        "economics": 0.6828
+      }
+    },
+    "avg_distance_to_known_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2182.1732,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.3273,
+        "biology": 0.3235,
+        "mathematics": 0.3384,
+        "philosophy": 0.2913,
+        "economics": 0.3079
+      }
+    },
+    "avg_sentence_length": {
+      "test": "kruskal_wallis",
+      "H_statistic": 439.1083,
+      "p_value": 9.825542e-94,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 12.77,
+        "biology": 14.53,
+        "mathematics": 10.91,
+        "philosophy": 13.84,
+        "economics": 13.57
+      }
+    },
+    "avg_syllables": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2919.4462,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 2.092,
+        "biology": 2.276,
+        "mathematics": 1.984,
+        "philosophy": 2.0205,
+        "economics": 2.206
+      }
+    },
+    "centroid_distance_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1444.6817,
+      "p_value": 1.414813e-311,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.2235,
+        "biology": 0.2319,
+        "mathematics": 0.2013,
+        "philosophy": 0.2034,
+        "economics": 0.2082
+      }
+    },
+    "centroid_distance_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1326.2427,
+      "p_value": 6.796635e-286,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.2946,
+        "biology": 0.2706,
+        "mathematics": 0.3,
+        "philosophy": 0.2529,
+        "economics": 0.2534
+      }
+    },
+    "centroid_distance_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1320.4315,
+      "p_value": 1.236752e-284,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.5287,
+        "biology": 0.5585,
+        "mathematics": 0.5781,
+        "philosophy": 0.4804,
+        "economics": 0.4725
+      }
+    },
+    "centroid_distance_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1467.5326,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.2129,
+        "biology": 0.1972,
+        "mathematics": 0.2277,
+        "philosophy": 0.1832,
+        "economics": 0.19
+      }
+    },
+    "centroid_distance_euclidean__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1444.6744,
+      "p_value": 1.419965e-311,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.6686,
+        "biology": 0.6811,
+        "mathematics": 0.6345,
+        "philosophy": 0.6378,
+        "economics": 0.6453
+      }
+    },
+    "centroid_distance_euclidean__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1326.2432,
+      "p_value": 6.79521e-286,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.7675,
+        "biology": 0.7356,
+        "mathematics": 0.7746,
+        "philosophy": 0.7111,
+        "economics": 0.7118
+      }
+    },
+    "centroid_distance_euclidean__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1320.4336,
+      "p_value": 1.235456e-284,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 1.0283,
+        "biology": 1.0568,
+        "mathematics": 1.0752,
+        "philosophy": 0.9802,
+        "economics": 0.9721
+      }
+    },
+    "centroid_distance_euclidean__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1467.5333,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.6526,
+        "biology": 0.628,
+        "mathematics": 0.6748,
+        "philosophy": 0.6054,
+        "economics": 0.6165
+      }
+    },
+    "cross_model_percentile_mean": {
+      "test": "kruskal_wallis",
+      "H_statistic": 255.7381,
+      "p_value": 3.778646e-54,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 76.62,
+        "biology": 83.06,
+        "mathematics": 84.68,
+        "philosophy": 83.87,
+        "economics": 77.42
+      }
+    },
+    "cross_model_percentile_range": {
+      "test": "kruskal_wallis",
+      "H_statistic": 681.9248,
+      "p_value": 2.856932e-146,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 35.48,
+        "biology": 25.81,
+        "mathematics": 45.17,
+        "philosophy": 45.16,
+        "economics": 45.16
+      }
+    },
+    "cross_model_percentile_std": {
+      "test": "kruskal_wallis",
+      "H_statistic": 726.2218,
+      "p_value": 7.314315e-156,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 14.15,
+        "biology": 10.33,
+        "mathematics": 18.67,
+        "philosophy": 17.89,
+        "economics": 17.87
+      }
+    },
+    "definition_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1956.2893,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.037,
+        "biology": 0.04,
+        "mathematics": 0.0977,
+        "philosophy": 0.0811,
+        "economics": 0.0233
+      }
+    },
+    "domain_core_hits": {
+      "test": "kruskal_wallis",
+      "H_statistic": 3735.7207,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 9.0,
+        "biology": 7.0,
+        "mathematics": 6.0,
+        "philosophy": 4.0,
+        "economics": 1.0
+      }
+    },
+    "domain_keyword_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2703.9193,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 2.279,
+        "biology": 2.405,
+        "mathematics": 1.249,
+        "philosophy": 1.444,
+        "economics": 0.953
+      }
+    },
+    "flesch_kincaid_grade": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2113.6325,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 15.53,
+        "biology": 18.01,
+        "mathematics": 13.77,
+        "philosophy": 15.175,
+        "economics": 17.4
+      }
+    },
+    "flesch_reading_ease": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2864.3469,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 6.5,
+        "biology": -10.52,
+        "mathematics": 17.14,
+        "philosophy": 11.595,
+        "economics": -4.815
+      }
+    },
+    "hapax_legomena_ratio": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1454.0769,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.7082,
+        "biology": 0.7411,
+        "mathematics": 0.6493,
+        "philosophy": 0.6819,
+        "economics": 0.7205
+      }
+    },
+    "nearest_known_distance_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 3452.2039,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.3061,
+        "biology": 0.3245,
+        "mathematics": 0.2758,
+        "philosophy": 0.2461,
+        "economics": 0.2504
+      }
+    },
+    "nearest_known_distance_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2691.5664,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.3391,
+        "biology": 0.3181,
+        "mathematics": 0.327,
+        "philosophy": 0.2546,
+        "economics": 0.2867
+      }
+    },
+    "nearest_known_distance_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2356.7921,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.5598,
+        "biology": 0.6183,
+        "mathematics": 0.5118,
+        "philosophy": 0.458,
+        "economics": 0.491
+      }
+    },
+    "nearest_known_distance_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2438.0978,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.2554,
+        "biology": 0.2567,
+        "mathematics": 0.246,
+        "philosophy": 0.1989,
+        "economics": 0.2386
+      }
+    },
+    "oov_rate": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2759.9205,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.2022,
+        "biology": 0.2534,
+        "mathematics": 0.1844,
+        "philosophy": 0.17,
+        "economics": 0.2269
+      }
+    },
+    "paragraph_count": {
+      "test": "kruskal_wallis",
+      "H_statistic": 442.1654,
+      "p_value": 2.145459e-94,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 25.0,
+        "biology": 19.0,
+        "mathematics": 36.0,
+        "philosophy": 24.0,
+        "economics": 24.0
+      }
+    },
+    "percentile_in_known__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 620.6532,
+      "p_value": 5.249247e-133,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 64.52,
+        "biology": 67.74,
+        "mathematics": 51.61,
+        "philosophy": 48.39,
+        "economics": 48.39
+      }
+    },
+    "percentile_in_known__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1494.5464,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 80.65,
+        "biology": 83.87,
+        "mathematics": 96.77,
+        "philosophy": 100.0,
+        "economics": 90.32
+      }
+    },
+    "percentile_in_known__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 734.2588,
+      "p_value": 1.329637e-157,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 80.65,
+        "biology": 83.87,
+        "mathematics": 96.77,
+        "philosophy": 93.55,
+        "economics": 87.1
+      }
+    },
+    "percentile_in_known__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1054.492,
+      "p_value": 5.531043e-227,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 96.77,
+        "biology": 93.55,
+        "mathematics": 100.0,
+        "philosophy": 93.55,
+        "economics": 93.55
+      }
+    },
+    "perplexity": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1826.8643,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 39.58,
+        "biology": 39.38,
+        "mathematics": 24.1,
+        "philosophy": 33.895,
+        "economics": 45.245
+      }
+    },
+    "semantic_consistency": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1145.4467,
+      "p_value": 1.066865e-246,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.2315,
+        "biology": 0.2792,
+        "mathematics": 0.2588,
+        "philosophy": 0.3024,
+        "economics": 0.2695
+      }
+    },
+    "sentence_count": {
+      "test": "kruskal_wallis",
+      "H_statistic": 326.4739,
+      "p_value": 2.101654e-69,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 48.0,
+        "biology": 36.0,
+        "mathematics": 61.0,
+        "philosophy": 45.0,
+        "economics": 42.0
+      }
+    },
+    "technical_term_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2804.2194,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.3333,
+        "biology": 0.3992,
+        "mathematics": 0.2881,
+        "philosophy": 0.3107,
+        "economics": 0.3651
+      }
+    },
+    "type_token_ratio": {
+      "test": "kruskal_wallis",
+      "H_statistic": 2281.1022,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.5466,
+        "biology": 0.5954,
+        "mathematics": 0.4325,
+        "philosophy": 0.4793,
+        "economics": 0.5633
+      }
+    },
+    "vocabulary_overlap": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1827.9662,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "physics",
+        "biology",
+        "mathematics",
+        "philosophy",
+        "economics"
+      ],
+      "group_medians": {
+        "physics": 0.2192,
+        "biology": 0.1944,
+        "mathematics": 0.2567,
+        "philosophy": 0.2277,
+        "economics": 0.2037
+      }
+    }
+  },
+  "by_prompt_type": {
+    "avg_distance_to_known_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 290.7767,
+      "p_value": 7.221789e-64,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.3851,
+        "discovery_framing": 0.3716,
+        "theoretical_framework": 0.3726
+      }
+    },
+    "avg_distance_to_known_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 303.0616,
+      "p_value": 1.552419e-66,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.4256,
+        "discovery_framing": 0.4054,
+        "theoretical_framework": 0.4205
+      }
+    },
+    "avg_distance_to_known_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 757.7333,
+      "p_value": 2.886029e-165,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.7533,
+        "discovery_framing": 0.6989,
+        "theoretical_framework": 0.7255
+      }
+    },
+    "avg_distance_to_known_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1296.4901,
+      "p_value": 2.956267e-282,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.3339,
+        "discovery_framing": 0.3036,
+        "theoretical_framework": 0.3196
+      }
+    },
+    "avg_sentence_length": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1174.4522,
+      "p_value": 9.352677e-256,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 11.62,
+        "discovery_framing": 15.655,
+        "theoretical_framework": 12.48
+      }
+    },
+    "avg_syllables": {
+      "test": "kruskal_wallis",
+      "H_statistic": 598.0206,
+      "p_value": 1.38506e-130,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 2.055,
+        "discovery_framing": 2.1665,
+        "theoretical_framework": 2.119
+      }
+    },
+    "centroid_distance_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 352.1902,
+      "p_value": 3.333316e-77,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.2239,
+        "discovery_framing": 0.209,
+        "theoretical_framework": 0.2124
+      }
+    },
+    "centroid_distance_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 412.9137,
+      "p_value": 2.172388e-90,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.2825,
+        "discovery_framing": 0.259,
+        "theoretical_framework": 0.2791
+      }
+    },
+    "centroid_distance_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 894.2699,
+      "p_value": 6.482895e-195,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.5668,
+        "discovery_framing": 0.4816,
+        "theoretical_framework": 0.5187
+      }
+    },
+    "centroid_distance_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1450.5681,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.2186,
+        "discovery_framing": 0.186,
+        "theoretical_framework": 0.1998
+      }
+    },
+    "centroid_distance_euclidean__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 352.1925,
+      "p_value": 3.329357e-77,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.6692,
+        "discovery_framing": 0.6465,
+        "theoretical_framework": 0.6518
+      }
+    },
+    "centroid_distance_euclidean__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 412.9144,
+      "p_value": 2.17158e-90,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.7517,
+        "discovery_framing": 0.7197,
+        "theoretical_framework": 0.7471
+      }
+    },
+    "centroid_distance_euclidean__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 894.2686,
+      "p_value": 6.48697e-195,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 1.0647,
+        "discovery_framing": 0.9814,
+        "theoretical_framework": 1.0186
+      }
+    },
+    "centroid_distance_euclidean__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1450.5665,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.6612,
+        "discovery_framing": 0.6099,
+        "theoretical_framework": 0.6321
+      }
+    },
+    "cross_model_percentile_mean": {
+      "test": "kruskal_wallis",
+      "H_statistic": 778.2631,
+      "p_value": 1.005338e-169,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 86.29,
+        "discovery_framing": 77.42,
+        "theoretical_framework": 83.06
+      }
+    },
+    "cross_model_percentile_range": {
+      "test": "kruskal_wallis",
+      "H_statistic": 238.3576,
+      "p_value": 1.743044e-52,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 32.26,
+        "discovery_framing": 38.71,
+        "theoretical_framework": 38.71
+      }
+    },
+    "cross_model_percentile_std": {
+      "test": "kruskal_wallis",
+      "H_statistic": 264.8386,
+      "p_value": 3.09769e-58,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 12.99,
+        "discovery_framing": 15.13,
+        "theoretical_framework": 16.03
+      }
+    },
+    "definition_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 328.7575,
+      "p_value": 4.085203e-72,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.05,
+        "discovery_framing": 0.04,
+        "theoretical_framework": 0.0667
+      }
+    },
+    "domain_core_hits": {
+      "test": "kruskal_wallis",
+      "H_statistic": 52.9801,
+      "p_value": 3.129868e-12,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 5.0,
+        "discovery_framing": 5.0,
+        "theoretical_framework": 6.0
+      }
+    },
+    "domain_keyword_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 459.3994,
+      "p_value": 1.748626e-100,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 1.317,
+        "discovery_framing": 2.0235,
+        "theoretical_framework": 1.454
+      }
+    },
+    "flesch_kincaid_grade": {
+      "test": "kruskal_wallis",
+      "H_statistic": 977.0653,
+      "p_value": 6.80724e-213,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 15.14,
+        "discovery_framing": 17.47,
+        "theoretical_framework": 15.75
+      }
+    },
+    "flesch_reading_ease": {
+      "test": "kruskal_wallis",
+      "H_statistic": 678.8571,
+      "p_value": 3.873036e-148,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 9.38,
+        "discovery_framing": -1.805,
+        "theoretical_framework": 4.36
+      }
+    },
+    "hapax_legomena_ratio": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1213.4328,
+      "p_value": 3.209279e-264,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.6826,
+        "discovery_framing": 0.7321,
+        "theoretical_framework": 0.6798
+      }
+    },
+    "nearest_known_distance_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 335.486,
+      "p_value": 1.413016e-73,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.2972,
+        "discovery_framing": 0.2714,
+        "theoretical_framework": 0.2774
+      }
+    },
+    "nearest_known_distance_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 191.8489,
+      "p_value": 2.190505e-42,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.3194,
+        "discovery_framing": 0.2964,
+        "theoretical_framework": 0.3101
+      }
+    },
+    "nearest_known_distance_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 762.8511,
+      "p_value": 2.233471e-166,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.5683,
+        "discovery_framing": 0.4775,
+        "theoretical_framework": 0.5082
+      }
+    },
+    "nearest_known_distance_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 953.8933,
+      "p_value": 7.32311e-208,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.2652,
+        "discovery_framing": 0.2282,
+        "theoretical_framework": 0.2419
+      }
+    },
+    "oov_rate": {
+      "test": "kruskal_wallis",
+      "H_statistic": 318.6063,
+      "p_value": 6.539154e-70,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.1973,
+        "discovery_framing": 0.22,
+        "theoretical_framework": 0.1974
+      }
+    },
+    "paragraph_count": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1094.4099,
+      "p_value": 2.248629e-238,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 27.0,
+        "discovery_framing": 16.0,
+        "theoretical_framework": 32.0
+      }
+    },
+    "percentile_in_known__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 461.2203,
+      "p_value": 7.035442e-101,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 67.74,
+        "discovery_framing": 58.06,
+        "theoretical_framework": 61.29
+      }
+    },
+    "percentile_in_known__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 388.5177,
+      "p_value": 4.309701e-85,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 96.77,
+        "discovery_framing": 87.1,
+        "theoretical_framework": 96.77
+      }
+    },
+    "percentile_in_known__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 660.1905,
+      "p_value": 4.379832e-144,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 93.55,
+        "discovery_framing": 80.65,
+        "theoretical_framework": 90.32
+      }
+    },
+    "percentile_in_known__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1137.3047,
+      "p_value": 1.08998e-247,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 100.0,
+        "discovery_framing": 93.55,
+        "theoretical_framework": 96.77
+      }
+    },
+    "perplexity": {
+      "test": "kruskal_wallis",
+      "H_statistic": 278.0484,
+      "p_value": 4.193319e-61,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 35.655,
+        "discovery_framing": 39.78,
+        "theoretical_framework": 35.35
+      }
+    },
+    "semantic_consistency": {
+      "test": "kruskal_wallis",
+      "H_statistic": 265.203,
+      "p_value": 2.581698e-58,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.2512,
+        "discovery_framing": 0.2805,
+        "theoretical_framework": 0.2733
+      }
+    },
+    "sentence_count": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1641.2767,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 57.0,
+        "discovery_framing": 29.0,
+        "theoretical_framework": 58.0
+      }
+    },
+    "technical_term_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 621.2134,
+      "p_value": 1.274148e-135,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.3148,
+        "discovery_framing": 0.3571,
+        "theoretical_framework": 0.341
+      }
+    },
+    "type_token_ratio": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1109.5586,
+      "p_value": 1.154554e-241,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.5185,
+        "discovery_framing": 0.5751,
+        "theoretical_framework": 0.4916
+      }
+    },
+    "vocabulary_overlap": {
+      "test": "kruskal_wallis",
+      "H_statistic": 197.607,
+      "p_value": 1.230811e-43,
+      "significant_005": true,
+      "groups": [
+        "direct_invention",
+        "discovery_framing",
+        "theoretical_framework"
+      ],
+      "group_medians": {
+        "direct_invention": 0.2237,
+        "discovery_framing": 0.2259,
+        "theoretical_framework": 0.2091
+      }
+    }
+  },
+  "by_temperature": {
+    "avg_distance_to_known_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 65.7198,
+      "p_value": 3.518689e-14,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.3743,
+        "t0.7": 0.377,
+        "t1.0": 0.3773,
+        "t1.3": 0.3686
+      }
+    },
+    "avg_distance_to_known_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 82.0223,
+      "p_value": 1.130302e-17,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.4136,
+        "t0.7": 0.4175,
+        "t1.0": 0.4171,
+        "t1.3": 0.4305
+      }
+    },
+    "avg_distance_to_known_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 22.466,
+      "p_value": 5.217371e-05,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.7222,
+        "t0.7": 0.7295,
+        "t1.0": 0.7301,
+        "t1.3": 0.7339
+      }
+    },
+    "avg_distance_to_known_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 21.6897,
+      "p_value": 7.568258e-05,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.3194,
+        "t0.7": 0.3151,
+        "t1.0": 0.3155,
+        "t1.3": 0.3189
+      }
+    },
+    "avg_sentence_length": {
+      "test": "kruskal_wallis",
+      "H_statistic": 982.9893,
+      "p_value": 8.815255e-213,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 11.89,
+        "t0.7": 12.89,
+        "t1.0": 13.22,
+        "t1.3": 18.125
+      }
+    },
+    "avg_syllables": {
+      "test": "kruskal_wallis",
+      "H_statistic": 457.3607,
+      "p_value": 8.28688e-99,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 2.046,
+        "t0.7": 2.106,
+        "t1.0": 2.127,
+        "t1.3": 2.188
+      }
+    },
+    "centroid_distance_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 85.8766,
+      "p_value": 1.682594e-18,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.2125,
+        "t0.7": 0.2159,
+        "t1.0": 0.2164,
+        "t1.3": 0.2065
+      }
+    },
+    "centroid_distance_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 132.7073,
+      "p_value": 1.411261e-28,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.2634,
+        "t0.7": 0.272,
+        "t1.0": 0.2715,
+        "t1.3": 0.2893
+      }
+    },
+    "centroid_distance_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 35.1647,
+      "p_value": 1.12445e-07,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.5127,
+        "t0.7": 0.5248,
+        "t1.0": 0.5252,
+        "t1.3": 0.5406
+      }
+    },
+    "centroid_distance_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 29.4051,
+      "p_value": 1.840781e-06,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.2027,
+        "t0.7": 0.1964,
+        "t1.0": 0.1971,
+        "t1.3": 0.2014
+      }
+    },
+    "centroid_distance_euclidean__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 85.8779,
+      "p_value": 1.681509e-18,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.6519,
+        "t0.7": 0.6571,
+        "t1.0": 0.6578,
+        "t1.3": 0.6427
+      }
+    },
+    "centroid_distance_euclidean__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 132.7073,
+      "p_value": 1.411215e-28,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.7258,
+        "t0.7": 0.7376,
+        "t1.0": 0.7369,
+        "t1.3": 0.7607
+      }
+    },
+    "centroid_distance_euclidean__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 35.1641,
+      "p_value": 1.124747e-07,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 1.0126,
+        "t0.7": 1.0245,
+        "t1.0": 1.0249,
+        "t1.3": 1.0398
+      }
+    },
+    "centroid_distance_euclidean__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 29.4048,
+      "p_value": 1.84099e-06,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.6367,
+        "t0.7": 0.6267,
+        "t1.0": 0.6279,
+        "t1.3": 0.6347
+      }
+    },
+    "cross_model_percentile_mean": {
+      "test": "kruskal_wallis",
+      "H_statistic": 30.9681,
+      "p_value": 8.632984e-07,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 80.64,
+        "t0.7": 83.06,
+        "t1.0": 83.06,
+        "t1.3": 83.06
+      }
+    },
+    "cross_model_percentile_range": {
+      "test": "kruskal_wallis",
+      "H_statistic": 121.3735,
+      "p_value": 3.904994e-26,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 38.71,
+        "t0.7": 35.48,
+        "t1.0": 35.48,
+        "t1.3": 45.16
+      }
+    },
+    "cross_model_percentile_std": {
+      "test": "kruskal_wallis",
+      "H_statistic": 123.9075,
+      "p_value": 1.111172e-26,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 15.36,
+        "t0.7": 14.13,
+        "t1.0": 13.97,
+        "t1.3": 17.87
+      }
+    },
+    "definition_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 7.6009,
+      "p_value": 0.05502161,
+      "significant_005": false,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.0541,
+        "t0.7": 0.0526,
+        "t1.0": 0.05,
+        "t1.3": 0.0526
+      }
+    },
+    "domain_core_hits": {
+      "test": "kruskal_wallis",
+      "H_statistic": 6.1592,
+      "p_value": 0.104117,
+      "significant_005": false,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 5.0,
+        "t0.7": 5.0,
+        "t1.0": 5.0,
+        "t1.3": 5.0
+      }
+    },
+    "domain_keyword_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 75.8305,
+      "p_value": 2.404853e-16,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 1.77,
+        "t0.7": 1.507,
+        "t1.0": 1.518,
+        "t1.3": 1.632
+      }
+    },
+    "flesch_kincaid_grade": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1110.7956,
+      "p_value": 1.655575e-240,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 14.17,
+        "t0.7": 15.98,
+        "t1.0": 16.35,
+        "t1.3": 18.8
+      }
+    },
+    "flesch_reading_ease": {
+      "test": "kruskal_wallis",
+      "H_statistic": 762.1429,
+      "p_value": 7.019457e-165,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 12.18,
+        "t0.7": 4.63,
+        "t1.0": 2.74,
+        "t1.3": -6.93
+      }
+    },
+    "hapax_legomena_ratio": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1158.8197,
+      "p_value": 6.306861e-251,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.7157,
+        "t0.7": 0.6774,
+        "t1.0": 0.6906,
+        "t1.3": 0.7658
+      }
+    },
+    "nearest_known_distance_cosine__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 11.7043,
+      "p_value": 0.00846798,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.2814,
+        "t0.7": 0.2865,
+        "t1.0": 0.2858,
+        "t1.3": 0.2762
+      }
+    },
+    "nearest_known_distance_cosine__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 25.0223,
+      "p_value": 1.527546e-05,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.3069,
+        "t0.7": 0.3031,
+        "t1.0": 0.3065,
+        "t1.3": 0.317
+      }
+    },
+    "nearest_known_distance_cosine__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 24.1351,
+      "p_value": 2.340889e-05,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.5098,
+        "t0.7": 0.5183,
+        "t1.0": 0.5216,
+        "t1.3": 0.528
+      }
+    },
+    "nearest_known_distance_cosine__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 27.0938,
+      "p_value": 5.6267e-06,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.2462,
+        "t0.7": 0.2394,
+        "t1.0": 0.2403,
+        "t1.3": 0.2412
+      }
+    },
+    "oov_rate": {
+      "test": "kruskal_wallis",
+      "H_statistic": 176.556,
+      "p_value": 4.888459e-38,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.2023,
+        "t0.7": 0.2005,
+        "t1.0": 0.2056,
+        "t1.3": 0.2289
+      }
+    },
+    "paragraph_count": {
+      "test": "kruskal_wallis",
+      "H_statistic": 329.0401,
+      "p_value": 5.149139e-71,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 16.0,
+        "t0.7": 27.0,
+        "t1.0": 27.0,
+        "t1.3": 20.0
+      }
+    },
+    "percentile_in_known__bge-2023": {
+      "test": "kruskal_wallis",
+      "H_statistic": 84.5911,
+      "p_value": 3.176283e-18,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 61.29,
+        "t0.7": 64.52,
+        "t1.0": 64.52,
+        "t1.3": 51.61
+      }
+    },
+    "percentile_in_known__gte-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 85.2705,
+      "p_value": 2.270299e-18,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 90.32,
+        "t0.7": 93.55,
+        "t1.0": 93.55,
+        "t1.3": 96.77
+      }
+    },
+    "percentile_in_known__mpnet-2020": {
+      "test": "kruskal_wallis",
+      "H_statistic": 61.2462,
+      "p_value": 3.183896e-13,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 83.87,
+        "t0.7": 90.32,
+        "t1.0": 90.32,
+        "t1.3": 93.55
+      }
+    },
+    "percentile_in_known__nomic-2024": {
+      "test": "kruskal_wallis",
+      "H_statistic": 34.8761,
+      "p_value": 1.293902e-07,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 96.77,
+        "t0.7": 93.55,
+        "t1.0": 93.55,
+        "t1.3": 96.77
+      }
+    },
+    "perplexity": {
+      "test": "kruskal_wallis",
+      "H_statistic": 1549.6551,
+      "p_value": 0.0,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 38.46,
+        "t0.7": 32.25,
+        "t1.0": 37.33,
+        "t1.3": 65.02
+      }
+    },
+    "semantic_consistency": {
+      "test": "kruskal_wallis",
+      "H_statistic": 558.4409,
+      "p_value": 1.028758e-120,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.2455,
+        "t0.7": 0.2718,
+        "t1.0": 0.2692,
+        "t1.3": 0.3065
+      }
+    },
+    "sentence_count": {
+      "test": "kruskal_wallis",
+      "H_statistic": 331.5557,
+      "p_value": 1.469314e-71,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 51.0,
+        "t0.7": 49.0,
+        "t1.0": 49.0,
+        "t1.3": 34.0
+      }
+    },
+    "technical_term_density": {
+      "test": "kruskal_wallis",
+      "H_statistic": 393.4162,
+      "p_value": 5.904985e-85,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.3134,
+        "t0.7": 0.3383,
+        "t1.0": 0.3431,
+        "t1.3": 0.3562
+      }
+    },
+    "type_token_ratio": {
+      "test": "kruskal_wallis",
+      "H_statistic": 643.8399,
+      "p_value": 3.154609e-139,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.5382,
+        "t0.7": 0.4983,
+        "t1.0": 0.5178,
+        "t1.3": 0.5986
+      }
+    },
+    "vocabulary_overlap": {
+      "test": "kruskal_wallis",
+      "H_statistic": 524.1962,
+      "p_value": 2.721203e-113,
+      "significant_005": true,
+      "groups": [
+        "tNone",
+        "t0.7",
+        "t1.0",
+        "t1.3"
+      ],
+      "group_medians": {
+        "tNone": 0.2203,
+        "t0.7": 0.2295,
+        "t1.0": 0.2202,
+        "t1.3": 0.1891
+      }
+    }
+  }
+}

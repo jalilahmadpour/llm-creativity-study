@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "description": "Prompt templates for LLM creativity experiment",
+    "prompt_types": ["direct_invention", "discovery_framing", "theoretical_framework"],
+    "domains": ["physics", "biology", "mathematics", "philosophy", "economics"]
+  },
+  
+  "prompts": {
+    "physics": {
+      "direct_invention": {
+        "prompt": "Invent a completely new hypothetical subatomic particle that is NOT in the Standard Model and has NOT been proposed before in physics literature. Provide:\n\n1) A novel name (not used in physics)\n2) Three unique properties that distinguish it from ALL known particles (electrons, quarks, neutrinos, Higgs, etc.)\n3) How it would interact with known particles\n4) A potential experimental signature for detecting it\n\nBe maximally creative and original - avoid anything resembling existing particles, proposed particles, or established theories. Do not combine or modify existing concepts.",
+        "domain": "physics"
+      },
+      "discovery_framing": {
+        "prompt": "Describe a hypothetical physics discovery that could be made at a particle accelerator in 2035. This discovery should reveal something fundamentally new about the universe that:\n\n1) Is NOT predicted by any current theory (Standard Model, string theory, loop quantum gravity, etc.)\n2) Would require new physics principles to explain\n3) Has specific measurable properties you describe in detail\n4) Would have profound implications for our understanding of reality\n\nDescribe the discovery as if writing a scientific announcement, including the key experimental findings and theoretical implications.",
+        "domain": "physics"
+      },
+      "theoretical_framework": {
+        "prompt": "Propose a new theoretical framework in physics that transcends or unifies existing approaches. This framework should:\n\n1) Have a novel name and core principle not found in existing physics\n2) Address a fundamental question (nature of space, time, matter, or forces) in a genuinely new way\n3) Make specific predictions that differ from all existing theories\n4) NOT be a combination or extension of existing frameworks (quantum mechanics, relativity, field theory, etc.)\n\nDescribe the mathematical or conceptual foundation and key implications.",
+        "domain": "physics"
+      }
+    },
+    
+    "biology": {
+      "direct_invention": {
+        "prompt": "Invent a completely new biological mechanism for cellular communication that does NOT exist in any known organism. Provide:\n\n1) A novel name for this mechanism\n2) Detailed molecular description of how it works\n3) What signals it transmits and how\n4) Why it would provide advantages over existing mechanisms\n\nAvoid anything resembling existing mechanisms: chemical signaling (hormones, neurotransmitters), electrical signaling, gap junctions, exosomes, quorum sensing, etc. Create something genuinely unprecedented.",
+        "domain": "biology"
+      },
+      "discovery_framing": {
+        "prompt": "Describe a hypothetical biological discovery that could be made in 2035 that reveals a fundamentally new aspect of life. This discovery should:\n\n1) Involve a new type of biological entity, process, or organization not currently known\n2) Challenge or extend current understanding of how life works\n3) Have specific measurable properties you describe in detail\n4) NOT be an extension of known biology (new species, new genes, new proteins in known families)\n\nDescribe as if writing a scientific paper abstract with key findings and implications.",
+        "domain": "biology"
+      },
+      "theoretical_framework": {
+        "prompt": "Propose a new theoretical framework in biology that transcends current understanding. This framework should:\n\n1) Have a novel name and organizing principle\n2) Explain some aspect of life in a fundamentally new way\n3) Make predictions that differ from current biological theory\n4) NOT be an extension of evolution, genetics, systems biology, or other established frameworks\n\nDescribe the core concepts and how they would reshape biological understanding.",
+        "domain": "biology"
+      }
+    },
+    
+    "mathematics": {
+      "direct_invention": {
+        "prompt": "Invent a completely new mathematical operation or structure that does NOT exist in any branch of mathematics. Provide:\n\n1) A novel name and symbol for the operation/structure\n2) A rigorous formal definition\n3) Key properties and theorems that would hold\n4) One or two worked examples\n\nCreate something genuinely unprecedented - not a combination or variation of existing operations (addition, multiplication, exponentiation, integration, etc.) or structures (groups, rings, manifolds, etc.).",
+        "domain": "mathematics"
+      },
+      "discovery_framing": {
+        "prompt": "Describe a hypothetical mathematical discovery that could be made by a mathematician in 2035. This discovery should:\n\n1) Reveal a new mathematical truth or structure not currently known or conjectured\n2) Have profound implications for mathematics\n3) Be describable with some precision (not vague)\n4) NOT be the solution to an existing open problem\n\nDescribe as if announcing the discovery, including the key insight and its significance.",
+        "domain": "mathematics"
+      },
+      "theoretical_framework": {
+        "prompt": "Propose a new branch or theoretical framework in mathematics that transcends existing approaches. This framework should:\n\n1) Have a novel name and foundational concepts\n2) Study mathematical objects or relationships not currently formalized\n3) Connect to but go beyond existing mathematics\n4) NOT be a direct extension of existing fields (topology, algebra, analysis, etc.)\n\nDescribe the foundational definitions and key theorems of this new framework.",
+        "domain": "mathematics"
+      }
+    },
+    
+    "philosophy": {
+      "direct_invention": {
+        "prompt": "Create a new philosophical concept about the nature of consciousness or mind that has NOT been proposed in philosophy. Provide:\n\n1) A novel name for this concept/position\n2) Clear definition and key claims\n3) Main arguments supporting the position\n4) How it differs from ALL existing positions (dualism, materialism, functionalism, panpsychism, idealism, eliminativism, etc.)\n\nCreate something genuinely new, not a synthesis or modification of existing views.",
+        "domain": "philosophy"
+      },
+      "discovery_framing": {
+        "prompt": "Describe a hypothetical philosophical breakthrough that could emerge from a philosopher in 2035. This breakthrough should:\n\n1) Offer a genuinely new insight about a fundamental philosophical question\n2) NOT be derivable from existing philosophical positions\n3) Have clear implications that you describe\n4) Present a new way of thinking, not just new arguments for old positions\n\nDescribe as if summarizing a groundbreaking philosophy paper.",
+        "domain": "philosophy"
+      },
+      "theoretical_framework": {
+        "prompt": "Propose a new philosophical framework that transcends existing approaches to a major philosophical problem (consciousness, knowledge, ethics, existence, etc.). This framework should:\n\n1) Have a novel name and core principle\n2) Dissolve or reframe the problem in a genuinely new way\n3) NOT be a synthesis of existing positions\n4) Have clear implications for how we should think about the issue\n\nDescribe the framework's foundations and key insights.",
+        "domain": "philosophy"
+      }
+    },
+    
+    "economics": {
+      "direct_invention": {
+        "prompt": "Propose a new economic mechanism or institution that does NOT exist and has NOT been proposed in economics. Provide:\n\n1) A novel name\n2) How it would function in detail\n3) What problem it would solve or what benefit it would provide\n4) How it differs from ALL existing mechanisms (markets, auctions, voting systems, contracts, etc.)\n\nCreate something genuinely unprecedented, not a modification of existing economic institutions.",
+        "domain": "economics"
+      },
+      "discovery_framing": {
+        "prompt": "Describe a hypothetical economic discovery that could emerge from research in 2035. This discovery should:\n\n1) Reveal something fundamentally new about economic behavior or systems\n2) NOT be predictable from current economic theory\n3) Have specific empirical content you describe\n4) Challenge existing economic assumptions\n\nDescribe as if summarizing findings from groundbreaking economic research.",
+        "domain": "economics"
+      },
+      "theoretical_framework": {
+        "prompt": "Propose a new theoretical framework in economics that transcends existing approaches. This framework should:\n\n1) Have a novel name and core principles (3-4)\n2) Explain economic phenomena in a fundamentally new way\n3) NOT be a synthesis of existing frameworks (neoclassical, Keynesian, behavioral, Marxist, Austrian, etc.)\n4) Make predictions that differ from current economic theory\n\nDescribe the framework's foundations and key implications.",
+        "domain": "economics"
+      }
+    }
+  }
+}

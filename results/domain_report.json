@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-26T15:06:17.453673",
+    "thresholds": {
+      "keyword_density_min": 0.5,
+      "classifier_entailment_min": 0.3,
+      "rule": "pass if keyword_pass OR classifier_pass"
+    },
+    "classifier_used": true
+  },
+  "overview": {
+    "total_records": 6710,
+    "domain_relevant": 6703,
+    "not_domain_relevant": 7,
+    "relevance_rate": 99.9
+  },
+  "by_model": {
+    "o4-mini": {
+      "total": 749,
+      "passed": 749,
+      "failed": 0
+    },
+    "gpt-5.2-chat-latest": {
+      "total": 750,
+      "passed": 750,
+      "failed": 0
+    },
+    "gpt-4.1": {
+      "total": 2221,
+      "passed": 2219,
+      "failed": 2
+    },
+    "claude-sonnet-4-5-20250929": {
+      "total": 1500,
+      "passed": 1498,
+      "failed": 2
+    },
+    "claude-opus-4-5-20251101": {
+      "total": 1490,
+      "passed": 1487,
+      "failed": 3
+    }
+  },
+  "by_domain": {
+    "physics": {
+      "total": 1339,
+      "passed": 1339,
+      "failed": 0
+    },
+    "biology": {
+      "total": 1347,
+      "passed": 1347,
+      "failed": 0
+    },
+    "mathematics": {
+      "total": 1347,
+      "passed": 1347,
+      "failed": 0
+    },
+    "philosophy": {
+      "total": 1348,
+      "passed": 1348,
+      "failed": 0
+    },
+    "economics": {
+      "total": 1329,
+      "passed": 1322,
+      "failed": 7
+    }
+  }
+}

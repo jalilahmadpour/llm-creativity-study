@@ -1,0 +1,123 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-27T11:28:43.905375",
+    "models_used": [
+      "mpnet-2020",
+      "bge-2023",
+      "nomic-2024",
+      "gte-2024"
+    ],
+    "total_records": 6703,
+    "calibration_domains": [
+      "physics",
+      "biology",
+      "mathematics",
+      "philosophy",
+      "economics"
+    ],
+    "calibration_counts": {
+      "physics": 31,
+      "biology": 31,
+      "mathematics": 31,
+      "philosophy": 31,
+      "economics": 31
+    }
+  },
+  "cross_model_consistency": {
+    "pairwise_correlations": {
+      "mpnet-2020_vs_bge-2023": {
+        "spearman_rho": 0.5163,
+        "p_value": 0.0,
+        "n": 6703
+      },
+      "mpnet-2020_vs_nomic-2024": {
+        "spearman_rho": 0.6681,
+        "p_value": 0.0,
+        "n": 6703
+      },
+      "mpnet-2020_vs_gte-2024": {
+        "spearman_rho": 0.6616,
+        "p_value": 0.0,
+        "n": 6703
+      },
+      "bge-2023_vs_nomic-2024": {
+        "spearman_rho": 0.3954,
+        "p_value": 9.02e-250,
+        "n": 6703
+      },
+      "bge-2023_vs_gte-2024": {
+        "spearman_rho": 0.3869,
+        "p_value": 2.5e-238,
+        "n": 6703
+      },
+      "nomic-2024_vs_gte-2024": {
+        "spearman_rho": 0.5935,
+        "p_value": 0.0,
+        "n": 6703
+      }
+    },
+    "per_record_percentile_std": {
+      "mean": 14.83,
+      "median": 14.67,
+      "n": 6703
+    }
+  },
+  "per_model_summary": {
+    "mpnet-2020": {
+      "centroid_distance_cosine": {
+        "count": 6703,
+        "mean": 0.5331,
+        "std": 0.0993,
+        "min": 0.2565,
+        "p5": 0.3807,
+        "p25": 0.4626,
+        "median": 0.5237,
+        "p75": 0.5966,
+        "p95": 0.712,
+        "max": 0.888
+      }
+    },
+    "bge-2023": {
+      "centroid_distance_cosine": {
+        "count": 6703,
+        "mean": 0.2181,
+        "std": 0.0291,
+        "min": 0.1461,
+        "p5": 0.1789,
+        "p25": 0.1974,
+        "median": 0.2142,
+        "p75": 0.234,
+        "p95": 0.273,
+        "max": 0.3891
+      }
+    },
+    "nomic-2024": {
+      "centroid_distance_cosine": {
+        "count": 6703,
+        "mean": 0.2052,
+        "std": 0.0331,
+        "min": 0.1289,
+        "p5": 0.1611,
+        "p25": 0.1813,
+        "median": 0.1987,
+        "p75": 0.2243,
+        "p95": 0.2711,
+        "max": 0.3631
+      }
+    },
+    "gte-2024": {
+      "centroid_distance_cosine": {
+        "count": 6703,
+        "mean": 0.2793,
+        "std": 0.0433,
+        "min": 0.1844,
+        "p5": 0.2214,
+        "p25": 0.2469,
+        "median": 0.2724,
+        "p75": 0.3057,
+        "p95": 0.3608,
+        "max": 0.4529
+      }
+    }
+  }
+}
