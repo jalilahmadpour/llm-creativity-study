@@ -1,0 +1,86 @@
+{
+  "per_pair": {
+    "mpnet-2020_vs_bge-2023": {
+      "rho": 0.4964,
+      "dim_a": 768,
+      "dim_b": 1024,
+      "year_a": 2020,
+      "year_b": 2023,
+      "dim_group": "diff_dim",
+      "year_group": "diff_year"
+    },
+    "mpnet-2020_vs_nomic-2024": {
+      "rho": 0.6661,
+      "dim_a": 768,
+      "dim_b": 768,
+      "year_a": 2020,
+      "year_b": 2024,
+      "dim_group": "same_dim",
+      "year_group": "diff_year"
+    },
+    "mpnet-2020_vs_gte-2024": {
+      "rho": 0.6414,
+      "dim_a": 768,
+      "dim_b": 1024,
+      "year_a": 2020,
+      "year_b": 2024,
+      "dim_group": "diff_dim",
+      "year_group": "diff_year"
+    },
+    "bge-2023_vs_nomic-2024": {
+      "rho": 0.4273,
+      "dim_a": 1024,
+      "dim_b": 768,
+      "year_a": 2023,
+      "year_b": 2024,
+      "dim_group": "diff_dim",
+      "year_group": "diff_year"
+    },
+    "bge-2023_vs_gte-2024": {
+      "rho": 0.3829,
+      "dim_a": 1024,
+      "dim_b": 1024,
+      "year_a": 2023,
+      "year_b": 2024,
+      "dim_group": "same_dim",
+      "year_group": "diff_year"
+    },
+    "nomic-2024_vs_gte-2024": {
+      "rho": 0.5874,
+      "dim_a": 768,
+      "dim_b": 1024,
+      "year_a": 2024,
+      "year_b": 2024,
+      "dim_group": "diff_dim",
+      "year_group": "same_year"
+    }
+  },
+  "by_dim_group": {
+    "same_dim_768_or_1024": {
+      "n": 2,
+      "mean": 0.5245,
+      "min": 0.3829,
+      "max": 0.6661
+    },
+    "different_dim": {
+      "n": 4,
+      "mean": 0.538125,
+      "min": 0.4273,
+      "max": 0.6414
+    }
+  },
+  "by_year_group": {
+    "same_year": {
+      "n": 1,
+      "mean": 0.5874,
+      "min": 0.5874,
+      "max": 0.5874
+    },
+    "different_year": {
+      "n": 5,
+      "mean": 0.5228200000000001,
+      "min": 0.3829,
+      "max": 0.6661
+    }
+  }
+}

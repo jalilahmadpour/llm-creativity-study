@@ -1,19 +1,23 @@
 # Characterizing LLM Scientific Concept Generation: A Multi-Dimensional Measurement Study
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20618235-blue.svg)](https://doi.org/10.5281/zenodo.20618235)
 
 ## Overview
 
-This repository contains the complete data, analysis pipeline, and results for a multi-dimensional characterization of **6,703 LLM-generated scientific concept descriptions** from five state-of-the-art models across five scientific domains.
+This repository contains the complete data, analysis pipeline, and results for a multi-dimensional characterization of **9,666 LLM-generated scientific concept descriptions** from seven state-of-the-art models across five scientific domains.
 
 Rather than making claims about creativity or novelty, this work measures **39 metrics across 5 dimensions** — coherence, domain relevance, lexical profile, structural properties, and semantic position — providing calibrated measurements and validated methodology for future research.
 
+> **Revision note (June 2026):** This is the revised version (PONE-D-26-16916). It expands the original five-model study to seven models (adding the frontier reasoning model GPT-5.5 and the open-weight Gemma-3-27B), growing the corpus from 6,703 to 9,666 analyzed outputs, and adds post-hoc pairwise tests, centroid bootstrap stability, a shuffled-domain baseline, a threshold-sensitivity sweep, a within-model temperature analysis, and a manual grammar audit. See `RUNBOOK_revision_experiments.md` and the "Revision additions" section below.
+
 ## Key Findings
 
-1. **Structural variation dominates semantic variation** between models (ε² = 0.32–0.49 vs. 0.02–0.09), with all pairwise model differences significant (Dunn's test, Bonferroni-corrected)
+1. **Structural variation dominates semantic variation** between models (epsilon-squared = 0.35–0.54 vs. ~0.01–0.14), with all pairwise model differences significant on the top structural metrics (Dunn's test, Bonferroni-corrected: 21/21 pairs for paragraph count)
 2. **Prompt framing** systematically shifts output characteristics; discovery framing produces more academic text closer to known concepts
-3. **Temperature effects** are monotonic and powerful: perplexity doubles from t=0.7 to t=1.3
-4. **Cross-model embedding consistency** is moderate (Spearman ρ = 0.39–0.67), cautioning against single-model semantic claims
+3. **Temperature effects** are monotonic and powerful (perplexity rises with temperature) and **replicate across two independent full-range models** (GPT-4.1 and the open-weight Gemma-3-27B)
+4. **Cross-model embedding consistency** is moderate (Spearman rho = 0.38–0.67) and is **not explained by embedding dimensionality**, cautioning against single-model semantic claims
+5. **Semantic positions are robust** to calibration sampling (bootstrap cosine similarity >= 0.99) and exceed a shuffled-domain baseline in 96.8–98.7% of cases
 
 ## Experimental Design
 
@@ -24,6 +28,10 @@ Rather than making claims about creativity or novelty, this work measures **39 m
 | Claude Opus 4.5 | Standard | Anthropic | 0.7, 1.0 | 1,487 |
 | GPT-5.2 | Reasoning | OpenAI | Default | 750 |
 | o4-mini | Reasoning | OpenAI | Default | 749 |
+| GPT-5.5 | Reasoning | OpenAI | Default | 713 |
+| Gemma-3-27B (QAT) | Open-weight | Google | 0.7, 1.0, 1.3 | 2,250 |
+
+Record counts are after coherence and domain-relevance filtering (total analyzed: 9,666).
 
 **Domains:** Physics, Biology, Mathematics, Philosophy, Economics
 
@@ -39,154 +47,74 @@ Rather than making claims about creativity or novelty, this work measures **39 m
 ├── README.md
 ├── LICENSE
 ├── CITATION.cff
-├── .gitignore
-├── .gitattributes
+├── RUNBOOK_revision_experiments.md           # how the two new models + Stages 9-12 were run
+├── Characterizing_..._FINAL.docx             # revised manuscript (Word)
 │
 ├── data/
-│   ├── raw_generations.jsonl                # 6,770 raw LLM outputs
-│   ├── calibration_concepts_expanded.json   # 155 calibration concepts (300-500 tokens each)
-│   └── processed/
-│       ├── with_coherence.jsonl             # + coherence metrics
-│       ├── coherent_filtered.jsonl          # after coherence filter (6,710)
-│       ├── with_domain.jsonl                # + domain relevance
-│       ├── domain_filtered.jsonl            # after domain filter (6,703)
-│       ├── with_lexical_structural.jsonl    # + lexical & structural metrics
-│       └── with_semantic.jsonl              # final enriched dataset (39 metrics per record)
+│   ├── raw_generations.jsonl                 # raw LLM outputs (Git LFS)
+│   ├── calibration_concepts_expanded.json    # 155 calibration concepts
+│   └── processed/                            # intermediate stage outputs (regenerated)
 │
 ├── results/
-│   ├── final_report.json                    # Aggregated statistics (overall + grouped)
-│   ├── cross_comparisons.json               # Kruskal-Wallis H tests
-│   ├── posthoc_by_model.json                # Dunn's post-hoc pairwise (by model)
-│   ├── posthoc_by_prompt_type.json          # Dunn's post-hoc pairwise (by prompt)
-│   ├── posthoc_by_temperature.json          # Dunn's post-hoc pairwise (by temperature)
-│   └── domain_report.json                   # Domain relevance filtering report
+│   ├── final_report.json                     # aggregated statistics (N = 9,666)
+│   ├── cross_comparisons.json                # Kruskal-Wallis H tests
+│   ├── posthoc_by_model.json                 # Dunn's post-hoc (by model, 21 pairs)
+│   ├── posthoc_by_prompt_type.json           # Dunn's post-hoc (by prompt)
+│   ├── posthoc_by_temperature.json           # Dunn's post-hoc (by temperature)
+│   ├── domain_report.json                     # domain relevance filtering report
+│   ├── robustness_report.json                # NEW: bootstrap centroid stability + shuffled baseline
+│   ├── threshold_sensitivity.json            # NEW: coherence-threshold sweep (0.10-0.30)
+│   ├── temperature_correlations.json         # NEW: within-GPT-4.1 temperature Spearman rho
+│   └── dimension_consistency.json            # NEW: embedding agreement by dimensionality/year
 │
 ├── embeddings/
-│   └── semantic_report.json                 # Cross-model consistency report
-│   # Note: .npy embedding files are excluded (too large). Re-generate with Stage 6.
+│   └── semantic_report.json                  # cross-model consistency report
 │
 ├── scripts/
-│   ├── 01_load_and_validate.py              # Data loading & schema validation
-│   ├── 02_compute_coherence.py              # Perplexity, grammar, semantic consistency
-│   ├── 03_filter_coherent.py                # Apply coherence thresholds
-│   ├── 04_domain_relevance.py               # Keyword density + zero-shot classification
-│   ├── 05_lexical_structural.py             # TTR, OOV, FK grade, etc. (11 metrics)
-│   ├── 06_semantic_position.py              # 4 embedding models, centroid distances
-│   ├── 07_aggregate_report.py               # Statistical summaries & grouped comparisons
-│   ├── 08_posthoc_tests.py                  # Dunn's post-hoc with Bonferroni correction
-│   ├── run_analysis_pipeline.sh             # Master runner (Stages 4-8)
+│   ├── 00_generate_gpt55.py / 00_generate_gpt55_batch.py   # generate GPT-5.5
+│   ├── 00_generate_opensource.py             # generate Gemma-3-27B (local)
+│   ├── 00b_merge_and_qc.py                   # merge new generations + QC
+│   ├── 01_load_and_validate.py ... 08_posthoc_tests.py     # core pipeline (Stages 1-8)
+│   ├── 09_centroid_robustness.py             # NEW: bootstrap + shuffled baseline
+│   ├── 10_threshold_sensitivity.py           # NEW: threshold sweep
+│   ├── 11_temperature_correlation.py         # NEW: within-model temperature
+│   ├── 12_dimension_consistency.py           # NEW: embedding dim/year grouping
+│   ├── run_analysis_pipeline.sh              # master runner
 │   └── requirements.txt
 │
 ├── prompts/
-│   └── prompt_templates.md                  # Full prompt texts used for generation
+│   ├── prompt_templates.md                   # full prompt texts
+│   └── prompts.json                          # the 15 prompts (machine-readable)
 │
 └── paper/
-    └── figures/                             # Publication figures (PNG, 300 DPI)
+    ├── manuscript.pdf / manuscript.tex       # revised manuscript (PLOS LaTeX -> PDF)
+    ├── supporting_information.pdf / .tex      # revised SI
+    ├── manuscript.docx / supporting_information.docx
+    └── figures/                              # Fig1-Fig6 (PNG)
 ```
 
 ## Quick Start: Reproducing the Analysis
 
 ### Prerequisites
-
 - Python 3.10+
-- NVIDIA GPU recommended for Stage 6 (embedding computation)
+- NVIDIA GPU recommended for Stage 6 (embeddings) and for local Gemma generation
 - ~16 GB RAM, ~8 GB disk for models
 
 ### Setup
-
 ```bash
 git clone https://github.com/jalilahmadpour/llm-creativity-study.git
 cd llm-creativity-study
-
+git lfs pull                       # fetch the raw_generations.jsonl data
 pip install -r scripts/requirements.txt
-
-python -c "
-import nltk
-nltk.download('words')
-nltk.download('punkt_tab')
-nltk.download('averaged_perceptron_tagger_eng')
-"
+python -c "import nltk; nltk.download('words'); nltk.download('punkt_tab'); nltk.download('averaged_perceptron_tagger_eng')"
 ```
 
-### Run Full Pipeline
-
+### Run full pipeline (Stages 1-12)
 ```bash
-# From the repository root:
 cd data
 bash ../scripts/run_analysis_pipeline.sh ../scripts auto
 ```
-
-Or run stages individually — see `scripts/run_analysis_pipeline.sh` for the full command sequence.
-
-### Expected Runtime
-
-| Stage | Description | GPU | CPU |
-|-------|-------------|-----|-----|
-| 1 | Validation | <1 min | <1 min |
-| 2 | Coherence | ~10 min | ~30 min |
-| 3 | Coherence filter | <1 min | <1 min |
-| 4 | Domain relevance | ~15 min | ~30 min |
-| 5 | Lexical & structural | ~3 min | ~5 min |
-| 6 | Semantic position | ~45 min | ~6 hours |
-| 7 | Aggregation | <1 min | <1 min |
-| 8 | Post-hoc tests | <1 min | <1 min |
-
-## Data Format
-
-Each record in `data/processed/with_semantic.jsonl` contains all 39 metrics:
-
-```json
-{
-  "generation_id": "gpt-4.1_physics_direct_invention_t0.7_001",
-  "llm_model": "gpt-4.1",
-  "domain": "physics",
-  "prompt_type": "direct_invention",
-  "temperature": 0.7,
-  "raw_text": "...",
-  "coherence": {
-    "perplexity": 35.2,
-    "semantic_consistency": 0.28
-  },
-  "domain_analysis": {
-    "domain_keyword_density": 1.8,
-    "domain_core_hits": 5
-  },
-  "lexical_profile": {
-    "type_token_ratio": 0.52,
-    "oov_rate": 0.21,
-    "vocabulary_overlap": 0.23,
-    "technical_term_density": 0.34,
-    "hapax_legomena_ratio": 0.70,
-    "avg_syllables": 2.1
-  },
-  "structural_properties": {
-    "avg_sentence_length": 14.3,
-    "sentence_count": 45,
-    "paragraph_count": 22,
-    "flesch_kincaid_grade": 16.1,
-    "flesch_reading_ease": 4.3,
-    "definition_density": 0.05
-  },
-  "semantic_position": {
-    "mpnet-2020": {
-      "centroid_distance_cosine": 0.53,
-      "centroid_distance_euclidean": 1.03,
-      "nearest_known_distance_cosine": 0.41,
-      "avg_distance_to_known_cosine": 0.55,
-      "percentile_in_known": 87.1,
-      "in_known_distribution_2sigma": true
-    },
-    "bge-2023": { "..." : "..." },
-    "nomic-2024": { "..." : "..." },
-    "gte-2024": { "..." : "..." },
-    "cross_model_consistency": {
-      "percentile_mean": 82.3,
-      "percentile_std": 14.8,
-      "percentile_range": 32.1
-    }
-  }
-}
-```
+Generation of the two added models (Stages 00 / 00b) requires API access (GPT-5.5) and a local GPU (Gemma); see `RUNBOOK_revision_experiments.md`.
 
 ## Metrics Summary (39 total)
 
@@ -196,21 +124,35 @@ Each record in `data/processed/with_semantic.jsonl` contains all 39 metrics:
 | D2: Domain Relevance | 2 | Keyword density, core keyword hits |
 | D3: Lexical Profile | 6 | TTR, OOV rate, vocab overlap, technical density, hapax ratio, avg syllables |
 | D4: Structural | 6 | Avg sentence length, sentence count, paragraph count, FK grade, FK ease, definition density |
-| D5: Semantic Position | 23 | Per-model (×4): centroid dist (cos + euc), nearest dist, avg dist, percentile, 2σ flag; cross-model: mean, std, range |
+| D5: Semantic Position | 23 | Per-model (x4): centroid dist (cos + euc), nearest dist, avg dist, percentile; + per-model 2-sigma flag; cross-model: mean, std, range |
+
+The 39 continuous metrics comprise 20 per-model D5 continuous metrics + 3 cross-model + 16 (D1-D4). The four per-model binary in-distribution (2-sigma) flags are reported descriptively. Effect-size tables cover 35 metrics (the two domain-relevance filter metrics, average syllables, and vocabulary overlap are reported descriptively).
+
+## Revision additions (June 2026)
+
+- **Two new models:** GPT-5.5 (frontier reasoning) and open-weight Gemma-3-27B-Instruct-QAT (run locally), under the identical protocol.
+- **Post-hoc pairwise tests** (Dunn, Bonferroni) across all 21 model pairs.
+- **Centroid bootstrap stability** (1,000 resamples) and a **shuffled-domain (label-permutation) baseline**.
+- **Threshold-sensitivity sweep** of the coherence filter (0.10-0.30).
+- **Within-model temperature analysis** (GPT-4.1) plus Gemma replication across the full temperature range.
+- **Manual grammar audit** of 200 stratified outputs (95.5% error-free), replacing the unusable automated grammar metric.
+
+## Data & Code Availability
+
+Archived on Zenodo: **[10.5281/zenodo.20618235](https://doi.org/10.5281/zenodo.20618235)** (concept DOI; resolves to the latest release). The pipeline is fully reproducible from `data/raw_generations.jsonl`.
 
 ## Citation
 
 ```bibtex
 @article{ahmadpour2026characterizing,
-  title={Characterizing {LLM} Scientific Concept Generation: A Multi-Dimensional Measurement Study},
-  author={Ahmadpour, Jalil},
-  year={2026},
-  url={https://github.com/jalilahmadpour/llm-creativity-study}
+  title   = {Characterizing {LLM} Scientific Concept Generation: A Multi-Dimensional Measurement Study},
+  author  = {Ahmadpour, Jalil},
+  year    = {2026},
+  note    = {Data and code: Zenodo, doi:10.5281/zenodo.20618235},
+  url     = {https://github.com/jalilahmadpour/llm-creativity-study}
 }
 ```
 
 ## License
 
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
-
-Generated text data is provided for research purposes. Outputs were generated by commercial LLM APIs (OpenAI, Anthropic) and may be subject to the respective providers' terms of service.
+MIT License — see [LICENSE](LICENSE). Generated text data is provided for research purposes; outputs were produced by commercial LLM APIs (OpenAI, Anthropic) and a local open-weight model (Google Gemma), subject to the respective providers' terms.

@@ -1,0 +1,410 @@
+{
+  "metadata": {
+    "n_bootstrap": 1000,
+    "leave_out": 6,
+    "seed": 42,
+    "n_calibration_per_domain": 31
+  },
+  "bootstrap_stability": {
+    "mpnet-2020": {
+      "physics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9912785165309906,
+          "std": 0.001844284546131277,
+          "ci95_lower": 0.9870752304792404,
+          "ci95_upper": 0.9941727608442307
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 3.9154714252077087,
+          "p95": 12.387096774193552
+        }
+      },
+      "biology": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9896941522359848,
+          "std": 0.0020464083668316467,
+          "ci95_lower": 0.9848565638065339,
+          "ci95_upper": 0.9929374113678933
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 4.591339529797704,
+          "p95": 13.41935483870968
+        }
+      },
+      "mathematics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9923866353034974,
+          "std": 0.0018007621955104041,
+          "ci95_lower": 0.9882508099079133,
+          "ci95_upper": 0.9950564250349998
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 2.6591417761847884,
+          "p95": 12.129032258064512
+        }
+      },
+      "philosophy": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9934615969061852,
+          "std": 0.00141096559149163,
+          "ci95_lower": 0.9903138995170593,
+          "ci95_upper": 0.9956265211105346
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 4.34592766774856,
+          "p95": 13.161290322580648
+        }
+      },
+      "economics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9930944888591766,
+          "std": 0.0015064991817459043,
+          "ci95_lower": 0.9896646797657013,
+          "ci95_upper": 0.9954019993543625
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 4.858961455921865,
+          "p95": 16.25806451612904
+        }
+      }
+    },
+    "bge-2023": {
+      "physics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9976252300739288,
+          "std": 0.00045699903848141134,
+          "ci95_lower": 0.9965041071176529,
+          "ci95_upper": 0.99831403195858
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 4.271525446533688,
+          "p95": 11.354838709677423
+        }
+      },
+      "biology": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9974855992794037,
+          "std": 0.000398963820969288,
+          "ci95_lower": 0.9966174706816673,
+          "ci95_upper": 0.998138040304184
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 5.262441473234257,
+          "p95": 13.806451612903231
+        }
+      },
+      "mathematics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9978451570868492,
+          "std": 0.00045129901273106116,
+          "ci95_lower": 0.9968788474798203,
+          "ci95_upper": 0.9985368341207504
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 6.299844351519978,
+          "p95": 19.483870967741936
+        }
+      },
+      "philosophy": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.997753609597683,
+          "std": 0.00041519792933496626,
+          "ci95_lower": 0.9967659473419189,
+          "ci95_upper": 0.9984196677803994
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 6.025434523415249,
+          "p95": 15.612903225806448
+        }
+      },
+      "economics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9976474027633667,
+          "std": 0.0004262146352719316,
+          "ci95_lower": 0.9966100856661797,
+          "ci95_upper": 0.9983137249946594
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 5.069286064313354,
+          "p95": 15.096774193548384
+        }
+      }
+    },
+    "nomic-2024": {
+      "physics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9985396367907524,
+          "std": 0.00031086513477166725,
+          "ci95_lower": 0.9977769643068314,
+          "ci95_upper": 0.9989857181906701
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 1.7626977025799722,
+          "p95": 6.58064516129032
+        }
+      },
+      "biology": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.998382135272026,
+          "std": 0.00028535960661626243,
+          "ci95_lower": 0.9976609647274017,
+          "ci95_upper": 0.9988475635647773
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 3.0507321437447192,
+          "p95": 10.58064516129032
+        }
+      },
+      "mathematics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9985797016024589,
+          "std": 0.00031221046138062126,
+          "ci95_lower": 0.997787943482399,
+          "ci95_upper": 0.999027319252491
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 0.829812159830081,
+          "p95": 6.451612903225808
+        }
+      },
+      "philosophy": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9986971730589866,
+          "std": 0.00023584860014084306,
+          "ci95_lower": 0.9981695398688316,
+          "ci95_upper": 0.9990815252065659
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 2.3911061800357687,
+          "p95": 6.58064516129032
+        }
+      },
+      "economics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9985212340950966,
+          "std": 0.00025580330181690635,
+          "ci95_lower": 0.9979769319295884,
+          "ci95_upper": 0.9989589512348175
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 2.168881866878454,
+          "p95": 8.903225806451616
+        }
+      }
+    },
+    "gte-2024": {
+      "physics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.997449338555336,
+          "std": 0.0005729117553839978,
+          "ci95_lower": 0.9960304439067841,
+          "ci95_upper": 0.9982909053564072
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 3.1868290221669087,
+          "p95": 9.806451612903231
+        }
+      },
+      "biology": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9976351277828217,
+          "std": 0.0004440543755636974,
+          "ci95_lower": 0.9966194555163383,
+          "ci95_upper": 0.9983440041542053
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 3.4891306724986326,
+          "p95": 8.903225806451616
+        }
+      },
+      "mathematics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.997724951505661,
+          "std": 0.0004948922366280575,
+          "ci95_lower": 0.9965638473629952,
+          "ci95_upper": 0.9984819337725639
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 2.6565130094251974,
+          "p95": 8.516129032258064
+        }
+      },
+      "philosophy": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9981243495941162,
+          "std": 0.00044391911895626403,
+          "ci95_lower": 0.9970686703920364,
+          "ci95_upper": 0.9988167867064476
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 1.6515522951579784,
+          "p95": 8.25806451612904
+        }
+      },
+      "economics": {
+        "centroid_cosine_sim_to_full": {
+          "mean": 0.9980050008893013,
+          "std": 0.00044800296348989596,
+          "ci95_lower": 0.9969276919960975,
+          "ci95_upper": 0.9986805707216263
+        },
+        "per_generation_percentile_abs_drift": {
+          "mean": 2.4547663867250207,
+          "p95": 7.3548387096774235
+        }
+      }
+    }
+  },
+  "shuffled_baseline": {
+    "mpnet-2020": {
+      "n": 9666,
+      "true_mean": 0.5298176675868433,
+      "true_median": 0.5214489698410034,
+      "wrong_domain_mean": 0.8171298739741413,
+      "wrong_domain_median": 0.8276313543319702,
+      "permuted_mean": 0.6833986690417841,
+      "permuted_median": 0.6740705072879791,
+      "true_lt_wrong_pct": 96.8446099731016
+    },
+    "bge-2023": {
+      "n": 9666,
+      "true_mean": 0.22209587306579695,
+      "true_median": 0.21881210803985596,
+      "wrong_domain_mean": 0.33987321549386385,
+      "wrong_domain_median": 0.34217405319213867,
+      "permuted_mean": 0.2602727404544498,
+      "permuted_median": 0.25964826345443726,
+      "true_lt_wrong_pct": 97.59983447134285
+    },
+    "nomic-2024": {
+      "n": 9666,
+      "true_mean": 0.20707776588779933,
+      "true_median": 0.20105072855949402,
+      "wrong_domain_mean": 0.28755775227227026,
+      "wrong_domain_median": 0.2869701385498047,
+      "permuted_mean": 0.2370717416706476,
+      "permuted_median": 0.2335190773010254,
+      "true_lt_wrong_pct": 97.2998137802607
+    },
+    "gte-2024": {
+      "n": 9666,
+      "true_mean": 0.27776751754053525,
+      "true_median": 0.2709429860115051,
+      "wrong_domain_mean": 0.4351413438353705,
+      "wrong_domain_median": 0.4370647966861725,
+      "permuted_mean": 0.34637486557276775,
+      "permuted_median": 0.34553638100624084,
+      "true_lt_wrong_pct": 98.71715290709705
+    }
+  },
+  "effective_dim": {
+    "mpnet-2020": {
+      "physics": {
+        "n_concepts": 31,
+        "ambient_dim": 768,
+        "participation_ratio": 15.7395601272583
+      },
+      "biology": {
+        "n_concepts": 31,
+        "ambient_dim": 768,
+        "participation_ratio": 18.17949867248535
+      },
+      "mathematics": {
+        "n_concepts": 31,
+        "ambient_dim": 768,
+        "participation_ratio": 16.131200790405273
+      },
+      "philosophy": {
+        "n_concepts": 31,
+        "ambient_dim": 768,
+        "participation_ratio": 16.77486801147461
+      },
+      "economics": {
+        "n_concepts": 31,
+        "ambient_dim": 768,
+        "participation_ratio": 16.10402488708496
+      }
+    },
+    "bge-2023": {
+      "physics": {
+        "n_concepts": 31,
+        "ambient_dim": 1024,
+        "participation_ratio": 18.264490127563477
+      },
+      "biology": {
+        "n_concepts": 31,
+        "ambient_dim": 1024,
+        "participation_ratio": 21.199941635131836
+      },
+      "mathematics": {
+        "n_concepts": 31,
+        "ambient_dim": 1024,
+        "participation_ratio": 17.349390029907227
+      },
+      "philosophy": {
+        "n_concepts": 31,
+        "ambient_dim": 1024,
+        "participation_ratio": 19.42768669128418
+      },
+      "economics": {
+        "n_concepts": 31,
+        "ambient_dim": 1024,
+        "participation_ratio": 19.872779846191406
+      }
+    },
+    "nomic-2024": {
+      "physics": {
+        "n_concepts": 31,
+        "ambient_dim": 768,
+        "participation_ratio": 17.374258041381836
+      },
+      "biology": {
+        "n_concepts": 31,
+        "ambient_dim": 768,
+        "participation_ratio": 19.39323616027832
+      },
+      "mathematics": {
+        "n_concepts": 31,
+        "ambient_dim": 768,
+        "participation_ratio": 16.449880599975586
+      },
+      "philosophy": {
+        "n_concepts": 31,
+        "ambient_dim": 768,
+        "participation_ratio": 18.9051456451416
+      },
+      "economics": {
+        "n_concepts": 31,
+        "ambient_dim": 768,
+        "participation_ratio": 19.626150131225586
+      }
+    },
+    "gte-2024": {
+      "physics": {
+        "n_concepts": 31,
+        "ambient_dim": 1024,
+        "participation_ratio": 16.276084899902344
+      },
+      "biology": {
+        "n_concepts": 31,
+        "ambient_dim": 1024,
+        "participation_ratio": 18.71075439453125
+      },
+      "mathematics": {
+        "n_concepts": 31,
+        "ambient_dim": 1024,
+        "participation_ratio": 16.469844818115234
+      },
+      "philosophy": {
+        "n_concepts": 31,
+        "ambient_dim": 1024,
+        "participation_ratio": 16.441076278686523
+      },
+      "economics": {
+        "n_concepts": 31,
+        "ambient_dim": 1024,
+        "participation_ratio": 16.738977432250977
+      }
+    }
+  }
+}

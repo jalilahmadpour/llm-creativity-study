@@ -1,0 +1,283 @@
+{
+  "metadata": {
+    "model_filter": "gpt-4.1",
+    "n_records": 2219,
+    "temperatures_present": [
+      0.7,
+      1.0,
+      1.3
+    ]
+  },
+  "correlations_with_temperature": {
+    "perplexity": {
+      "spearman_rho": 0.7693615753472338,
+      "p_value": 0.0,
+      "n": 2219
+    },
+    "technical_term_density": {
+      "spearman_rho": 0.1997694942852755,
+      "p_value": 2.0785562772639266e-21,
+      "n": 2219
+    },
+    "type_token_ratio": {
+      "spearman_rho": 0.4375376936146848,
+      "p_value": 1.9349004147655578e-104,
+      "n": 2219
+    },
+    "hapax_legomena_ratio": {
+      "spearman_rho": 0.5190850595340185,
+      "p_value": 2.3424306177645492e-153,
+      "n": 2219
+    },
+    "oov_rate": {
+      "spearman_rho": 0.24150891552494916,
+      "p_value": 8.156028801518073e-31,
+      "n": 2219
+    },
+    "avg_syllables": {
+      "spearman_rho": null,
+      "p_value": null,
+      "n": 0
+    },
+    "flesch_kincaid_grade": {
+      "spearman_rho": 0.37281850119392024,
+      "p_value": 4.081869417757727e-74,
+      "n": 2219
+    },
+    "flesch_reading_ease": {
+      "spearman_rho": -0.34584676860820895,
+      "p_value": 2.2964235227204134e-63,
+      "n": 2219
+    },
+    "avg_sentence_length": {
+      "spearman_rho": 0.26630298618735376,
+      "p_value": 2.4512516055313322e-37,
+      "n": 2219
+    },
+    "semantic_consistency": {
+      "spearman_rho": -0.17351988028065568,
+      "p_value": 1.8444272013051704e-16,
+      "n": 2219
+    }
+  },
+  "correlations_with_perplexity": {
+    "technical_term_density": {
+      "spearman_rho": 0.48079880316569873,
+      "p_value": 9.79218804204696e-129,
+      "n": 2219
+    },
+    "type_token_ratio": {
+      "spearman_rho": 0.7212912104787137,
+      "p_value": 0.0,
+      "n": 2219
+    },
+    "hapax_legomena_ratio": {
+      "spearman_rho": 0.7494726153825018,
+      "p_value": 0.0,
+      "n": 2219
+    },
+    "oov_rate": {
+      "spearman_rho": 0.37459552031426635,
+      "p_value": 7.338599256574117e-75,
+      "n": 2219
+    },
+    "avg_syllables": {
+      "spearman_rho": null,
+      "p_value": null,
+      "n": 0
+    },
+    "flesch_kincaid_grade": {
+      "spearman_rho": 0.6520492708257554,
+      "p_value": 7.334680072374659e-269,
+      "n": 2219
+    },
+    "flesch_reading_ease": {
+      "spearman_rho": -0.6234793621499032,
+      "p_value": 2.9922295701529807e-239,
+      "n": 2219
+    },
+    "avg_sentence_length": {
+      "spearman_rho": 0.5070292187510135,
+      "p_value": 2.9077871320796715e-145,
+      "n": 2219
+    },
+    "semantic_consistency": {
+      "spearman_rho": -0.08382501529395887,
+      "p_value": 7.704279690778116e-05,
+      "n": 2219
+    }
+  },
+  "medians_by_temperature": {
+    "t0.7": {
+      "n": 750,
+      "perplexity": {
+        "median": 26.675,
+        "mean": 25.801586666666665,
+        "sd": 7.118248680854645,
+        "n": 750
+      },
+      "technical_term_density": {
+        "median": 0.32835000000000003,
+        "mean": 0.32658906666666665,
+        "sd": 0.06565517872792333,
+        "n": 750
+      },
+      "type_token_ratio": {
+        "median": 0.5004,
+        "mean": 0.49497093333333336,
+        "sd": 0.09371189029037648,
+        "n": 750
+      },
+      "hapax_legomena_ratio": {
+        "median": 0.68555,
+        "mean": 0.6815237333333333,
+        "sd": 0.06453395341520272,
+        "n": 750
+      },
+      "oov_rate": {
+        "median": 0.20174999999999998,
+        "mean": 0.19848226666666666,
+        "sd": 0.0470367832537709,
+        "n": 750
+      },
+      "flesch_kincaid_grade": {
+        "median": 16.28,
+        "mean": 16.15972,
+        "sd": 3.4768745814212703,
+        "n": 750
+      },
+      "flesch_reading_ease": {
+        "median": 6.445,
+        "mean": 7.00924,
+        "sd": 19.87524991765051,
+        "n": 750
+      },
+      "avg_sentence_length": {
+        "median": 15.315000000000001,
+        "mean": 15.595933333333335,
+        "sd": 3.89752086958991,
+        "n": 750
+      },
+      "semantic_consistency": {
+        "median": 0.3295,
+        "mean": 0.3319236,
+        "sd": 0.05610041369164164,
+        "n": 750
+      }
+    },
+    "t1.0": {
+      "n": 749,
+      "perplexity": {
+        "median": 35.8,
+        "mean": 35.181842456608805,
+        "sd": 9.622467121684041,
+        "n": 749
+      },
+      "technical_term_density": {
+        "median": 0.3357,
+        "mean": 0.333571829105474,
+        "sd": 0.06473012513190148,
+        "n": 749
+      },
+      "type_token_ratio": {
+        "median": 0.5308,
+        "mean": 0.5263702269692924,
+        "sd": 0.09057399755702425,
+        "n": 749
+      },
+      "hapax_legomena_ratio": {
+        "median": 0.7105,
+        "mean": 0.7087016021361817,
+        "sd": 0.056824757411211534,
+        "n": 749
+      },
+      "oov_rate": {
+        "median": 0.2098,
+        "mean": 0.20703404539385847,
+        "sd": 0.04523062194286514,
+        "n": 749
+      },
+      "flesch_kincaid_grade": {
+        "median": 17.08,
+        "mean": 16.96329773030708,
+        "sd": 3.479556920254346,
+        "n": 749
+      },
+      "flesch_reading_ease": {
+        "median": 2.32,
+        "mean": 2.938611481975969,
+        "sd": 19.530385601849517,
+        "n": 749
+      },
+      "avg_sentence_length": {
+        "median": 16.44,
+        "mean": 16.547583444592792,
+        "sd": 4.094460083154189,
+        "n": 749
+      },
+      "semantic_consistency": {
+        "median": 0.3247,
+        "mean": 0.3268196261682243,
+        "sd": 0.05514089879832832,
+        "n": 749
+      }
+    },
+    "t1.3": {
+      "n": 720,
+      "perplexity": {
+        "median": 65.02,
+        "mean": 63.89680555555555,
+        "sd": 17.294219813631123,
+        "n": 720
+      },
+      "technical_term_density": {
+        "median": 0.35615,
+        "mean": 0.35468805555555555,
+        "sd": 0.06264368591572518,
+        "n": 720
+      },
+      "type_token_ratio": {
+        "median": 0.5986,
+        "mean": 0.5965604166666667,
+        "sd": 0.08461885954970709,
+        "n": 720
+      },
+      "hapax_legomena_ratio": {
+        "median": 0.76575,
+        "mean": 0.7617048611111111,
+        "sd": 0.046669997991008204,
+        "n": 720
+      },
+      "oov_rate": {
+        "median": 0.2289,
+        "mean": 0.2271530555555556,
+        "sd": 0.0406625382685508,
+        "n": 720
+      },
+      "flesch_kincaid_grade": {
+        "median": 18.8,
+        "mean": 18.617069444444446,
+        "sd": 3.460463624310689,
+        "n": 720
+      },
+      "flesch_reading_ease": {
+        "median": -6.93,
+        "mean": -5.983305555555555,
+        "sd": 19.04281840910613,
+        "n": 720
+      },
+      "avg_sentence_length": {
+        "median": 18.125,
+        "mean": 18.193291666666664,
+        "sd": 4.199186478545246,
+        "n": 720
+      },
+      "semantic_consistency": {
+        "median": 0.30655,
+        "mean": 0.3072229166666666,
+        "sd": 0.04909089234203733,
+        "n": 720
+      }
+    }
+  }
+}

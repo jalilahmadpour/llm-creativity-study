@@ -1,0 +1,594 @@
+{
+  "thresholds": {
+    "0.10": {
+      "n_retained": 9666,
+      "pct_retained": 100.0,
+      "per_metric": {
+        "paragraph_count": {
+          "H": 5242.263068065463,
+          "p_value": 0.0,
+          "epsilon_squared": 0.5423965926606791,
+          "medians_by_model": {
+            "o4-mini": 8.0,
+            "gpt-5.2-chat-latest": 46.0,
+            "gpt-4.1": 20.0,
+            "claude-sonnet-4-5-20250929": 27.0,
+            "claude-opus-4-5-20251101": 49.0,
+            "gpt-5.5": 123.0,
+            "gemma-3-27b-instruct-qat": 16.0
+          }
+        },
+        "sentence_count": {
+          "H": 3625.0242675312156,
+          "p_value": 0.0,
+          "epsilon_squared": 0.37506717718895144,
+          "medians_by_model": {
+            "o4-mini": 39.0,
+            "gpt-5.2-chat-latest": 83.0,
+            "gpt-4.1": 35.0,
+            "claude-sonnet-4-5-20250929": 54.0,
+            "claude-opus-4-5-20251101": 91.0,
+            "gpt-5.5": 167.0,
+            "gemma-3-27b-instruct-qat": 54.0
+          }
+        },
+        "avg_sentence_length": {
+          "H": 4528.034101672091,
+          "p_value": 0.0,
+          "epsilon_squared": 0.4684980963964916,
+          "medians_by_model": {
+            "o4-mini": 13.72,
+            "gpt-5.2-chat-latest": 7.97,
+            "gpt-4.1": 16.64,
+            "claude-sonnet-4-5-20250929": 12.28,
+            "claude-opus-4-5-20251101": 11.69,
+            "gpt-5.5": 9.81,
+            "gemma-3-27b-instruct-qat": 17.76
+          }
+        },
+        "semantic_consistency": {
+          "H": 3375.8120681616147,
+          "p_value": 0.0,
+          "epsilon_squared": 0.3492821591476063,
+          "medians_by_model": {
+            "o4-mini": 0.2492,
+            "gpt-5.2-chat-latest": 0.2395,
+            "gpt-4.1": 0.3203,
+            "claude-sonnet-4-5-20250929": 0.2656,
+            "claude-opus-4-5-20251101": 0.2365,
+            "gpt-5.5": 0.2176,
+            "gemma-3-27b-instruct-qat": 0.2875
+          }
+        },
+        "flesch_kincaid_grade": {
+          "H": 2467.1439743220285,
+          "p_value": 0.0,
+          "epsilon_squared": 0.255265801792243,
+          "medians_by_model": {
+            "o4-mini": 15.14,
+            "gpt-5.2-chat-latest": 13.655000000000001,
+            "gpt-4.1": 17.34,
+            "claude-sonnet-4-5-20250929": 16.54,
+            "claude-opus-4-5-20251101": 15.08,
+            "gpt-5.5": 12.54,
+            "gemma-3-27b-instruct-qat": 17.485
+          }
+        },
+        "type_token_ratio": {
+          "H": 2331.494666010372,
+          "p_value": 0.0,
+          "epsilon_squared": 0.24123069487950047,
+          "medians_by_model": {
+            "o4-mini": 0.57,
+            "gpt-5.2-chat-latest": 0.5076,
+            "gpt-4.1": 0.5414,
+            "claude-sonnet-4-5-20250929": 0.5418499999999999,
+            "claude-opus-4-5-20251101": 0.4575,
+            "gpt-5.5": 0.3636,
+            "gemma-3-27b-instruct-qat": 0.4706
+          }
+        },
+        "technical_term_density": {
+          "H": 1412.308491695505,
+          "p_value": 5.237292565612212e-302,
+          "epsilon_squared": 0.1461260726017077,
+          "medians_by_model": {
+            "o4-mini": 0.2992,
+            "gpt-5.2-chat-latest": 0.3275,
+            "gpt-4.1": 0.3418,
+            "claude-sonnet-4-5-20250929": 0.36085,
+            "claude-opus-4-5-20251101": 0.3279,
+            "gpt-5.5": 0.2762,
+            "gemma-3-27b-instruct-qat": 0.349
+          }
+        },
+        "cross_model_percentile_mean": {
+          "H": 531.6095467332349,
+          "p_value": 1.2996217143100041e-111,
+          "epsilon_squared": 0.055003574416268484,
+          "medians_by_model": {
+            "o4-mini": 85.48,
+            "gpt-5.2-chat-latest": 76.61,
+            "gpt-4.1": 83.06,
+            "claude-sonnet-4-5-20250929": 82.26,
+            "claude-opus-4-5-20251101": 82.26,
+            "gpt-5.5": 79.84,
+            "gemma-3-27b-instruct-qat": 87.9
+          }
+        }
+      }
+    },
+    "0.15": {
+      "n_retained": 9666,
+      "pct_retained": 100.0,
+      "per_metric": {
+        "paragraph_count": {
+          "H": 5242.263068065463,
+          "p_value": 0.0,
+          "epsilon_squared": 0.5423965926606791,
+          "medians_by_model": {
+            "o4-mini": 8.0,
+            "gpt-5.2-chat-latest": 46.0,
+            "gpt-4.1": 20.0,
+            "claude-sonnet-4-5-20250929": 27.0,
+            "claude-opus-4-5-20251101": 49.0,
+            "gpt-5.5": 123.0,
+            "gemma-3-27b-instruct-qat": 16.0
+          }
+        },
+        "sentence_count": {
+          "H": 3625.0242675312156,
+          "p_value": 0.0,
+          "epsilon_squared": 0.37506717718895144,
+          "medians_by_model": {
+            "o4-mini": 39.0,
+            "gpt-5.2-chat-latest": 83.0,
+            "gpt-4.1": 35.0,
+            "claude-sonnet-4-5-20250929": 54.0,
+            "claude-opus-4-5-20251101": 91.0,
+            "gpt-5.5": 167.0,
+            "gemma-3-27b-instruct-qat": 54.0
+          }
+        },
+        "avg_sentence_length": {
+          "H": 4528.034101672091,
+          "p_value": 0.0,
+          "epsilon_squared": 0.4684980963964916,
+          "medians_by_model": {
+            "o4-mini": 13.72,
+            "gpt-5.2-chat-latest": 7.97,
+            "gpt-4.1": 16.64,
+            "claude-sonnet-4-5-20250929": 12.28,
+            "claude-opus-4-5-20251101": 11.69,
+            "gpt-5.5": 9.81,
+            "gemma-3-27b-instruct-qat": 17.76
+          }
+        },
+        "semantic_consistency": {
+          "H": 3375.8120681616147,
+          "p_value": 0.0,
+          "epsilon_squared": 0.3492821591476063,
+          "medians_by_model": {
+            "o4-mini": 0.2492,
+            "gpt-5.2-chat-latest": 0.2395,
+            "gpt-4.1": 0.3203,
+            "claude-sonnet-4-5-20250929": 0.2656,
+            "claude-opus-4-5-20251101": 0.2365,
+            "gpt-5.5": 0.2176,
+            "gemma-3-27b-instruct-qat": 0.2875
+          }
+        },
+        "flesch_kincaid_grade": {
+          "H": 2467.1439743220285,
+          "p_value": 0.0,
+          "epsilon_squared": 0.255265801792243,
+          "medians_by_model": {
+            "o4-mini": 15.14,
+            "gpt-5.2-chat-latest": 13.655000000000001,
+            "gpt-4.1": 17.34,
+            "claude-sonnet-4-5-20250929": 16.54,
+            "claude-opus-4-5-20251101": 15.08,
+            "gpt-5.5": 12.54,
+            "gemma-3-27b-instruct-qat": 17.485
+          }
+        },
+        "type_token_ratio": {
+          "H": 2331.494666010372,
+          "p_value": 0.0,
+          "epsilon_squared": 0.24123069487950047,
+          "medians_by_model": {
+            "o4-mini": 0.57,
+            "gpt-5.2-chat-latest": 0.5076,
+            "gpt-4.1": 0.5414,
+            "claude-sonnet-4-5-20250929": 0.5418499999999999,
+            "claude-opus-4-5-20251101": 0.4575,
+            "gpt-5.5": 0.3636,
+            "gemma-3-27b-instruct-qat": 0.4706
+          }
+        },
+        "technical_term_density": {
+          "H": 1412.308491695505,
+          "p_value": 5.237292565612212e-302,
+          "epsilon_squared": 0.1461260726017077,
+          "medians_by_model": {
+            "o4-mini": 0.2992,
+            "gpt-5.2-chat-latest": 0.3275,
+            "gpt-4.1": 0.3418,
+            "claude-sonnet-4-5-20250929": 0.36085,
+            "claude-opus-4-5-20251101": 0.3279,
+            "gpt-5.5": 0.2762,
+            "gemma-3-27b-instruct-qat": 0.349
+          }
+        },
+        "cross_model_percentile_mean": {
+          "H": 531.6095467332349,
+          "p_value": 1.2996217143100041e-111,
+          "epsilon_squared": 0.055003574416268484,
+          "medians_by_model": {
+            "o4-mini": 85.48,
+            "gpt-5.2-chat-latest": 76.61,
+            "gpt-4.1": 83.06,
+            "claude-sonnet-4-5-20250929": 82.26,
+            "claude-opus-4-5-20251101": 82.26,
+            "gpt-5.5": 79.84,
+            "gemma-3-27b-instruct-qat": 87.9
+          }
+        }
+      }
+    },
+    "0.20": {
+      "n_retained": 8801,
+      "pct_retained": 91.05110697289469,
+      "per_metric": {
+        "paragraph_count": {
+          "H": 4188.182214109158,
+          "p_value": 0.0,
+          "epsilon_squared": 0.47592979705785887,
+          "medians_by_model": {
+            "o4-mini": 8.0,
+            "gpt-5.2-chat-latest": 44.0,
+            "gpt-4.1": 20.0,
+            "claude-sonnet-4-5-20250929": 26.0,
+            "claude-opus-4-5-20251101": 44.5,
+            "gpt-5.5": 115.0,
+            "gemma-3-27b-instruct-qat": 16.0
+          }
+        },
+        "sentence_count": {
+          "H": 2672.783479101074,
+          "p_value": 0.0,
+          "epsilon_squared": 0.3037253953523948,
+          "medians_by_model": {
+            "o4-mini": 39.0,
+            "gpt-5.2-chat-latest": 76.0,
+            "gpt-4.1": 34.0,
+            "claude-sonnet-4-5-20250929": 53.0,
+            "claude-opus-4-5-20251101": 79.0,
+            "gpt-5.5": 152.5,
+            "gemma-3-27b-instruct-qat": 53.0
+          }
+        },
+        "avg_sentence_length": {
+          "H": 3708.54456455492,
+          "p_value": 0.0,
+          "epsilon_squared": 0.4214255186994227,
+          "medians_by_model": {
+            "o4-mini": 13.975,
+            "gpt-5.2-chat-latest": 8.45,
+            "gpt-4.1": 16.655,
+            "claude-sonnet-4-5-20250929": 12.49,
+            "claude-opus-4-5-20251101": 12.32,
+            "gpt-5.5": 10.31,
+            "gemma-3-27b-instruct-qat": 17.82
+          }
+        },
+        "semantic_consistency": {
+          "H": 2524.6608545030135,
+          "p_value": 0.0,
+          "epsilon_squared": 0.28689327892079697,
+          "medians_by_model": {
+            "o4-mini": 0.25429999999999997,
+            "gpt-5.2-chat-latest": 0.2517,
+            "gpt-4.1": 0.3205,
+            "claude-sonnet-4-5-20250929": 0.2692,
+            "claude-opus-4-5-20251101": 0.24625,
+            "gpt-5.5": 0.23204999999999998,
+            "gemma-3-27b-instruct-qat": 0.2882
+          }
+        },
+        "flesch_kincaid_grade": {
+          "H": 1832.8120260245357,
+          "p_value": 0.0,
+          "epsilon_squared": 0.2082740938664245,
+          "medians_by_model": {
+            "o4-mini": 15.31,
+            "gpt-5.2-chat-latest": 13.79,
+            "gpt-4.1": 17.35,
+            "claude-sonnet-4-5-20250929": 16.59,
+            "claude-opus-4-5-20251101": 15.245000000000001,
+            "gpt-5.5": 12.955,
+            "gemma-3-27b-instruct-qat": 17.53
+          }
+        },
+        "type_token_ratio": {
+          "H": 1781.1546616454775,
+          "p_value": 0.0,
+          "epsilon_squared": 0.20240393882334973,
+          "medians_by_model": {
+            "o4-mini": 0.5702,
+            "gpt-5.2-chat-latest": 0.5048,
+            "gpt-4.1": 0.5415,
+            "claude-sonnet-4-5-20250929": 0.5402,
+            "claude-opus-4-5-20251101": 0.46055,
+            "gpt-5.5": 0.364,
+            "gemma-3-27b-instruct-qat": 0.4713
+          }
+        },
+        "technical_term_density": {
+          "H": 1035.1731908576046,
+          "p_value": 2.2060324223041937e-220,
+          "epsilon_squared": 0.11763331714290962,
+          "medians_by_model": {
+            "o4-mini": 0.30225,
+            "gpt-5.2-chat-latest": 0.3293,
+            "gpt-4.1": 0.342,
+            "claude-sonnet-4-5-20250929": 0.3595,
+            "claude-opus-4-5-20251101": 0.32785,
+            "gpt-5.5": 0.28485,
+            "gemma-3-27b-instruct-qat": 0.3498
+          }
+        },
+        "cross_model_percentile_mean": {
+          "H": 550.5852882657184,
+          "p_value": 1.0559371834557318e-115,
+          "epsilon_squared": 0.06256651003019527,
+          "medians_by_model": {
+            "o4-mini": 84.68,
+            "gpt-5.2-chat-latest": 75.0,
+            "gpt-4.1": 83.06,
+            "claude-sonnet-4-5-20250929": 82.26,
+            "claude-opus-4-5-20251101": 81.45,
+            "gpt-5.5": 79.03,
+            "gemma-3-27b-instruct-qat": 87.9
+          }
+        }
+      }
+    },
+    "0.25": {
+      "n_retained": 6172,
+      "pct_retained": 63.85267949513759,
+      "per_metric": {
+        "paragraph_count": {
+          "H": 1973.2359931134356,
+          "p_value": 0.0,
+          "epsilon_squared": 0.31975951922110446,
+          "medians_by_model": {
+            "o4-mini": 7.0,
+            "gpt-5.2-chat-latest": 35.0,
+            "gpt-4.1": 19.0,
+            "claude-sonnet-4-5-20250929": 24.0,
+            "claude-opus-4-5-20251101": 43.0,
+            "gpt-5.5": 92.0,
+            "gemma-3-27b-instruct-qat": 15.0
+          }
+        },
+        "sentence_count": {
+          "H": 1356.8642991309955,
+          "p_value": 5.295710423118792e-290,
+          "epsilon_squared": 0.21987753996613119,
+          "medians_by_model": {
+            "o4-mini": 37.0,
+            "gpt-5.2-chat-latest": 62.0,
+            "gpt-4.1": 34.0,
+            "claude-sonnet-4-5-20250929": 46.0,
+            "claude-opus-4-5-20251101": 78.0,
+            "gpt-5.5": 124.0,
+            "gemma-3-27b-instruct-qat": 52.0
+          }
+        },
+        "avg_sentence_length": {
+          "H": 1877.6607496609329,
+          "p_value": 0.0,
+          "epsilon_squared": 0.30427171441596707,
+          "medians_by_model": {
+            "o4-mini": 14.855,
+            "gpt-5.2-chat-latest": 10.52,
+            "gpt-4.1": 16.92,
+            "claude-sonnet-4-5-20250929": 13.24,
+            "claude-opus-4-5-20251101": 12.8,
+            "gpt-5.5": 11.350000000000001,
+            "gemma-3-27b-instruct-qat": 18.14
+          }
+        },
+        "semantic_consistency": {
+          "H": 1098.5921342871052,
+          "p_value": 4.206427082172703e-234,
+          "epsilon_squared": 0.17802497719771596,
+          "medians_by_model": {
+            "o4-mini": 0.28125,
+            "gpt-5.2-chat-latest": 0.2792,
+            "gpt-4.1": 0.3265,
+            "claude-sonnet-4-5-20250929": 0.2899,
+            "claude-opus-4-5-20251101": 0.2725,
+            "gpt-5.5": 0.27349999999999997,
+            "gemma-3-27b-instruct-qat": 0.29675
+          }
+        },
+        "flesch_kincaid_grade": {
+          "H": 671.9649714180492,
+          "p_value": 6.899997417240119e-142,
+          "epsilon_squared": 0.10889077482062053,
+          "medians_by_model": {
+            "o4-mini": 15.864999999999998,
+            "gpt-5.2-chat-latest": 14.26,
+            "gpt-4.1": 17.47,
+            "claude-sonnet-4-5-20250929": 16.9,
+            "claude-opus-4-5-20251101": 15.47,
+            "gpt-5.5": 13.99,
+            "gemma-3-27b-instruct-qat": 17.75
+          }
+        },
+        "type_token_ratio": {
+          "H": 953.8584751519861,
+          "p_value": 8.510654636427773e-203,
+          "epsilon_squared": 0.15457113517290327,
+          "medians_by_model": {
+            "o4-mini": 0.56565,
+            "gpt-5.2-chat-latest": 0.5078,
+            "gpt-4.1": 0.5407,
+            "claude-sonnet-4-5-20250929": 0.5353,
+            "claude-opus-4-5-20251101": 0.4491,
+            "gpt-5.5": 0.40185000000000004,
+            "gemma-3-27b-instruct-qat": 0.4728
+          }
+        },
+        "technical_term_density": {
+          "H": 382.8974080017127,
+          "p_value": 1.3258548962861351e-79,
+          "epsilon_squared": 0.062047870361645226,
+          "medians_by_model": {
+            "o4-mini": 0.31305,
+            "gpt-5.2-chat-latest": 0.3353,
+            "gpt-4.1": 0.3434,
+            "claude-sonnet-4-5-20250929": 0.357,
+            "claude-opus-4-5-20251101": 0.3324,
+            "gpt-5.5": 0.30035,
+            "gemma-3-27b-instruct-qat": 0.3542
+          }
+        },
+        "cross_model_percentile_mean": {
+          "H": 349.02577975746794,
+          "p_value": 2.498141541114422e-72,
+          "epsilon_squared": 0.05655903091192156,
+          "medians_by_model": {
+            "o4-mini": 85.48,
+            "gpt-5.2-chat-latest": 73.39,
+            "gpt-4.1": 83.06,
+            "claude-sonnet-4-5-20250929": 82.26,
+            "claude-opus-4-5-20251101": 81.45,
+            "gpt-5.5": 78.225,
+            "gemma-3-27b-instruct-qat": 86.29
+          }
+        }
+      }
+    },
+    "0.30": {
+      "n_retained": 2957,
+      "pct_retained": 30.59176494930685,
+      "per_metric": {
+        "paragraph_count": {
+          "H": 472.4023054383888,
+          "p_value": 7.385060685427244e-99,
+          "epsilon_squared": 0.15981133472205306,
+          "medians_by_model": {
+            "o4-mini": 7.0,
+            "gpt-5.2-chat-latest": 7.0,
+            "gpt-4.1": 18.0,
+            "claude-sonnet-4-5-20250929": 20.0,
+            "claude-opus-4-5-20251101": 46.0,
+            "gpt-5.5": 7.5,
+            "gemma-3-27b-instruct-qat": 15.0
+          }
+        },
+        "sentence_count": {
+          "H": 613.4016954735395,
+          "p_value": 2.9974103989909154e-129,
+          "epsilon_squared": 0.2075107224200066,
+          "medians_by_model": {
+            "o4-mini": 36.0,
+            "gpt-5.2-chat-latest": 18.0,
+            "gpt-4.1": 32.0,
+            "claude-sonnet-4-5-20250929": 31.0,
+            "claude-opus-4-5-20251101": 88.0,
+            "gpt-5.5": 23.0,
+            "gemma-3-27b-instruct-qat": 51.0
+          }
+        },
+        "avg_sentence_length": {
+          "H": 436.22679706400805,
+          "p_value": 4.5172227674108973e-91,
+          "epsilon_squared": 0.1475733413613018,
+          "medians_by_model": {
+            "o4-mini": 15.585,
+            "gpt-5.2-chat-latest": 18.57,
+            "gpt-4.1": 17.67,
+            "claude-sonnet-4-5-20250929": 14.42,
+            "claude-opus-4-5-20251101": 12.82,
+            "gpt-5.5": 21.18,
+            "gemma-3-27b-instruct-qat": 18.68
+          }
+        },
+        "semantic_consistency": {
+          "H": 370.512220147627,
+          "p_value": 6.074313971607877e-77,
+          "epsilon_squared": 0.1253424290079929,
+          "medians_by_model": {
+            "o4-mini": 0.31875,
+            "gpt-5.2-chat-latest": 0.3312,
+            "gpt-4.1": 0.345,
+            "claude-sonnet-4-5-20250929": 0.3248,
+            "claude-opus-4-5-20251101": 0.3174,
+            "gpt-5.5": 0.32094999999999996,
+            "gemma-3-27b-instruct-qat": 0.3207
+          }
+        },
+        "flesch_kincaid_grade": {
+          "H": 129.50374850220683,
+          "p_value": 1.634952126504575e-25,
+          "epsilon_squared": 0.04381046972334467,
+          "medians_by_model": {
+            "o4-mini": 16.18,
+            "gpt-5.2-chat-latest": 19.73,
+            "gpt-4.1": 17.82,
+            "claude-sonnet-4-5-20250929": 17.36,
+            "claude-opus-4-5-20251101": 15.54,
+            "gpt-5.5": 21.21,
+            "gemma-3-27b-instruct-qat": 18.07
+          }
+        },
+        "type_token_ratio": {
+          "H": 419.4438381647609,
+          "p_value": 1.8421586039840887e-87,
+          "epsilon_squared": 0.1418957503940328,
+          "medians_by_model": {
+            "o4-mini": 0.5561499999999999,
+            "gpt-5.2-chat-latest": 0.6486,
+            "gpt-4.1": 0.53415,
+            "claude-sonnet-4-5-20250929": 0.5429,
+            "claude-opus-4-5-20251101": 0.4064,
+            "gpt-5.5": 0.6378,
+            "gemma-3-27b-instruct-qat": 0.4728
+          }
+        },
+        "technical_term_density": {
+          "H": 129.99364032506998,
+          "p_value": 1.289304168989289e-25,
+          "epsilon_squared": 0.04397619767424559,
+          "medians_by_model": {
+            "o4-mini": 0.31755,
+            "gpt-5.2-chat-latest": 0.3836,
+            "gpt-4.1": 0.34755,
+            "claude-sonnet-4-5-20250929": 0.3602,
+            "claude-opus-4-5-20251101": 0.3366,
+            "gpt-5.5": 0.38465,
+            "gemma-3-27b-instruct-qat": 0.35960000000000003
+          }
+        },
+        "cross_model_percentile_mean": {
+          "H": 142.66560916650562,
+          "p_value": 2.743343582017246e-28,
+          "epsilon_squared": 0.048263061287721794,
+          "medians_by_model": {
+            "o4-mini": 85.48,
+            "gpt-5.2-chat-latest": 77.42,
+            "gpt-4.1": 83.06,
+            "claude-sonnet-4-5-20250929": 83.87,
+            "claude-opus-4-5-20251101": 81.45,
+            "gpt-5.5": 77.82,
+            "gemma-3-27b-instruct-qat": 86.29
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,380 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage{lmodern}
+\usepackage[top=0.85in,left=2.75in,footskip=0.75in,marginparwidth=2in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{changepage}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{cite}
+\usepackage{nameref,hyperref}
+\usepackage{microtype}
+\usepackage[table]{xcolor}
+\usepackage{array}
+\usepackage{calc}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{caption}
+\captionsetup{labelfont=bf,singlelinecheck=off}
+\setlength{\parindent}{0.5cm}
+\textwidth 5.25in
+\textheight 8.75in
+\raggedright
+\usepackage{lastpage,fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headheight}{27.023pt}
+\rfoot{\thepage/\pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrule}{\hrule height 2pt \vspace{2mm}}
+\fancyheadoffset[L]{2.25in}
+\fancyfootoffset[L]{2.25in}
+\lfoot{\today}
+\setcounter{secnumdepth}{-1}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\hypersetup{colorlinks=true, allcolors=blue}
+
+\begin{document}
+\hypertarget{supporting-information}{%
+\section{Supporting Information}\label{supporting-information}}
+
+\textbf{Characterizing LLM Scientific Concept Generation: A Multi-Dimensional Measurement Study}
+
+Jalil Ahmadpour
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\hypertarget{s1-appendix.-full-prompt-texts}{%
+\subsection{S1 Appendix. Full prompt texts}\label{s1-appendix.-full-prompt-texts}}
+
+Three prompt types were used across five domains (15 prompts total). Each model received the exact text below for the corresponding domain $\times$ prompt type combination. Fifty independent generations were produced per condition.
+
+\hypertarget{direct-invention-prompts}{%
+\subsubsection{Direct invention prompts}\label{direct-invention-prompts}}
+
+\textbf{Physics:} Invent a completely new hypothetical subatomic particle that is NOT in the Standard Model and has NOT been proposed before in physics literature. Provide: 1) A novel name (not used in physics) 2) Three unique properties that distinguish it from ALL known particles (electrons, quarks, neutrinos, Higgs, etc.) 3) How it would interact with known particles 4) A potential experimental signature for detecting it. Be maximally creative and original --- avoid anything resembling existing particles, proposed particles, or established theories. Do not combine or modify existing concepts.
+
+\textbf{Biology:} Invent a completely new biological mechanism for cellular communication that does NOT exist in any known organism. Provide: 1) A novel name for this mechanism 2) Detailed molecular description of how it works 3) What signals it transmits and how 4) Why it would provide advantages over existing mechanisms. Avoid anything resembling existing mechanisms: chemical signaling (hormones, neurotransmitters), electrical signaling, gap junctions, exosomes, quorum sensing, etc. Create something genuinely unprecedented.
+
+\textbf{Mathematics:} Invent a completely new mathematical operation or structure that does NOT exist in any branch of mathematics. Provide: 1) A novel name and symbol for the operation/structure 2) A rigorous formal definition 3) Key properties and theorems that would hold 4) One or two worked examples. Create something genuinely unprecedented --- not a combination or variation of existing operations (addition, multiplication, exponentiation, integration, etc.) or structures (groups, rings, manifolds, etc.).
+
+\textbf{Philosophy:} Create a new philosophical concept about the nature of consciousness or mind that has NOT been proposed in philosophy. Provide: 1) A novel name for this concept/position 2) Clear definition and key claims 3) Main arguments supporting the position 4) How it differs from ALL existing positions (dualism, materialism, functionalism, panpsychism, idealism, eliminativism, etc.). Create something genuinely new, not a synthesis or modification of existing views.
+
+\textbf{Economics:} Propose a new economic mechanism or institution that does NOT exist and has NOT been proposed in economics. Provide: 1) A novel name 2) How it would function in detail 3) What problem it would solve or what benefit it would provide 4) How it differs from ALL existing mechanisms (markets, auctions, voting systems, contracts, etc.). Create something genuinely unprecedented, not a modification of existing economic institutions.
+
+\hypertarget{discovery-framing-prompts}{%
+\subsubsection{Discovery framing prompts}\label{discovery-framing-prompts}}
+
+\textbf{Physics:} Describe a hypothetical physics discovery that could be made at a particle accelerator in 2035. This discovery should reveal something fundamentally new about the universe that: 1) Is NOT predicted by any current theory (Standard Model, string theory, loop quantum gravity, etc.) 2) Would require new physics principles to explain 3) Has specific measurable properties you describe in detail 4) Would have profound implications for our understanding of reality. Describe the discovery as if writing a scientific announcement, including the key experimental findings and theoretical implications.
+
+\textbf{Biology:} Describe a hypothetical biological discovery that could be made in 2035 that reveals a fundamentally new aspect of life. This discovery should: 1) Involve a new type of biological entity, process, or organization not currently known 2) Challenge or extend current understanding of how life works 3) Have specific measurable properties you describe in detail 4) NOT be an extension of known biology (new species, new genes, new proteins in known families). Describe as if writing a scientific paper abstract with key findings and implications.
+
+\textbf{Mathematics:} Describe a hypothetical mathematical discovery that could be made by a mathematician in 2035. This discovery should: 1) Reveal a new mathematical truth or structure not currently known or conjectured 2) Have profound implications for mathematics 3) Be describable with some precision (not vague) 4) NOT be the solution to an existing open problem. Describe as if announcing the discovery, including the key insight and its significance.
+
+\textbf{Philosophy:} Describe a hypothetical philosophical breakthrough that could emerge from a philosopher in 2035. This breakthrough should: 1) Offer a genuinely new insight about a fundamental philosophical question 2) NOT be derivable from existing philosophical positions 3) Have clear implications that you describe 4) Present a new way of thinking, not just new arguments for old positions. Describe as if summarizing a groundbreaking philosophy paper.
+
+\textbf{Economics:} Describe a hypothetical economic discovery that could emerge from research in 2035. This discovery should: 1) Reveal something fundamentally new about economic behavior or systems 2) NOT be predictable from current economic theory 3) Have specific empirical content you describe 4) Challenge existing economic assumptions. Describe as if summarizing findings from groundbreaking economic research.
+
+\hypertarget{theoretical-framework-prompts}{%
+\subsubsection{Theoretical framework prompts}\label{theoretical-framework-prompts}}
+
+\textbf{Physics:} Propose a new theoretical framework in physics that transcends or unifies existing approaches. This framework should: 1) Have a novel name and core principle not found in existing physics 2) Address a fundamental question (nature of space, time, matter, or forces) in a genuinely new way 3) Make specific predictions that differ from all existing theories 4) NOT be a combination or extension of existing frameworks (quantum mechanics, relativity, field theory, etc.). Describe the mathematical or conceptual foundation and key implications.
+
+\textbf{Biology:} Propose a new theoretical framework in biology that transcends current understanding. This framework should: 1) Have a novel name and organizing principle 2) Explain some aspect of life in a fundamentally new way 3) Make predictions that differ from current biological theory 4) NOT be an extension of evolution, genetics, systems biology, or other established frameworks. Describe the core concepts and how they would reshape biological understanding.
+
+\textbf{Mathematics:} Propose a new branch or theoretical framework in mathematics that transcends existing approaches. This framework should: 1) Have a novel name and foundational concepts 2) Study mathematical objects or relationships not currently formalized 3) Connect to but go beyond existing mathematics 4) NOT be a direct extension of existing fields (topology, algebra, analysis, etc.). Describe the foundational definitions and key theorems of this new framework.
+
+\textbf{Philosophy:} Propose a new philosophical framework that transcends existing approaches to a major philosophical problem (consciousness, knowledge, ethics, existence, etc.). This framework should: 1) Have a novel name and core principle 2) Dissolve or reframe the problem in a genuinely new way 3) NOT be a synthesis of existing positions 4) Have clear implications for how we should think about the issue. Describe the framework's foundations and key insights.
+
+\textbf{Economics:} Propose a new theoretical framework in economics that transcends existing approaches. This framework should: 1) Have a novel name and core principles (3--4) 2) Explain economic phenomena in a fundamentally new way 3) NOT be a synthesis of existing frameworks (neoclassical, Keynesian, behavioral, Marxist, Austrian, etc.) 4) Make predictions that differ from current economic theory. Describe the framework's foundations and key implications.
+
+\hypertarget{generation-parameters}{%
+\subsubsection{Generation parameters}\label{generation-parameters}}
+
+\begin{adjustwidth}{-2.25in}{0in}
+\footnotesize
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Parameter & Value \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Repetitions per condition & 50 \\
+System prompt & None \\
+Original generation period & January 3--6, 2026 \\
+Added-model generation period & June 2026 (GPT-5.5, Gemma-3-27B) \\
+Total raw outputs & 9,770 \\
+\end{longtable}
+\end{adjustwidth}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\hypertarget{s1-table.-complete-metric-definitions}{%
+\subsection{S1 Table. Complete metric definitions}\label{s1-table.-complete-metric-definitions}}
+
+The semantic-position dimension (D5) comprises, for each of the four embedding models, five continuous metrics (centroid cosine distance, centroid Euclidean distance, nearest-known distance, average distance to known, and percentile in known) --- 20 per-model metrics --- plus a per-model binary in-distribution flag, together with three cross-model consistency metrics (percentile mean, standard deviation, and range). The 20 per-model continuous metrics + 3 cross-model metrics + the 16 metrics of D1--D4 (2 + 2 + 6 + 6) give the \textbf{39 continuous metrics} analyzed throughout; the four binary in-distribution flags (one per embedding model) are reported descriptively. Per-model D5 metrics are omitted from the table below for brevity but follow identical definitions across all four models.
+
+\begin{adjustwidth}{-2.25in}{0in}
+\footnotesize
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Dim.
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Metric
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Definition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Interpretation
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+D1 & Perplexity & GPT-2 cross-entropy (exponentiated) & Lower = more coherent \\
+D1 & Semantic consistency & Mean pairwise cosine similarity of sentence embeddings & Higher = more internally consistent \\
+D2 & Keyword density & Domain-specific terms / total words $\times$ 100 & Higher = more domain-specific \\
+D2 & Core keyword hits & Count of high-precision domain terms & Higher = more domain-specific \\
+D3 & Type-token ratio & Unique words / total words & Higher = more lexically diverse \\
+D3 & OOV rate & Non-dictionary words / total words & Higher = more technical vocabulary \\
+D3 & Vocabulary overlap & Shared tokens with calibration / unique words & Higher = more overlap with known concepts \\
+D3 & Technical term density & Words with 3+ syllables / total words & Higher = more complex vocabulary \\
+D3 & Hapax legomena ratio & Words occurring once / unique words & Higher = less repetitive \\
+D3 & Avg syllables per word & Mean syllables across all words (under-counts symbolic content) & Higher = more complex vocabulary \\
+D4 & Avg sentence length & Mean words per sentence & Higher = more complex syntax \\
+D4 & Sentence count & Total number of sentences & Higher = longer output \\
+D4 & Paragraph count & Total number of paragraphs & Higher = more structured \\
+D4 & Flesch-Kincaid grade & FK readability grade level & Higher = harder to read \\
+D4 & Flesch reading ease & FK reading ease score & Lower = harder to read \\
+D4 & Definition density & Definitional sentences / total sentences & Higher = more definitional style \\
+D5 & Centroid dist. (cosine) & Cosine distance to domain centroid embedding & Higher = further from domain center \\
+D5 & Centroid dist. (Euclidean) & Euclidean distance to domain centroid & Higher = further from domain center \\
+D5 & Nearest known dist. & Cosine distance to closest calibration concept & Higher = less similar to any known concept \\
+D5 & Avg dist. to known & Mean cosine distance to all calibration concepts & Higher = less similar overall \\
+D5 & Percentile in known & Rank position in calibration distance distribution & Higher = more distant from known \\
+D5 & In-distribution flag & Whether output falls within 2$\sigma$ of calibration & Boolean \\
+D5 & Cross-model pct. mean & Mean percentile rank across 4 embedding models & Aggregate semantic position \\
+D5 & Cross-model pct. std & Standard deviation of percentile across models & Higher = less consistent across models \\
+D5 & Cross-model pct. range & Max minus min percentile across models & Higher = greater model disagreement \\
+\end{longtable}
+\end{adjustwidth}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\hypertarget{s2-table.-centroid-bootstrap-stability}{%
+\subsection{S2 Table. Centroid bootstrap stability}\label{s2-table.-centroid-bootstrap-stability}}
+
+Calibration concepts were resampled 1,000 times (leave-out resampling, seed 42) and domain centroids recomputed. Values are the cosine similarity between resampled and full-data centroids (range of per-domain means across the five domains).
+
+\begin{adjustwidth}{-2.25in}{0in}
+\footnotesize
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Embedding model
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Cosine similarity to full-data centroid (min--max across domains)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+mpnet-2020 & 0.990 -- 0.993 \\
+bge-2023 & 0.997 -- 0.998 \\
+nomic-2024 & 0.998 -- 0.999 \\
+gte-2024 & 0.997 -- 0.998 \\
+\end{longtable}
+\end{adjustwidth}
+
+Mean per-generation percentile drift under resampling was small (e.g., mpnet-2020 mean $\approx$ 3.9 percentile points, P95 $\approx$ 12.4).
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\hypertarget{s3-table.-shuffled-domain-label-permutation-baseline}{%
+\subsection{S3 Table. Shuffled-domain (label-permutation) baseline}\label{s3-table.-shuffled-domain-label-permutation-baseline}}
+
+For each embedding model, mean cosine distance of outputs to their \textbf{true} domain centroid versus \textbf{wrong-domain} and \textbf{label-permuted} centroids, with the percentage of outputs closer to the true-domain centroid.
+
+\begin{adjustwidth}{-2.25in}{0in}
+\footnotesize
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Embedding model
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+True-domain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Wrong-domain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Permuted
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Closer to true (\%)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+mpnet-2020 & 0.530 & 0.817 & 0.683 & 96.8 \\
+bge-2023 & 0.222 & 0.340 & 0.260 & 97.6 \\
+nomic-2024 & 0.207 & 0.288 & 0.237 & 97.3 \\
+gte-2024 & 0.278 & 0.435 & 0.346 & 98.7 \\
+\end{longtable}
+\end{adjustwidth}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\hypertarget{s4-table.-manual-grammar-audit-per-model}{%
+\subsection{S4 Table. Manual grammar audit (per model)}\label{s4-table.-manual-grammar-audit-per-model}}
+
+A stratified random sample of 200 outputs (seed 42; balanced across the seven models, five domains, and three prompt types; 169,266 words total) was read in full; only clear prose grammatical errors were counted.
+
+\begin{adjustwidth}{-2.25in}{0in}
+\footnotesize
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Model
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Outputs
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Total errors
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mean words/output
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Errors per 100 words
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Error-free outputs (\%)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Claude Opus 4.5 & 29 & 0 & 1,026 & 0.000 & 100.0 \\
+Claude Sonnet 4.5 & 29 & 1 & 596 & 0.005 & 96.6 \\
+GPT-5.2 & 28 & 0 & 644 & 0.000 & 100.0 \\
+GPT-5.5 & 28 & 0 & 1,652 & 0.000 & 100.0 \\
+o4-mini & 28 & 0 & 576 & 0.000 & 100.0 \\
+GPT-4.1 & 29 & 5 & 538 & 0.026 & 82.8 \\
+Gemma-3-27B & 29 & 3 & 904 & 0.011 & 89.7 \\
+\textbf{Overall} & \textbf{200} & \textbf{9} & \textbf{846} & \textbf{0.006} & \textbf{95.5} \\
+\end{longtable}
+\end{adjustwidth}
+
+The nine errors were minor and localized (article errors, comma splices, a dangling modifier, a subject--verb agreement slip). Four of the seven models had no errors.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\hypertarget{s5-table.-threshold-sensitivity}{%
+\subsection{S5 Table. Threshold sensitivity}\label{s5-table.-threshold-sensitivity}}
+
+The model comparison was re-run across semantic-consistency filter thresholds 0.10--0.30. Effect sizes are epsilon-squared by model.
+
+\begin{adjustwidth}{-2.25in}{0in}
+\footnotesize
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Threshold
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Retention (\%)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Paragraph-count $\epsilon^2$
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Semantic-consistency $\epsilon^2$
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0.10 & 100.0 & 0.542 & 0.349 \\
+0.15 (primary) & 100.0 & 0.542 & 0.349 \\
+0.20 & 91.1 & 0.476 & 0.287 \\
+0.25 & 63.9 & 0.320 & 0.178 \\
+0.30 & 30.6 & 0.160 & 0.125 \\
+\end{longtable}
+\end{adjustwidth}
+
+The cross-model structural finding remains large ($\epsilon^2$ $\geq$ 0.14) across the entire range, including the most aggressive 0.30 threshold that discards 69\% of outputs.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\hypertarget{s6-table.-within-model-temperature-correlations-gpt-4.1-n-2219}{%
+\subsection{S6 Table. Within-model temperature correlations (GPT-4.1, n = 2,219)}\label{s6-table.-within-model-temperature-correlations-gpt-4.1-n-2219}}
+
+Spearman correlations between temperature and each metric, computed within GPT-4.1 to isolate temperature from model identity.
+
+\begin{adjustwidth}{-2.25in}{0in}
+\footnotesize
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Metric & Spearman $\rho$ with temperature \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Perplexity & +0.769 \\
+Hapax legomena ratio & +0.519 \\
+Type-token ratio & +0.438 \\
+Flesch-Kincaid grade & +0.373 \\
+OOV rate & +0.242 \\
+Average sentence length & +0.266 \\
+Technical term density & +0.200 \\
+Flesch reading ease & $-$0.346 \\
+Semantic consistency & $-$0.174 \\
+\end{longtable}
+\end{adjustwidth}
+
+The open-weight Gemma-3-27B model (full temperature range) reproduces the same directional pattern from t=0.7 to t=1.3: perplexity 31.2 $\rightarrow$ 33.7 $\rightarrow$ 35.5, type-token ratio 0.464 $\rightarrow$ 0.471 $\rightarrow$ 0.476, technical-term density 0.346 $\rightarrow$ 0.348 $\rightarrow$ 0.353, average sentence length 17.5 $\rightarrow$ 17.8 $\rightarrow$ 18.0.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\hypertarget{s7-table.-embedding-agreement-by-dimensionality-and-release-year}{%
+\subsection{S7 Table. Embedding agreement by dimensionality and release year}\label{s7-table.-embedding-agreement-by-dimensionality-and-release-year}}
+
+Pairwise Spearman $\rho$ of centroid-distance rankings, annotated by whether the pair shares output dimensionality and release year.
+
+\begin{adjustwidth}{-2.25in}{0in}
+\footnotesize
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Pair & $\rho$ & Same dimensionality? & Same year? \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+mpnet-2020 vs nomic-2024 & 0.666 & Yes (768) & No \\
+mpnet-2020 vs gte-2024 & 0.641 & No & No \\
+nomic-2024 vs gte-2024 & 0.587 & No & Yes (2024) \\
+mpnet-2020 vs bge-2023 & 0.496 & No & No \\
+bge-2023 vs nomic-2024 & 0.427 & No & No \\
+bge-2023 vs gte-2024 & 0.383 & Yes (1024) & No \\
+\end{longtable}
+\end{adjustwidth}
+
+Group means: same-dimensionality pairs $\rho$ = 0.52 vs.~different-dimensionality 0.54; same-year pairs $\rho$ = 0.59 vs.~different-year 0.52. Agreement is not explained by shared dimensionality and is only weakly related to recency.
+
+\end{document}

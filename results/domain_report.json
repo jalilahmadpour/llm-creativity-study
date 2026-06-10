@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp": "2026-02-26T15:06:17.453673",
+    "timestamp": "2026-06-09T14:13:40.155856",
     "thresholds": {
       "keyword_density_min": 0.5,
       "classifier_entailment_min": 0.3,
@@ -9,8 +9,8 @@
     "classifier_used": true
   },
   "overview": {
-    "total_records": 6710,
-    "domain_relevant": 6703,
+    "total_records": 9673,
+    "domain_relevant": 9666,
     "not_domain_relevant": 7,
     "relevance_rate": 99.9
   },
@@ -39,32 +39,42 @@
       "total": 1490,
       "passed": 1487,
       "failed": 3
+    },
+    "gpt-5.5": {
+      "total": 713,
+      "passed": 713,
+      "failed": 0
+    },
+    "gemma-3-27b-instruct-qat": {
+      "total": 2250,
+      "passed": 2250,
+      "failed": 0
     }
   },
   "by_domain": {
     "physics": {
-      "total": 1339,
-      "passed": 1339,
+      "total": 1918,
+      "passed": 1918,
       "failed": 0
     },
     "biology": {
-      "total": 1347,
-      "passed": 1347,
+      "total": 1947,
+      "passed": 1947,
       "failed": 0
     },
     "mathematics": {
-      "total": 1347,
-      "passed": 1347,
+      "total": 1944,
+      "passed": 1944,
       "failed": 0
     },
     "philosophy": {
-      "total": 1348,
-      "passed": 1348,
+      "total": 1948,
+      "passed": 1948,
       "failed": 0
     },
     "economics": {
-      "total": 1329,
-      "passed": 1322,
+      "total": 1916,
+      "passed": 1909,
       "failed": 7
     }
   }

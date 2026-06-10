@@ -6,9 +6,15 @@ authors:
     given-names: Jalil
     orcid: "https://orcid.org/0009-0008-4721-0271"
 type: dataset
-date-released: 2026-02-27
+version: "2.0"
+date-released: 2026-06-10
 url: "https://github.com/jalilahmadpour/llm-creativity-study"
+repository-code: "https://github.com/jalilahmadpour/llm-creativity-study"
 license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20618235
+    description: "Concept DOI (resolves to the latest release)"
 keywords:
   - large language models
   - scientific concept generation

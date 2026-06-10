@@ -1,27 +1,31 @@
-# LLM Creativity Study — Full Pipeline Requirements (Stages 1-8)
+# LLM Creativity Study — Full Pipeline Requirements (Stages 0-12)
 # Install: pip install -r requirements.txt
+# Versions pinned to the published production run for reproducibility (Reviewer #1.6).
 
 # Core
-torch>=2.0
-numpy>=1.24
-tqdm>=4.60
-scipy>=1.10
-pandas>=2.0
+torch==2.4.0
+numpy==1.26.4
+tqdm==4.66.5
+scipy==1.14.1
+pandas==2.2.2
+scikit-learn==1.5.2
+
+# Stage 0: Generation (GPT-5.5 via OpenAI API; open-source via LM Studio — both use this client)
+openai>=1.40
 
 # Stage 2: Coherence (perplexity, semantic consistency)
-transformers>=4.35
-sentence-transformers>=2.2
-# language-tool-python>=2.7  # Optional: requires Java 8+, high failure rate on long texts
+transformers==4.45.2
+sentence-transformers==3.1.1
+# language-tool-python==2.8.1  # installed but DISABLED in production run (see Stage 2 / Reviewer #4.4)
 
 # Stage 4: Domain relevance (zero-shot classifier)
 # Uses cross-encoder/nli-deberta-v3-base via sentence-transformers
 
 # Stage 5: Lexical & structural
-nltk>=3.8
+nltk==3.9.1
 
-# Stage 6: Semantic position (4 embedding models)
-# nomic-embed-text-v1.5 requires:
-einops>=0.7
+# Stage 6: Semantic position (4 embedding models); nomic-embed-text-v1.5 requires:
+einops==0.8.0
 
-# Stage 8: Post-hoc pairwise comparisons
-scikit-posthocs>=0.9
+# Stage 8 + 10 + 11: Post-hoc / non-parametric tests
+scikit-posthocs==0.9.0

@@ -1,616 +1,616 @@
 {
   "perplexity": {
-    "kruskal_wallis_H": 278.05,
-    "kruskal_wallis_p": 4.1933e-61,
-    "epsilon_squared": 0.0415,
+    "kruskal_wallis_H": 466.92,
+    "kruskal_wallis_p": 4.0776e-102,
+    "epsilon_squared": 0.0483,
     "group_medians": {
-      "direct_invention": 35.655,
-      "discovery_framing": 39.78,
-      "theoretical_framework": 35.35
+      "direct_invention": 32.83,
+      "discovery_framing": 38.06,
+      "theoretical_framework": 34.47
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 15.3396,
+        "z": 21.1432,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3017.3,
-        "mean_rank_2": 3906.4
+        "mean_rank_1": 4187.1,
+        "mean_rank_2": 5657.4
       },
       "direct_invention vs theoretical_framework": {
-        "z": 2.0216,
-        "p_raw": 0.043218,
-        "p_adjusted": 0.129654,
-        "significant": false,
-        "mean_rank_1": 3017.3,
-        "mean_rank_2": 3134.2
-      },
-      "discovery_framing vs theoretical_framework": {
-        "z": 13.3441,
+        "z": 6.7237,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3906.4,
-        "mean_rank_2": 3134.2
+        "mean_rank_1": 4187.1,
+        "mean_rank_2": 4654.6
+      },
+      "discovery_framing vs theoretical_framework": {
+        "z": 14.4289,
+        "p_raw": 0.0,
+        "p_adjusted": 0.0,
+        "significant": true,
+        "mean_rank_1": 5657.4,
+        "mean_rank_2": 4654.6
       }
     },
-    "n_significant_pairs": 2,
+    "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "semantic_consistency": {
-    "kruskal_wallis_H": 265.2,
-    "kruskal_wallis_p": 2.5817e-58,
-    "epsilon_squared": 0.0396,
+    "kruskal_wallis_H": 378.32,
+    "kruskal_wallis_p": 7.0562e-83,
+    "epsilon_squared": 0.0391,
     "group_medians": {
-      "direct_invention": 0.2512,
-      "discovery_framing": 0.2805,
-      "theoretical_framework": 0.2733
+      "direct_invention": 0.2531,
+      "discovery_framing": 0.2827,
+      "theoretical_framework": 0.2758
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 15.9993,
+        "z": 18.9137,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2837.6,
-        "mean_rank_2": 3765.0
+        "mean_rank_1": 4084.0,
+        "mean_rank_2": 5399.3
       },
       "direct_invention vs theoretical_framework": {
-        "z": 10.6405,
+        "z": 13.3963,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2837.6,
-        "mean_rank_2": 3453.2
+        "mean_rank_1": 4084.0,
+        "mean_rank_2": 5015.5
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 5.388,
+        "z": 5.5219,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3765.0,
-        "mean_rank_2": 3453.2
+        "mean_rank_1": 5399.3,
+        "mean_rank_2": 5015.5
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "type_token_ratio": {
-    "kruskal_wallis_H": 1109.56,
-    "kruskal_wallis_p": 1.1546e-241,
-    "epsilon_squared": 0.1656,
+    "kruskal_wallis_H": 1626.06,
+    "kruskal_wallis_p": 0.0,
+    "epsilon_squared": 0.1682,
     "group_medians": {
-      "direct_invention": 0.5185,
-      "discovery_framing": 0.5751,
-      "theoretical_framework": 0.4916
+      "direct_invention": 0.4724,
+      "discovery_framing": 0.5465,
+      "theoretical_framework": 0.4671
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 25.4689,
+        "z": 32.774,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2974.3,
-        "mean_rank_2": 4450.6
+        "mean_rank_1": 4164.5,
+        "mean_rank_2": 6443.6
       },
       "direct_invention vs theoretical_framework": {
-        "z": 5.8304,
-        "p_raw": 0.0,
-        "p_adjusted": 0.0,
+        "z": 3.9316,
+        "p_raw": 8.4e-05,
+        "p_adjusted": 0.000253,
         "significant": true,
-        "mean_rank_1": 2974.3,
-        "mean_rank_2": 2636.9
+        "mean_rank_1": 4164.5,
+        "mean_rank_2": 3891.2
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 31.3405,
+        "z": 36.7281,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4450.6,
-        "mean_rank_2": 2636.9
+        "mean_rank_1": 6443.6,
+        "mean_rank_2": 3891.2
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "oov_rate": {
-    "kruskal_wallis_H": 318.61,
-    "kruskal_wallis_p": 6.5392e-70,
-    "epsilon_squared": 0.0475,
+    "kruskal_wallis_H": 592.22,
+    "kruskal_wallis_p": 2.5196e-129,
+    "epsilon_squared": 0.0613,
     "group_medians": {
-      "direct_invention": 0.1973,
-      "discovery_framing": 0.22,
-      "theoretical_framework": 0.1974
+      "direct_invention": 0.1968,
+      "discovery_framing": 0.2204,
+      "theoretical_framework": 0.1991
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 14.1033,
+        "z": 20.443,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3126.9,
-        "mean_rank_2": 3944.4
+        "mean_rank_1": 4387.1,
+        "mean_rank_2": 5808.7
       },
       "direct_invention vs theoretical_framework": {
-        "z": 2.4087,
-        "p_raw": 0.01601,
-        "p_adjusted": 0.048031,
-        "significant": true,
-        "mean_rank_1": 3126.9,
-        "mean_rank_2": 2987.6
+        "z": 1.1956,
+        "p_raw": 0.231836,
+        "p_adjusted": 0.695507,
+        "significant": false,
+        "mean_rank_1": 4387.1,
+        "mean_rank_2": 4303.9
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 16.535,
+        "z": 21.652,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3944.4,
-        "mean_rank_2": 2987.6
+        "mean_rank_1": 5808.7,
+        "mean_rank_2": 4303.9
       }
     },
-    "n_significant_pairs": 3,
+    "n_significant_pairs": 2,
     "n_total_pairs": 3
   },
   "technical_term_density": {
-    "kruskal_wallis_H": 621.21,
-    "kruskal_wallis_p": 1.2741e-135,
-    "epsilon_squared": 0.0927,
+    "kruskal_wallis_H": 1017.35,
+    "kruskal_wallis_p": 1.2149e-221,
+    "epsilon_squared": 0.1053,
     "group_medians": {
-      "direct_invention": 0.3148,
-      "discovery_framing": 0.3571,
-      "theoretical_framework": 0.341
+      "direct_invention": 0.3137,
+      "discovery_framing": 0.356,
+      "theoretical_framework": 0.3422
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 24.7361,
+        "z": 31.3878,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2584.1,
-        "mean_rank_2": 4018.0
+        "mean_rank_1": 3627.1,
+        "mean_rank_2": 5809.8
       },
       "direct_invention vs theoretical_framework": {
-        "z": 15.0309,
+        "z": 20.6214,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2584.1,
-        "mean_rank_2": 3453.8
+        "mean_rank_1": 3627.1,
+        "mean_rank_2": 5061.0
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 9.75,
+        "z": 10.7747,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4018.0,
-        "mean_rank_2": 3453.8
+        "mean_rank_1": 5809.8,
+        "mean_rank_2": 5061.0
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "hapax_legomena_ratio": {
-    "kruskal_wallis_H": 1213.43,
-    "kruskal_wallis_p": 3.2093e-264,
-    "epsilon_squared": 0.1811,
+    "kruskal_wallis_H": 1703.25,
+    "kruskal_wallis_p": 0.0,
+    "epsilon_squared": 0.1762,
     "group_medians": {
-      "direct_invention": 0.6826,
-      "discovery_framing": 0.7321,
-      "theoretical_framework": 0.6798
+      "direct_invention": 0.6638,
+      "discovery_framing": 0.7167,
+      "theoretical_framework": 0.6637
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 29.7698,
+        "z": 35.3103,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2793.0,
-        "mean_rank_2": 4518.6
+        "mean_rank_1": 4033.5,
+        "mean_rank_2": 6489.0
       },
       "direct_invention vs theoretical_framework": {
-        "z": 0.751,
-        "p_raw": 0.45265,
+        "z": 0.8191,
+        "p_raw": 0.412742,
         "p_adjusted": 1.0,
         "significant": false,
-        "mean_rank_1": 2793.0,
-        "mean_rank_2": 2749.5
+        "mean_rank_1": 4033.5,
+        "mean_rank_2": 3976.6
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 30.5704,
+        "z": 36.1517,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4518.6,
-        "mean_rank_2": 2749.5
+        "mean_rank_1": 6489.0,
+        "mean_rank_2": 3976.6
       }
     },
     "n_significant_pairs": 2,
     "n_total_pairs": 3
   },
   "avg_sentence_length": {
-    "kruskal_wallis_H": 1174.45,
-    "kruskal_wallis_p": 9.3527e-256,
-    "epsilon_squared": 0.1752,
+    "kruskal_wallis_H": 1464.19,
+    "kruskal_wallis_p": 0.0,
+    "epsilon_squared": 0.1515,
     "group_medians": {
-      "direct_invention": 11.62,
-      "discovery_framing": 15.655,
-      "theoretical_framework": 12.48
+      "direct_invention": 12.62,
+      "discovery_framing": 17.25,
+      "theoretical_framework": 13.27
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 31.8077,
+        "z": 36.3932,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2644.5,
-        "mean_rank_2": 4488.3
+        "mean_rank_1": 3804.1,
+        "mean_rank_2": 6334.9
       },
       "direct_invention vs theoretical_framework": {
-        "z": 4.885,
-        "p_raw": 1e-06,
-        "p_adjusted": 3e-06,
-        "significant": true,
-        "mean_rank_1": 2644.5,
-        "mean_rank_2": 2927.1
-      },
-      "discovery_framing vs theoretical_framework": {
-        "z": 26.977,
+        "z": 7.9852,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4488.3,
-        "mean_rank_2": 2927.1
+        "mean_rank_1": 3804.1,
+        "mean_rank_2": 4359.4
+      },
+      "discovery_framing vs theoretical_framework": {
+        "z": 28.4263,
+        "p_raw": 0.0,
+        "p_adjusted": 0.0,
+        "significant": true,
+        "mean_rank_1": 6334.9,
+        "mean_rank_2": 4359.4
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "flesch_kincaid_grade": {
-    "kruskal_wallis_H": 977.07,
-    "kruskal_wallis_p": 6.8072e-213,
-    "epsilon_squared": 0.1458,
+    "kruskal_wallis_H": 1512.5,
+    "kruskal_wallis_p": 0.0,
+    "epsilon_squared": 0.1565,
     "group_medians": {
-      "direct_invention": 15.14,
-      "discovery_framing": 17.47,
-      "theoretical_framework": 15.75
+      "direct_invention": 15.32,
+      "discovery_framing": 17.81,
+      "theoretical_framework": 16.16
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 30.5103,
+        "z": 38.6215,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2582.1,
-        "mean_rank_2": 4350.7
+        "mean_rank_1": 3580.9,
+        "mean_rank_2": 6266.7
       },
       "direct_invention vs theoretical_framework": {
-        "z": 9.3946,
+        "z": 15.3776,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2582.1,
-        "mean_rank_2": 3125.6
+        "mean_rank_1": 3580.9,
+        "mean_rank_2": 4650.2
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 21.1689,
+        "z": 23.2595,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4350.7,
-        "mean_rank_2": 3125.6
+        "mean_rank_1": 6266.7,
+        "mean_rank_2": 4650.2
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "flesch_reading_ease": {
-    "kruskal_wallis_H": 678.86,
-    "kruskal_wallis_p": 3.873e-148,
-    "epsilon_squared": 0.1013,
+    "kruskal_wallis_H": 1161.43,
+    "kruskal_wallis_p": 6.28e-253,
+    "epsilon_squared": 0.1202,
     "group_medians": {
-      "direct_invention": 9.38,
-      "discovery_framing": -1.805,
-      "theoretical_framework": 4.36
+      "direct_invention": 9.6,
+      "discovery_framing": -1.79,
+      "theoretical_framework": 3.96
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 26.0229,
+        "z": 34.0768,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4084.2,
-        "mean_rank_2": 2575.8
+        "mean_rank_1": 6028.7,
+        "mean_rank_2": 3659.1
       },
       "direct_invention vs theoretical_framework": {
-        "z": 11.913,
+        "z": 17.4511,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4084.2,
-        "mean_rank_2": 3395.0
+        "mean_rank_1": 6028.7,
+        "mean_rank_2": 4815.3
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 14.1561,
+        "z": 16.6373,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2575.8,
-        "mean_rank_2": 3395.0
+        "mean_rank_1": 3659.1,
+        "mean_rank_2": 4815.3
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "definition_density": {
-    "kruskal_wallis_H": 328.76,
-    "kruskal_wallis_p": 4.0852e-72,
-    "epsilon_squared": 0.0491,
+    "kruskal_wallis_H": 381.89,
+    "kruskal_wallis_p": 1.1836e-83,
+    "epsilon_squared": 0.0395,
     "group_medians": {
-      "direct_invention": 0.05,
-      "discovery_framing": 0.04,
-      "theoretical_framework": 0.0667
+      "direct_invention": 0.0526,
+      "discovery_framing": 0.0455,
+      "theoretical_framework": 0.0682
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 6.7062,
+        "z": 6.9801,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3264.6,
-        "mean_rank_2": 2875.8
+        "mean_rank_1": 4710.4,
+        "mean_rank_2": 4225.0
       },
       "direct_invention vs theoretical_framework": {
-        "z": 11.1795,
+        "z": 12.2834,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3264.6,
-        "mean_rank_2": 3911.4
+        "mean_rank_1": 4710.4,
+        "mean_rank_2": 5564.5
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 17.8945,
+        "z": 19.2745,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2875.8,
-        "mean_rank_2": 3911.4
+        "mean_rank_1": 4225.0,
+        "mean_rank_2": 5564.5
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "sentence_count": {
-    "kruskal_wallis_H": 1641.28,
+    "kruskal_wallis_H": 2221.87,
     "kruskal_wallis_p": 0.0,
-    "epsilon_squared": 0.2449,
+    "epsilon_squared": 0.2299,
     "group_medians": {
-      "direct_invention": 57.0,
-      "discovery_framing": 29.0,
-      "theoretical_framework": 58.0
+      "direct_invention": 60.0,
+      "discovery_framing": 34.0,
+      "theoretical_framework": 60.0
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 31.4763,
+        "z": 38.5377,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3836.1,
-        "mean_rank_2": 2011.6
+        "mean_rank_1": 5629.9,
+        "mean_rank_2": 2950.0
       },
       "direct_invention vs theoretical_framework": {
-        "z": 6.3124,
-        "p_raw": 0.0,
-        "p_adjusted": 0.0,
+        "z": 4.2008,
+        "p_raw": 2.7e-05,
+        "p_adjusted": 8e-05,
         "significant": true,
-        "mean_rank_1": 3836.1,
-        "mean_rank_2": 4201.3
+        "mean_rank_1": 5629.9,
+        "mean_rank_2": 5922.0
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 37.8399,
+        "z": 42.7647,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2011.6,
-        "mean_rank_2": 4201.3
+        "mean_rank_1": 2950.0,
+        "mean_rank_2": 5922.0
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "paragraph_count": {
-    "kruskal_wallis_H": 1094.41,
-    "kruskal_wallis_p": 2.2486e-238,
-    "epsilon_squared": 0.1633,
+    "kruskal_wallis_H": 1234.48,
+    "kruskal_wallis_p": 8.6345e-269,
+    "epsilon_squared": 0.1277,
     "group_medians": {
-      "direct_invention": 27.0,
+      "direct_invention": 24.0,
       "discovery_framing": 16.0,
-      "theoretical_framework": 32.0
+      "theoretical_framework": 28.0
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 22.0744,
+        "z": 24.1814,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3578.3,
-        "mean_rank_2": 2298.8
+        "mean_rank_1": 5163.6,
+        "mean_rank_2": 3482.0
       },
       "direct_invention vs theoretical_framework": {
-        "z": 10.2678,
+        "z": 9.9486,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3578.3,
-        "mean_rank_2": 4172.4
+        "mean_rank_1": 5163.6,
+        "mean_rank_2": 5855.3
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 32.3768,
+        "z": 34.1504,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2298.8,
-        "mean_rank_2": 4172.4
+        "mean_rank_1": 3482.0,
+        "mean_rank_2": 5855.3
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "centroid_distance_cosine__mpnet-2020": {
-    "kruskal_wallis_H": 894.27,
-    "kruskal_wallis_p": 6.4829e-195,
-    "epsilon_squared": 0.1334,
+    "kruskal_wallis_H": 927.76,
+    "kruskal_wallis_p": 3.4564e-202,
+    "epsilon_squared": 0.096,
     "group_medians": {
-      "direct_invention": 0.5668,
-      "discovery_framing": 0.4816,
-      "theoretical_framework": 0.5187
+      "direct_invention": 0.5572,
+      "discovery_framing": 0.4849,
+      "theoretical_framework": 0.5144
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 29.7917,
+        "z": 29.9326,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4258.6,
-        "mean_rank_2": 2531.7
+        "mean_rank_1": 5988.6,
+        "mean_rank_2": 3907.1
       },
       "direct_invention vs theoretical_framework": {
-        "z": 17.162,
+        "z": 19.8658,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4258.6,
-        "mean_rank_2": 3265.6
+        "mean_rank_1": 5988.6,
+        "mean_rank_2": 4607.3
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 12.6835,
+        "z": 10.0746,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2531.7,
-        "mean_rank_2": 3265.6
+        "mean_rank_1": 3907.1,
+        "mean_rank_2": 4607.3
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "centroid_distance_euclidean__mpnet-2020": {
-    "kruskal_wallis_H": 894.27,
-    "kruskal_wallis_p": 6.487e-195,
-    "epsilon_squared": 0.1334,
+    "kruskal_wallis_H": 927.76,
+    "kruskal_wallis_p": 3.4584e-202,
+    "epsilon_squared": 0.096,
     "group_medians": {
-      "direct_invention": 1.0647,
-      "discovery_framing": 0.9814,
-      "theoretical_framework": 1.0186
+      "direct_invention": 1.0557,
+      "discovery_framing": 0.9848,
+      "theoretical_framework": 1.0143
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 29.7917,
+        "z": 29.9326,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4258.6,
-        "mean_rank_2": 2531.7
+        "mean_rank_1": 5988.6,
+        "mean_rank_2": 3907.1
       },
       "direct_invention vs theoretical_framework": {
-        "z": 17.1619,
+        "z": 19.8657,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4258.6,
-        "mean_rank_2": 3265.6
+        "mean_rank_1": 5988.6,
+        "mean_rank_2": 4607.3
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 12.6835,
+        "z": 10.0746,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2531.7,
-        "mean_rank_2": 3265.6
+        "mean_rank_1": 3907.1,
+        "mean_rank_2": 4607.3
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "nearest_known_distance_cosine__mpnet-2020": {
-    "kruskal_wallis_H": 762.85,
-    "kruskal_wallis_p": 2.2335e-166,
-    "epsilon_squared": 0.1138,
+    "kruskal_wallis_H": 1094.69,
+    "kruskal_wallis_p": 1.9571e-238,
+    "epsilon_squared": 0.1133,
     "group_medians": {
-      "direct_invention": 0.5683,
-      "discovery_framing": 0.4775,
-      "theoretical_framework": 0.5082
+      "direct_invention": 0.5609,
+      "discovery_framing": 0.4716,
+      "theoretical_framework": 0.5075
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 27.6195,
+        "z": 33.0623,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4154.2,
-        "mean_rank_2": 2553.2
+        "mean_rank_1": 5959.1,
+        "mean_rank_2": 3660.0
       },
       "direct_invention vs theoretical_framework": {
-        "z": 13.9369,
+        "z": 15.4649,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4154.2,
-        "mean_rank_2": 3347.9
+        "mean_rank_1": 5959.1,
+        "mean_rank_2": 4883.8
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 13.7319,
+        "z": 17.6095,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2553.2,
-        "mean_rank_2": 3347.9
+        "mean_rank_1": 3660.0,
+        "mean_rank_2": 4883.8
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "avg_distance_to_known_cosine__mpnet-2020": {
-    "kruskal_wallis_H": 757.73,
-    "kruskal_wallis_p": 2.886e-165,
-    "epsilon_squared": 0.1131,
+    "kruskal_wallis_H": 795.48,
+    "kruskal_wallis_p": 1.8342e-173,
+    "epsilon_squared": 0.0823,
     "group_medians": {
-      "direct_invention": 0.7533,
-      "discovery_framing": 0.6989,
-      "theoretical_framework": 0.7255
+      "direct_invention": 0.7472,
+      "discovery_framing": 0.7027,
+      "theoretical_framework": 0.7215
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 27.3623,
+        "z": 27.5856,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4195.1,
-        "mean_rank_2": 2609.0
+        "mean_rank_1": 5911.7,
+        "mean_rank_2": 3993.4
       },
       "direct_invention vs theoretical_framework": {
-        "z": 16.3031,
+        "z": 18.895,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4195.1,
-        "mean_rank_2": 3251.9
+        "mean_rank_1": 5911.7,
+        "mean_rank_2": 4597.8
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 11.1087,
+        "z": 8.6975,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2609.0,
-        "mean_rank_2": 3251.9
+        "mean_rank_1": 3993.4,
+        "mean_rank_2": 4597.8
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "percentile_in_known__mpnet-2020": {
-    "kruskal_wallis_H": 660.19,
-    "kruskal_wallis_p": 4.3798e-144,
-    "epsilon_squared": 0.0985,
+    "kruskal_wallis_H": 640.08,
+    "kruskal_wallis_p": 1.0183e-139,
+    "epsilon_squared": 0.0662,
     "group_medians": {
       "direct_invention": 93.55,
       "discovery_framing": 80.65,
@@ -618,379 +618,379 @@
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 25.5018,
+        "z": 25.1093,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4073.0,
-        "mean_rank_2": 2594.7
+        "mean_rank_1": 5734.3,
+        "mean_rank_2": 3988.2
       },
       "direct_invention vs theoretical_framework": {
-        "z": 11.85,
+        "z": 13.7259,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4073.0,
-        "mean_rank_2": 3387.4
+        "mean_rank_1": 5734.3,
+        "mean_rank_2": 4779.9
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 13.6971,
+        "z": 11.3915,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2594.7,
-        "mean_rank_2": 3387.4
+        "mean_rank_1": 3988.2,
+        "mean_rank_2": 4779.9
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "centroid_distance_cosine__bge-2023": {
-    "kruskal_wallis_H": 352.19,
-    "kruskal_wallis_p": 3.3333e-77,
-    "epsilon_squared": 0.0526,
+    "kruskal_wallis_H": 535.86,
+    "kruskal_wallis_p": 4.3633e-117,
+    "epsilon_squared": 0.0554,
     "group_medians": {
-      "direct_invention": 0.2239,
-      "discovery_framing": 0.209,
-      "theoretical_framework": 0.2124
+      "direct_invention": 0.2271,
+      "discovery_framing": 0.2119,
+      "theoretical_framework": 0.2197
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 18.2672,
+        "z": 23.1379,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3953.3,
-        "mean_rank_2": 2894.5
+        "mean_rank_1": 5624.7,
+        "mean_rank_2": 4015.7
       },
       "direct_invention vs theoretical_framework": {
-        "z": 12.8698,
+        "z": 10.9726,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3953.3,
-        "mean_rank_2": 3208.7
+        "mean_rank_1": 5624.7,
+        "mean_rank_2": 4861.8
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 5.4309,
+        "z": 12.1737,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2894.5,
-        "mean_rank_2": 3208.7
+        "mean_rank_1": 4015.7,
+        "mean_rank_2": 4861.8
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "centroid_distance_euclidean__bge-2023": {
-    "kruskal_wallis_H": 352.19,
-    "kruskal_wallis_p": 3.3294e-77,
-    "epsilon_squared": 0.0526,
+    "kruskal_wallis_H": 535.86,
+    "kruskal_wallis_p": 4.3521e-117,
+    "epsilon_squared": 0.0554,
     "group_medians": {
-      "direct_invention": 0.6692,
-      "discovery_framing": 0.6465,
-      "theoretical_framework": 0.6518
+      "direct_invention": 0.6739,
+      "discovery_framing": 0.651,
+      "theoretical_framework": 0.6629
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 18.2673,
+        "z": 23.138,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3953.3,
-        "mean_rank_2": 2894.5
+        "mean_rank_1": 5624.7,
+        "mean_rank_2": 4015.7
       },
       "direct_invention vs theoretical_framework": {
-        "z": 12.8698,
+        "z": 10.9727,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3953.3,
-        "mean_rank_2": 3208.7
+        "mean_rank_1": 5624.7,
+        "mean_rank_2": 4861.8
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 5.431,
+        "z": 12.1738,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2894.5,
-        "mean_rank_2": 3208.7
+        "mean_rank_1": 4015.7,
+        "mean_rank_2": 4861.8
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "nearest_known_distance_cosine__bge-2023": {
-    "kruskal_wallis_H": 335.49,
-    "kruskal_wallis_p": 1.413e-73,
-    "epsilon_squared": 0.0501,
+    "kruskal_wallis_H": 592.55,
+    "kruskal_wallis_p": 2.1402e-129,
+    "epsilon_squared": 0.0613,
     "group_medians": {
-      "direct_invention": 0.2972,
-      "discovery_framing": 0.2714,
-      "theoretical_framework": 0.2774
+      "direct_invention": 0.2971,
+      "discovery_framing": 0.2713,
+      "theoretical_framework": 0.2817
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 18.2678,
+        "z": 23.7782,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3858.9,
-        "mean_rank_2": 2800.0
+        "mean_rank_1": 5556.5,
+        "mean_rank_2": 3903.0
       },
       "direct_invention vs theoretical_framework": {
-        "z": 7.9947,
+        "z": 7.3928,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3858.9,
-        "mean_rank_2": 3396.3
+        "mean_rank_1": 5556.5,
+        "mean_rank_2": 5042.5
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 10.3055,
+        "z": 16.3962,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2800.0,
-        "mean_rank_2": 3396.3
+        "mean_rank_1": 3903.0,
+        "mean_rank_2": 5042.5
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "avg_distance_to_known_cosine__bge-2023": {
-    "kruskal_wallis_H": 290.78,
-    "kruskal_wallis_p": 7.2218e-64,
-    "epsilon_squared": 0.0434,
+    "kruskal_wallis_H": 451.98,
+    "kruskal_wallis_p": 7.1489e-99,
+    "epsilon_squared": 0.0468,
     "group_medians": {
-      "direct_invention": 0.3851,
-      "discovery_framing": 0.3716,
-      "theoretical_framework": 0.3726
+      "direct_invention": 0.3882,
+      "discovery_framing": 0.3736,
+      "theoretical_framework": 0.3805
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 16.5279,
+        "z": 21.2598,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3901.2,
-        "mean_rank_2": 2943.1
+        "mean_rank_1": 5573.9,
+        "mean_rank_2": 4095.5
       },
       "direct_invention vs theoretical_framework": {
-        "z": 11.908,
+        "z": 10.661,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3901.2,
-        "mean_rank_2": 3212.2
+        "mean_rank_1": 5573.9,
+        "mean_rank_2": 4832.6
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 4.6502,
-        "p_raw": 3e-06,
-        "p_adjusted": 1e-05,
+        "z": 10.6062,
+        "p_raw": 0.0,
+        "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2943.1,
-        "mean_rank_2": 3212.2
+        "mean_rank_1": 4095.5,
+        "mean_rank_2": 4832.6
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "percentile_in_known__bge-2023": {
-    "kruskal_wallis_H": 461.22,
-    "kruskal_wallis_p": 7.0354e-101,
-    "epsilon_squared": 0.0688,
+    "kruskal_wallis_H": 643.94,
+    "kruskal_wallis_p": 1.48e-140,
+    "epsilon_squared": 0.0666,
     "group_medians": {
-      "direct_invention": 67.74,
+      "direct_invention": 70.97,
       "discovery_framing": 58.06,
-      "theoretical_framework": 61.29
+      "theoretical_framework": 64.52
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 20.1266,
+        "z": 25.1515,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4058.8,
-        "mean_rank_2": 2892.1
+        "mean_rank_1": 5769.5,
+        "mean_rank_2": 4020.5
       },
       "direct_invention vs theoretical_framework": {
-        "z": 16.4629,
+        "z": 15.2005,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4058.8,
-        "mean_rank_2": 3106.3
+        "mean_rank_1": 5769.5,
+        "mean_rank_2": 4712.6
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 3.7011,
-        "p_raw": 0.000215,
-        "p_adjusted": 0.000644,
+        "z": 9.9583,
+        "p_raw": 0.0,
+        "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2892.1,
-        "mean_rank_2": 3106.3
+        "mean_rank_1": 4020.5,
+        "mean_rank_2": 4712.6
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "centroid_distance_cosine__nomic-2024": {
-    "kruskal_wallis_H": 1450.57,
+    "kruskal_wallis_H": 1815.81,
     "kruskal_wallis_p": 0.0,
-    "epsilon_squared": 0.2164,
+    "epsilon_squared": 0.1879,
     "group_medians": {
-      "direct_invention": 0.2186,
-      "discovery_framing": 0.186,
-      "theoretical_framework": 0.1998
+      "direct_invention": 0.2192,
+      "discovery_framing": 0.1876,
+      "theoretical_framework": 0.2019
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 38.0255,
+        "z": 42.5654,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4489.7,
-        "mean_rank_2": 2285.5
+        "mean_rank_1": 6355.3,
+        "mean_rank_2": 3395.3
       },
       "direct_invention vs theoretical_framework": {
-        "z": 20.9034,
+        "z": 23.0388,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4489.7,
-        "mean_rank_2": 3280.3
+        "mean_rank_1": 6355.3,
+        "mean_rank_2": 4753.3
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 17.1905,
+        "z": 19.5405,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2285.5,
-        "mean_rank_2": 3280.3
+        "mean_rank_1": 3395.3,
+        "mean_rank_2": 4753.3
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "centroid_distance_euclidean__nomic-2024": {
-    "kruskal_wallis_H": 1450.57,
+    "kruskal_wallis_H": 1815.81,
     "kruskal_wallis_p": 0.0,
-    "epsilon_squared": 0.2164,
+    "epsilon_squared": 0.1879,
     "group_medians": {
-      "direct_invention": 0.6612,
-      "discovery_framing": 0.6099,
-      "theoretical_framework": 0.6321
+      "direct_invention": 0.6621,
+      "discovery_framing": 0.6126,
+      "theoretical_framework": 0.6354
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 38.0254,
+        "z": 42.5653,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4489.7,
-        "mean_rank_2": 2285.5
+        "mean_rank_1": 6355.3,
+        "mean_rank_2": 3395.3
       },
       "direct_invention vs theoretical_framework": {
-        "z": 20.9033,
+        "z": 23.0387,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4489.7,
-        "mean_rank_2": 3280.3
+        "mean_rank_1": 6355.3,
+        "mean_rank_2": 4753.3
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 17.1905,
+        "z": 19.5405,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2285.5,
-        "mean_rank_2": 3280.3
+        "mean_rank_1": 3395.3,
+        "mean_rank_2": 4753.3
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "nearest_known_distance_cosine__nomic-2024": {
-    "kruskal_wallis_H": 953.89,
-    "kruskal_wallis_p": 7.3231e-208,
-    "epsilon_squared": 0.1423,
+    "kruskal_wallis_H": 1346.36,
+    "kruskal_wallis_p": 4.3768e-293,
+    "epsilon_squared": 0.1393,
     "group_medians": {
-      "direct_invention": 0.2652,
-      "discovery_framing": 0.2282,
-      "theoretical_framework": 0.2419
+      "direct_invention": 0.2635,
+      "discovery_framing": 0.2284,
+      "theoretical_framework": 0.2432
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 30.7143,
+        "z": 36.6157,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4296.2,
-        "mean_rank_2": 2515.8
+        "mean_rank_1": 6155.8,
+        "mean_rank_2": 3609.5
       },
       "direct_invention vs theoretical_framework": {
-        "z": 18.1873,
+        "z": 20.3874,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4296.2,
-        "mean_rank_2": 3244.0
+        "mean_rank_1": 6155.8,
+        "mean_rank_2": 4738.1
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 12.5825,
+        "z": 16.2399,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2515.8,
-        "mean_rank_2": 3244.0
+        "mean_rank_1": 3609.5,
+        "mean_rank_2": 4738.1
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "avg_distance_to_known_cosine__nomic-2024": {
-    "kruskal_wallis_H": 1296.49,
-    "kruskal_wallis_p": 2.9563e-282,
-    "epsilon_squared": 0.1934,
+    "kruskal_wallis_H": 1682.28,
+    "kruskal_wallis_p": 0.0,
+    "epsilon_squared": 0.1741,
     "group_medians": {
-      "direct_invention": 0.3339,
-      "discovery_framing": 0.3036,
-      "theoretical_framework": 0.3196
+      "direct_invention": 0.3332,
+      "discovery_framing": 0.3047,
+      "theoretical_framework": 0.3202
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 35.9894,
+        "z": 40.9954,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4413.4,
-        "mean_rank_2": 2327.3
+        "mean_rank_1": 6286.3,
+        "mean_rank_2": 3435.5
       },
       "direct_invention vs theoretical_framework": {
-        "z": 18.9907,
+        "z": 21.6378,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4413.4,
-        "mean_rank_2": 3314.7
+        "mean_rank_1": 6286.3,
+        "mean_rank_2": 4781.8
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 17.0632,
+        "z": 19.3713,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2327.3,
-        "mean_rank_2": 3314.7
+        "mean_rank_1": 3435.5,
+        "mean_rank_2": 4781.8
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "percentile_in_known__nomic-2024": {
-    "kruskal_wallis_H": 1137.3,
-    "kruskal_wallis_p": 1.09e-247,
-    "epsilon_squared": 0.1697,
+    "kruskal_wallis_H": 1263.81,
+    "kruskal_wallis_p": 3.6892e-275,
+    "epsilon_squared": 0.1308,
     "group_medians": {
       "direct_invention": 100.0,
       "discovery_framing": 93.55,
@@ -998,189 +998,189 @@
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 32.2993,
+        "z": 33.7564,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4215.4,
-        "mean_rank_2": 2343.2
+        "mean_rank_1": 5905.1,
+        "mean_rank_2": 3557.7
       },
       "direct_invention vs theoretical_framework": {
-        "z": 12.4417,
+        "z": 12.4435,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4215.4,
-        "mean_rank_2": 3495.6
+        "mean_rank_1": 5905.1,
+        "mean_rank_2": 5039.9
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 19.9144,
+        "z": 21.3271,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2343.2,
-        "mean_rank_2": 3495.6
+        "mean_rank_1": 3557.7,
+        "mean_rank_2": 5039.9
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "centroid_distance_cosine__gte-2024": {
-    "kruskal_wallis_H": 412.91,
-    "kruskal_wallis_p": 2.1724e-90,
-    "epsilon_squared": 0.0616,
+    "kruskal_wallis_H": 389.12,
+    "kruskal_wallis_p": 3.19e-85,
+    "epsilon_squared": 0.0403,
     "group_medians": {
-      "direct_invention": 0.2825,
-      "discovery_framing": 0.259,
-      "theoretical_framework": 0.2791
+      "direct_invention": 0.2772,
+      "discovery_framing": 0.2623,
+      "theoretical_framework": 0.2752
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 18.7655,
+        "z": 18.2046,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3764.9,
-        "mean_rank_2": 2677.1
+        "mean_rank_1": 5314.6,
+        "mean_rank_2": 4048.6
       },
       "direct_invention vs theoretical_framework": {
-        "z": 2.6486,
-        "p_raw": 0.008083,
-        "p_adjusted": 0.024248,
+        "z": 2.5364,
+        "p_raw": 0.0112,
+        "p_adjusted": 0.033599,
         "significant": true,
-        "mean_rank_1": 3764.9,
-        "mean_rank_2": 3611.6
+        "mean_rank_1": 5314.6,
+        "mean_rank_2": 5138.2
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 16.1489,
+        "z": 15.6781,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2677.1,
-        "mean_rank_2": 3611.6
+        "mean_rank_1": 4048.6,
+        "mean_rank_2": 5138.2
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "centroid_distance_euclidean__gte-2024": {
-    "kruskal_wallis_H": 412.91,
-    "kruskal_wallis_p": 2.1716e-90,
-    "epsilon_squared": 0.0616,
+    "kruskal_wallis_H": 389.12,
+    "kruskal_wallis_p": 3.1907e-85,
+    "epsilon_squared": 0.0403,
     "group_medians": {
-      "direct_invention": 0.7517,
-      "discovery_framing": 0.7197,
-      "theoretical_framework": 0.7471
+      "direct_invention": 0.7446,
+      "discovery_framing": 0.7244,
+      "theoretical_framework": 0.7419
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 18.7656,
+        "z": 18.2046,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3764.9,
-        "mean_rank_2": 2677.1
+        "mean_rank_1": 5314.6,
+        "mean_rank_2": 4048.6
       },
       "direct_invention vs theoretical_framework": {
-        "z": 2.6486,
-        "p_raw": 0.008082,
-        "p_adjusted": 0.024245,
+        "z": 2.5364,
+        "p_raw": 0.0112,
+        "p_adjusted": 0.033599,
         "significant": true,
-        "mean_rank_1": 3764.9,
-        "mean_rank_2": 3611.6
+        "mean_rank_1": 5314.6,
+        "mean_rank_2": 5138.2
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 16.1489,
+        "z": 15.6781,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2677.1,
-        "mean_rank_2": 3611.6
+        "mean_rank_1": 4048.6,
+        "mean_rank_2": 5138.2
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "nearest_known_distance_cosine__gte-2024": {
-    "kruskal_wallis_H": 191.85,
-    "kruskal_wallis_p": 2.1905e-42,
-    "epsilon_squared": 0.0286,
+    "kruskal_wallis_H": 237.38,
+    "kruskal_wallis_p": 2.8366e-52,
+    "epsilon_squared": 0.0246,
     "group_medians": {
-      "direct_invention": 0.3194,
-      "discovery_framing": 0.2964,
-      "theoretical_framework": 0.3101
+      "direct_invention": 0.3124,
+      "discovery_framing": 0.2932,
+      "theoretical_framework": 0.3056
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 12.8261,
+        "z": 14.3508,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3635.9,
-        "mean_rank_2": 2892.4
+        "mean_rank_1": 5220.4,
+        "mean_rank_2": 4222.5
       },
       "direct_invention vs theoretical_framework": {
-        "z": 1.8962,
-        "p_raw": 0.057936,
-        "p_adjusted": 0.173807,
+        "z": 2.33,
+        "p_raw": 0.019809,
+        "p_adjusted": 0.059426,
         "significant": false,
-        "mean_rank_1": 3635.9,
-        "mean_rank_2": 3526.2
+        "mean_rank_1": 5220.4,
+        "mean_rank_2": 5058.4
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 10.9518,
+        "z": 12.0285,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2892.4,
-        "mean_rank_2": 3526.2
+        "mean_rank_1": 4222.5,
+        "mean_rank_2": 5058.4
       }
     },
     "n_significant_pairs": 2,
     "n_total_pairs": 3
   },
   "avg_distance_to_known_cosine__gte-2024": {
-    "kruskal_wallis_H": 303.06,
-    "kruskal_wallis_p": 1.5524e-66,
-    "epsilon_squared": 0.0452,
+    "kruskal_wallis_H": 283.25,
+    "kruskal_wallis_p": 3.1045e-62,
+    "epsilon_squared": 0.0293,
     "group_medians": {
-      "direct_invention": 0.4256,
-      "discovery_framing": 0.4054,
-      "theoretical_framework": 0.4205
+      "direct_invention": 0.4225,
+      "discovery_framing": 0.4097,
+      "theoretical_framework": 0.4193
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 16.6074,
+        "z": 16.2118,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3745.5,
-        "mean_rank_2": 2782.9
+        "mean_rank_1": 5307.0,
+        "mean_rank_2": 4179.6
       },
       "direct_invention vs theoretical_framework": {
-        "z": 3.7965,
-        "p_raw": 0.000147,
-        "p_adjusted": 0.00044,
+        "z": 4.2023,
+        "p_raw": 2.6e-05,
+        "p_adjusted": 7.9e-05,
         "significant": true,
-        "mean_rank_1": 3745.5,
-        "mean_rank_2": 3525.9
+        "mean_rank_1": 5307.0,
+        "mean_rank_2": 5014.8
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 12.8395,
+        "z": 12.0173,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2782.9,
-        "mean_rank_2": 3525.9
+        "mean_rank_1": 4179.6,
+        "mean_rank_2": 5014.8
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "percentile_in_known__gte-2024": {
-    "kruskal_wallis_H": 388.52,
-    "kruskal_wallis_p": 4.3097e-85,
-    "epsilon_squared": 0.058,
+    "kruskal_wallis_H": 484.48,
+    "kruskal_wallis_p": 6.2507e-106,
+    "epsilon_squared": 0.0501,
     "group_medians": {
       "direct_invention": 96.77,
       "discovery_framing": 87.1,
@@ -1188,145 +1188,145 @@
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 15.0455,
+        "z": 15.0243,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 3582.2,
-        "mean_rank_2": 2710.1
+        "mean_rank_1": 5041.6,
+        "mean_rank_2": 3996.9
       },
       "direct_invention vs theoretical_framework": {
-        "z": 3.0784,
-        "p_raw": 0.002081,
-        "p_adjusted": 0.006243,
-        "significant": true,
-        "mean_rank_1": 3582.2,
-        "mean_rank_2": 3760.3
-      },
-      "discovery_framing vs theoretical_framework": {
-        "z": 18.1485,
+        "z": 6.0491,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2710.1,
-        "mean_rank_2": 3760.3
+        "mean_rank_1": 5041.6,
+        "mean_rank_2": 5462.3
+      },
+      "discovery_framing vs theoretical_framework": {
+        "z": 21.086,
+        "p_raw": 0.0,
+        "p_adjusted": 0.0,
+        "significant": true,
+        "mean_rank_1": 3996.9,
+        "mean_rank_2": 5462.3
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "cross_model_percentile_mean": {
-    "kruskal_wallis_H": 778.26,
-    "kruskal_wallis_p": 1.0053e-169,
-    "epsilon_squared": 0.1161,
+    "kruskal_wallis_H": 896.22,
+    "kruskal_wallis_p": 2.4485e-195,
+    "epsilon_squared": 0.0927,
     "group_medians": {
       "direct_invention": 86.29,
-      "discovery_framing": 77.42,
-      "theoretical_framework": 83.06
+      "discovery_framing": 78.23,
+      "theoretical_framework": 83.87
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 27.8827,
+        "z": 29.8372,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4147.8,
-        "mean_rank_2": 2531.6
+        "mean_rank_1": 5824.4,
+        "mean_rank_2": 3749.5
       },
       "direct_invention vs theoretical_framework": {
-        "z": 13.3456,
+        "z": 12.8794,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 4147.8,
-        "mean_rank_2": 3375.7
+        "mean_rank_1": 5824.4,
+        "mean_rank_2": 4928.8
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 14.5868,
+        "z": 16.9694,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2531.6,
-        "mean_rank_2": 3375.7
+        "mean_rank_1": 3749.5,
+        "mean_rank_2": 4928.8
       }
     },
     "n_significant_pairs": 3,
     "n_total_pairs": 3
   },
   "cross_model_percentile_std": {
-    "kruskal_wallis_H": 264.84,
-    "kruskal_wallis_p": 3.0977e-58,
-    "epsilon_squared": 0.0395,
+    "kruskal_wallis_H": 392.83,
+    "kruskal_wallis_p": 4.9958e-86,
+    "epsilon_squared": 0.0406,
     "group_medians": {
-      "direct_invention": 12.99,
-      "discovery_framing": 15.13,
-      "theoretical_framework": 16.03
+      "direct_invention": 11.4,
+      "discovery_framing": 14.15,
+      "theoretical_framework": 14.49
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 11.4087,
+        "z": 16.7487,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2826.8,
-        "mean_rank_2": 3488.2
+        "mean_rank_1": 4037.7,
+        "mean_rank_2": 5202.4
       },
       "direct_invention vs theoretical_framework": {
-        "z": 15.7575,
+        "z": 17.5572,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2826.8,
-        "mean_rank_2": 3738.5
+        "mean_rank_1": 4037.7,
+        "mean_rank_2": 5258.5
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 4.3261,
-        "p_raw": 1.5e-05,
-        "p_adjusted": 4.6e-05,
-        "significant": true,
-        "mean_rank_1": 3488.2,
-        "mean_rank_2": 3738.5
+        "z": 0.8077,
+        "p_raw": 0.419284,
+        "p_adjusted": 1.0,
+        "significant": false,
+        "mean_rank_1": 5202.4,
+        "mean_rank_2": 5258.5
       }
     },
-    "n_significant_pairs": 3,
+    "n_significant_pairs": 2,
     "n_total_pairs": 3
   },
   "cross_model_percentile_range": {
-    "kruskal_wallis_H": 238.36,
-    "kruskal_wallis_p": 1.743e-52,
-    "epsilon_squared": 0.0356,
+    "kruskal_wallis_H": 360.05,
+    "kruskal_wallis_p": 6.5578e-79,
+    "epsilon_squared": 0.0373,
     "group_medians": {
-      "direct_invention": 32.26,
-      "discovery_framing": 38.71,
-      "theoretical_framework": 38.71
+      "direct_invention": 29.03,
+      "discovery_framing": 35.48,
+      "theoretical_framework": 35.48
     },
     "pairwise_comparisons": {
       "direct_invention vs discovery_framing": {
-        "z": 11.3743,
+        "z": 16.4444,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2847.8,
-        "mean_rank_2": 3507.1
+        "mean_rank_1": 4071.6,
+        "mean_rank_2": 5215.2
       },
       "direct_invention vs theoretical_framework": {
-        "z": 14.7127,
+        "z": 16.3987,
         "p_raw": 0.0,
         "p_adjusted": 0.0,
         "significant": true,
-        "mean_rank_1": 2847.8,
-        "mean_rank_2": 3699.0
+        "mean_rank_1": 4071.6,
+        "mean_rank_2": 5211.9
       },
       "discovery_framing vs theoretical_framework": {
-        "z": 3.3161,
-        "p_raw": 0.000913,
-        "p_adjusted": 0.002739,
-        "significant": true,
-        "mean_rank_1": 3507.1,
-        "mean_rank_2": 3699.0
+        "z": 0.047,
+        "p_raw": 0.962534,
+        "p_adjusted": 1.0,
+        "significant": false,
+        "mean_rank_1": 5215.2,
+        "mean_rank_2": 5211.9
       }
     },
-    "n_significant_pairs": 3,
+    "n_significant_pairs": 2,
     "n_total_pairs": 3
   }
 }

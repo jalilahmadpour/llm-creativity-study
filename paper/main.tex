@@ -1,0 +1,420 @@
+%%
+%% JAIR Submission — uses ACM acmart class in manuscript (review) mode
+%% To compile: use the JAIR Overleaf template at
+%%   https://www.overleaf.com/read/hycbzkdksrzz#8106d4
+%% Copy the project, then replace sample-jair.tex with this file
+%% and add references.bib
+%%
+\documentclass[manuscript,screen,review]{acmart}
+
+%% Disable ACM-specific metadata not needed for JAIR submission
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\pagestyle{plain}
+
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{multirow}
+
+\begin{document}
+
+\title{Characterizing LLM Scientific Concept Generation: A Multi-Dimensional Measurement Study}
+
+\author{Jalil Ahmadpour}
+\orcid{0009-0008-4721-0271}
+\affiliation{%
+  \institution{Independent Researcher}
+}
+\email{jalilahmadpour@gmail.com}
+
+\begin{abstract}
+Large Language Models (LLMs) can generate text describing scientific concepts, but the characteristics of these outputs remain poorly understood. We present a multi-dimensional characterization framework analyzing 6,703 outputs from five models (GPT-4.1, GPT-5.2, o4-mini, Claude Sonnet~4.5, Claude Opus~4.5) across five scientific domains. Rather than making claims about creativity or novelty, we measure five independent dimensions: coherence, domain relevance, lexical profile, structural properties, and semantic position using four sentence embedding models spanning 2020--2024. After quality filtering (99.4\% coherence, 99.9\% domain relevance pass rates), we find that outputs exhibit graduate-level readability (median Flesch-Kincaid grade 16.0) and occupy semantic positions at the 82nd percentile of calibration distributions. All 39 metrics differ significantly across models (Kruskal-Wallis, $p < 0.05$), with structural properties showing the largest effects ($\varepsilon^2 = 0.34$--$0.49$) and semantic position showing medium effects ($\varepsilon^2 = 0.02$--$0.09$). Dunn's post-hoc tests with Bonferroni correction confirm that all model pairs differ significantly on the top structural metrics (10/10 pairs, $p < 0.05$). Cross-model embedding consistency is moderate (Spearman $\rho = 0.39$--$0.67$). This work provides calibrated measurements and validated methodology for future research without making interpretive claims about novelty.
+\end{abstract}
+
+\keywords{large language models, scientific concept generation, sentence embeddings, multi-dimensional characterization, computational creativity, text analysis}
+
+\maketitle
+
+\section{Introduction}
+
+\subsection{Motivation}
+
+Large Language Models have demonstrated remarkable capabilities in generating text across diverse domains, including descriptions of scientific concepts that may or may not correspond to established knowledge. While prior work has explored LLM outputs in creative and scientific contexts~\cite{si2024ideas,franceschelli2023creativity,stevenson2022gpt3}, attempts to assess whether such outputs constitute genuine novelty rest on assumptions that have not been adequately validated---most critically, that semantic distance in embedding space serves as a reliable proxy for conceptual novelty.
+
+\subsection{The Measurement Problem}
+
+Embedding-based evaluation of text novelty relies on the assumption that greater distance from known concepts implies greater novelty. This assumption is problematic for several reasons. First, embedding models are optimized for semantic similarity, not novelty detection, and high distance may indicate incoherence, off-topic generation, or stylistic variation rather than conceptual innovation~\cite{ethayarajh2019contextual,cai2021isotropy}. Second, different embedding models produce different distance distributions, making absolute thresholds arbitrary~\cite{muennighoff2023mteb}. Third, single-metric dependency provides no convergent validity. These issues parallel broader concerns in computational creativity assessment about the gap between operational measures and theoretical constructs~\cite{boden2004creative,wiggins2006framework}.
+
+\subsection{Research Questions}
+
+We address three research questions:
+
+\textbf{RQ1:} How do LLM-generated scientific concept descriptions differ across models on structural, lexical, and semantic dimensions?
+
+\textbf{RQ2:} How do prompt framing and temperature settings affect output characteristics?
+
+\textbf{RQ3:} How consistent are semantic position measurements across different embedding models?
+
+\subsection{Approach and Contributions}
+
+We propose a \textit{characterization} approach rather than an \textit{evaluation} approach, asking: ``What are the measurable characteristics of LLM-generated scientific concept descriptions?'' rather than making claims about creativity. Our contributions are: (1)~a multi-dimensional characterization framework with 39 metrics across five dimensions; (2)~coherence and domain relevance filtering methodology; (3)~cross-model embedding validation showing moderate model dependency; and (4)~calibrated measurements across five models, five domains, three prompt types, and multiple temperature settings.
+
+
+\section{Related Work}
+
+\subsection{LLM Evaluation}
+
+Evaluation of LLM outputs spans a range of methodologies, from human evaluation~\cite{clark2021human} to automated benchmarks such as HELM~\cite{liang2022helm} and MMLU~\cite{hendrycks2021mmlu}. For open-ended generation tasks, evaluation frameworks include both reference-based metrics (BLEU, ROUGE) and reference-free approaches using LLMs as judges~\cite{zheng2023judging}. However, evaluating \textit{conceptual} generation---where the output purports to describe a scientific idea---poses unique challenges that standard methods do not address.
+
+\subsection{Computational Creativity}
+
+The computational creativity literature provides theoretical frameworks for assessing creative outputs, including Boden's distinction between combinational, exploratory, and transformational creativity~\cite{boden2004creative}, Colton's creative tripod framework~\cite{colton2008creativity}, and Wiggins' formalization of creative search spaces~\cite{wiggins2006framework}. The Consensual Assessment Technique~\cite{amabile1982social} remains the gold standard for human creativity evaluation. Recent work has applied creativity frameworks to LLM outputs~\cite{franceschelli2023creativity,stevenson2022gpt3,guzik2023originality}, but the gap between theoretical creativity constructs and operationalizable measurements remains substantial.
+
+\subsection{Sentence Embeddings}
+
+Sentence embedding models have become standard tools for measuring semantic similarity~\cite{reimers2019sentencebert,reimers2020multilingual}. The evolution from models like Sentence-BERT to modern architectures including BGE~\cite{xiao2024cpack}, Nomic Embed~\cite{nussbaum2024nomic}, and GTE~\cite{li2023gte} has improved representation quality but also introduced model-dependent variation in distance distributions. Our use of four models spanning 2020--2024 directly addresses this limitation.
+
+\subsection{LLM Concept Generation}
+
+Several studies have explored LLM capabilities in scientific ideation~\cite{si2024ideas,wang2023scientific,yang2024llm}. These typically assess output quality through expert evaluation or embedding distance from known concepts. A common limitation is the conflation of embedding distance with novelty without controlling for text quality, style, or domain relevance. Our multi-dimensional approach addresses these confounds.
+
+
+\section{Methodology}
+
+\subsection{Data Collection}
+
+\subsubsection{Models}
+
+We collected outputs from five state-of-the-art LLMs representing both standard and reasoning-oriented architectures (Table~\ref{tab:models}).
+
+\begin{table}[t]
+\caption{Models used for generation. Record counts reflect totals after quality filtering.}
+\label{tab:models}
+\begin{tabular}{llllr}
+\toprule
+Model & Type & Vendor & Temperature & Records \\
+\midrule
+GPT-4.1 & Standard & OpenAI & 0.7, 1.0, 1.3 & 2,219 \\
+Claude Sonnet 4.5 & Standard & Anthropic & 0.7, 1.0 & 1,498 \\
+Claude Opus 4.5 & Standard & Anthropic & 0.7, 1.0 & 1,487 \\
+GPT-5.2 & Reasoning & OpenAI & Default & 750 \\
+o4-mini & Reasoning & OpenAI & Default & 749 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Standard models support explicit temperature control; reasoning models do not support temperature parameters and were run at their default settings. The unbalanced temperature design reflects genuine API constraints.
+
+\subsubsection{Domains and Calibration}
+
+Five scientific domains were selected: physics, biology, mathematics, philosophy, and economics. Each domain was represented by 31 calibration concepts: 20 control concepts (well-established ideas), 6 known concepts, and 5 novel concepts (recently proposed), totaling 155 calibration concepts. Expanded descriptions of 300--500 tokens per concept were used for embedding calibration.
+
+\subsubsection{Prompt Design}
+
+Three prompt types were designed: \textbf{direct invention} (instructs the model to create a new concept), \textbf{discovery framing} (describes a concept as if it were a discovery), and \textbf{theoretical framework} (proposes a framework for an open problem). Each combination of model, domain, prompt type, and temperature yielded 50 independent generations. Full prompt texts are available in the supplementary materials. The generation run spanned January 3--6, 2026, producing 6,770 raw outputs.
+
+\subsection{Quality Filtering}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig1_pipeline.png}
+\caption{Analysis pipeline overview. Records are filtered for coherence and domain relevance before multi-dimensional characterization across 39 metrics.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsubsection{Coherence Filtering}
+
+All outputs were filtered using two metrics. \textbf{Perplexity} was computed using GPT-2~\cite{radford2019language}, with outputs exceeding 100 flagged. \textbf{Semantic consistency} was measured as mean pairwise cosine similarity of sentence embeddings, with outputs below 0.15 flagged. The threshold of 0.15 was set after pilot analysis revealed that long, multi-topic scientific descriptions naturally exhibit lower inter-sentence similarity; a threshold of 0.30 rejected 69\% of outputs including visually coherent text. Grammar checking via LanguageTool was attempted but excluded due to systematic failures (96\% error rate). Of 6,770 raw generations, 6,710 passed coherence filtering (99.4\% pass rate).
+
+\subsubsection{Domain Relevance Filtering}
+
+Coherent outputs were filtered using keyword density (curated domain-specific term lists) and zero-shot classification (DeBERTa-v3-base fine-tuned on NLI~\cite{he2021deberta}). An output passed if either its keyword density exceeded 0.5\% or the classifier's entailment score exceeded 0.3. Of 6,710 coherent outputs, 6,703 passed (99.9\%). All seven failures occurred in economics.
+
+\subsection{Multi-Dimensional Characterization}
+
+Each filtered output was characterized across five dimensions comprising 39 metrics (complete definitions in Appendix~\ref{app:metrics}).
+
+\textbf{Dimension~1---Coherence:} Perplexity and semantic consistency (retained from filtering as continuous metrics).
+
+\textbf{Dimension~2---Domain Relevance:} Domain keyword density and core keyword hit count.
+
+\textbf{Dimension~3---Lexical Profile:} Six metrics: type-token ratio, out-of-vocabulary rate, vocabulary overlap with calibration descriptions, technical term density, hapax legomena ratio, and average syllables per word.
+
+\textbf{Dimension~4---Structural Properties:} Six metrics: average sentence length, sentence count, paragraph count, Flesch-Kincaid grade, Flesch reading ease, and definition structure density.
+
+\textbf{Dimension~5---Semantic Position:} For each of four embedding models (Table~\ref{tab:embeddings}): cosine and Euclidean distance to domain centroid, nearest calibration concept distance, average distance to all calibration concepts, percentile rank in calibration distribution, and in-distribution flag. Cross-model consistency: mean, standard deviation, and range of percentile ranks.
+
+\begin{table}[t]
+\caption{Sentence embedding models for semantic position analysis.}
+\label{tab:embeddings}
+\begin{tabular}{llll}
+\toprule
+Name & Year & Model ID & Dims \\
+\midrule
+mpnet-2020 & 2020 & all-mpnet-base-v2 & 768 \\
+bge-2023 & 2023 & bge-large-en-v1.5 & 1024 \\
+nomic-2024 & 2024 & nomic-embed-text-v1.5 & 768 \\
+gte-2024 & 2024 & gte-large-en-v1.5 & 1024 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Statistical Approach}
+
+All analyses are descriptive. Cross-condition comparisons use the Kruskal-Wallis $H$ test~\cite{kruskal1952ranks}. We report effect sizes as epsilon-squared ($\varepsilon^2 = H / (N - 1)$), interpreted as small ($\leq 0.01$), medium ($0.01$--$0.14$), or large ($\geq 0.14$)~\cite{tomczak2014effect}. Post-hoc pairwise comparisons use Dunn's test with Bonferroni correction~\cite{dunn1964multiple}. We emphasize effect magnitudes over $p$-values, as the large sample size ($N = 6{,}703$) provides power to detect trivially small effects.
+
+
+\section{Results}
+
+\subsection{Data Overview}
+
+Of 6,770 raw generations, 20 were empty or failed, 6,710 passed coherence filtering (99.4\%), and 6,703 passed domain relevance filtering (99.9\%).
+
+\subsection{Overall Characterization}
+
+Table~\ref{tab:overall} presents key metrics. Outputs exhibit graduate-level readability (median FK grade 16.0), moderate lexical diversity (TTR 0.525), and a 20.6\% out-of-vocabulary rate reflecting heavy use of technical terminology. The cross-model mean percentile of 82.3 indicates outputs occupy the outer portions of calibration distributions.
+
+\begin{table}[t]
+\caption{Overall distribution of key metrics ($N = 6{,}703$).}
+\label{tab:overall}
+\begin{tabular}{lrrrrr}
+\toprule
+Metric & Median & Mean & SD & P5 & P95 \\
+\midrule
+Perplexity & 37.3 & 38.7 & 14.6 & 17.2 & 67.1 \\
+Semantic consistency & 0.268 & 0.275 & 0.060 & 0.188 & 0.384 \\
+Type-token ratio & 0.525 & 0.522 & 0.101 & 0.341 & 0.689 \\
+OOV rate & 0.206 & 0.207 & 0.047 & 0.128 & 0.285 \\
+Technical term density & 0.337 & 0.335 & 0.066 & 0.216 & 0.438 \\
+Vocab.\ overlap & 0.220 & 0.223 & 0.041 & 0.157 & 0.294 \\
+Avg sentence length & 13.2 & 13.6 & 4.4 & 7.0 & 21.5 \\
+FK grade & 16.0 & 15.9 & 3.4 & 9.4 & 21.2 \\
+Centroid dist.\ (mpnet) & 0.524 & 0.533 & 0.099 & 0.381 & 0.712 \\
+Centroid dist.\ (bge) & 0.214 & 0.218 & 0.029 & 0.179 & 0.273 \\
+Centroid dist.\ (nomic) & 0.199 & 0.205 & 0.033 & 0.161 & 0.271 \\
+Centroid dist.\ (gte) & 0.272 & 0.279 & 0.043 & 0.221 & 0.361 \\
+Cross-model pct.\ mean & 82.3 & 81.1 & 11.5 & 60.5 & 99.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Variation by Model (RQ1)}
+
+All 39 metrics show statistically significant differences across models ($p < 0.05$). Effect sizes reveal that the largest cross-model differences are in structural properties: paragraph count ($\varepsilon^2 = 0.49$, large), semantic consistency ($\varepsilon^2 = 0.35$, large), average sentence length ($\varepsilon^2 = 0.34$, large), and sentence count ($\varepsilon^2 = 0.32$, large). Semantic position metrics show medium effects ($\varepsilon^2 = 0.02$--$0.09$). Table~\ref{tab:bymodel} presents medians with effect sizes; Figure~\ref{fig:models} visualizes key distributions.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig2_model_comparison.png}
+\caption{Key metric distributions by model (median $\pm$ IQR). Structural metrics show the largest cross-model variation.}
+\label{fig:models}
+\end{figure}
+
+\begin{table}[t]
+\caption{Median metric values by model with effect sizes.}
+\label{tab:bymodel}
+\small
+\begin{tabular}{lrrrrrrl}
+\toprule
+Metric & Opus & Sonnet & GPT-4.1 & GPT-5.2 & o4-mini & $\varepsilon^2$ & Size \\
+\midrule
+Paragraph count & 49 & 27 & 20 & 46 & 8 & 0.49 & L \\
+Sem.\ consistency & 0.236 & 0.266 & 0.320 & 0.240 & 0.249 & 0.35 & L \\
+Avg sent.\ length & 11.7 & 12.3 & 16.6 & 8.0 & 13.7 & 0.34 & L \\
+Sentence count & 91 & 54 & 35 & 83 & 39 & 0.32 & L \\
+FK grade & 15.1 & 16.5 & 17.3 & 13.7 & 15.1 & 0.18 & L \\
+TTR & 0.458 & 0.542 & 0.541 & 0.508 & 0.570 & 0.11 & M \\
+Tech.\ density & 0.328 & 0.361 & 0.342 & 0.328 & 0.299 & 0.09 & M \\
+Centroid (gte) & 0.262 & 0.263 & 0.289 & 0.249 & 0.292 & 0.09 & M \\
+Cross-model pct. & 82.3 & 82.3 & 83.1 & 76.6 & 85.5 & 0.04 & S \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Claude Opus~4.5 produces the most extensive outputs (median 91 sentences, 49 paragraphs), while o4-mini produces the most compact (8 paragraphs). GPT-4.1 generates the longest sentences (16.6 words) and highest semantic consistency (0.320). GPT-5.2 shows the smallest semantic distances (cross-model percentile 76.6). The structural effect sizes (0.32--0.49) are 4--25$\times$ larger than semantic position effects (0.02--0.09), indicating that models differ far more in how they organize text than in what semantic territory they occupy.
+
+Dunn's post-hoc tests with Bonferroni correction confirm that these differences are not driven by a single outlier model. For paragraph count ($\varepsilon^2 = 0.49$), all 10 pairwise comparisons are statistically significant ($p < 0.05$ adjusted). The same holds for semantic consistency (10/10) and average sentence length (10/10). For sentence count, 9 of 10 pairs differ significantly. These results demonstrate genuine systematic differences between all five models.
+
+\subsection{Variation by Prompt Type (RQ2)}
+
+Discovery framing produces the most distinctive outputs: fewer but longer sentences (29 at 15.7 words each), higher lexical diversity (TTR 0.575), and notably smaller semantic distances (cross-model percentile 77.4). Direct invention produces semantically more distant outputs (percentile 86.3). Eleven of 39 metrics show large prompt-type effects ($\varepsilon^2 \geq 0.14$). Figure~\ref{fig:prompts} illustrates these differences. Dunn's post-hoc tests show all three pairwise comparisons are significant for the top metrics, except for hapax legomena ratio where direct invention and theoretical framework do not differ significantly ($p = 1.0$ adjusted), confirming that discovery framing is the primary driver.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig5_prompt_comparison.png}
+\caption{Output characteristics by prompt type. Discovery framing produces more academic, prose-like text; direct invention produces the most semantically distant outputs.}
+\label{fig:prompts}
+\end{figure}
+
+\subsection{Temperature Effects (RQ2)}
+
+Temperature effects are reported with the caveat that only GPT-4.1 provides the full three-temperature range.
+
+Temperature produces largely monotonic effects: perplexity doubles from $t=0.7$ to $t=1.3$ (32.3 to 65.0, $\varepsilon^2 = 0.23$), readability becomes extremely complex (Flesch reading ease drops from 4.6 to $-6.9$), and lexical diversity increases substantially (TTR from 0.498 to 0.599). Figure~\ref{fig:temperature} shows these trends. Post-hoc tests confirm that all six pairwise temperature comparisons are significant for perplexity, hapax legomena ratio, and Flesch-Kincaid grade.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig3_temperature_effects.png}
+\caption{Temperature effects on output characteristics. Higher temperature produces monotonically more complex, diverse, and perplexing text.}
+\label{fig:temperature}
+\end{figure}
+
+\subsection{Variation by Domain}
+
+Biology shows the highest technical term density (median 0.399), followed by economics (0.365) and physics (0.333). Mathematics shows the lowest (0.288), reflecting its reliance on symbolic notation not captured by syllable-based measures. Mathematics also exhibits the lowest type-token ratio (0.432), consistent with more repetitive formal vocabulary.
+
+\subsection{Cross-Model Embedding Consistency (RQ3)}
+
+Pairwise Spearman rank correlations of centroid distance rankings range from 0.387 (bge-2023 vs.\ gte-2024) to 0.668 (mpnet-2020 vs.\ nomic-2024), as shown in Figure~\ref{fig:consistency}. The mean per-record percentile standard deviation is 14.8, meaning percentile ranks vary by approximately $\pm 15$ points across models. This moderate consistency suggests that roughly half the variance in semantic position rankings is model-specific.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\columnwidth]{figures/fig4_embedding_consistency.png}
+\caption{Cross-model embedding consistency. Pairwise Spearman $\rho$ of centroid distance rankings. BGE-2023 shows the weakest agreement with other models.}
+\label{fig:consistency}
+\end{figure}
+
+\subsection{Effect Size Summary}
+
+Across all grouping factors, 5 of 39 metrics show large model effects ($\varepsilon^2 \geq 0.14$), 16 show medium, and 18 show small. For prompt type, 11 metrics show large effects. For temperature, 4 show large effects. Figure~\ref{fig:effects} provides an overview. Structural properties are most sensitive to model choice, lexical and semantic properties to prompt framing, and perplexity-related metrics to temperature.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig6_effect_sizes.png}
+\caption{Effect sizes ($\varepsilon^2$) for key metrics across three grouping factors. Dashed lines indicate medium (0.06) and large (0.14) thresholds.}
+\label{fig:effects}
+\end{figure}
+
+
+\section{Discussion}
+
+\subsection{Summary of Findings}
+
+Our analysis reveals that LLM-generated scientific concept descriptions are coherent (99.4\%), domain-relevant (99.9\%), and exhibit graduate-level readability. Addressing our research questions: (RQ1)~Models differ most in structural properties with effect sizes 4--25$\times$ larger than for semantic position. (RQ2)~Discovery framing produces more academic text closer to known concepts; temperature effects are monotonic and powerful. (RQ3)~Cross-model embedding consistency is moderate ($\rho = 0.39$--$0.67$).
+
+\subsection{Implications}
+
+Three implications emerge. First, prior work focusing exclusively on semantic distance was measuring a relatively small part of the variation---structural differences dominate. Second, the moderate embedding consistency means that claims about semantic position based on a single model are unreliable. Third, the strong prompt-type effects suggest that apparent differences in model ``creativity'' may partially reflect prompt sensitivity.
+
+\subsection{What the Data Does Not Show}
+
+These measurements do not demonstrate that any LLM generates \textit{novel} or \textit{creative} scientific concepts. Semantic distance is influenced by writing style, vocabulary choice, and text organization, and cannot be interpreted as novelty without additional validation.
+
+\subsection{Limitations}
+
+\textbf{Unbalanced temperature design.} Temperature analyses rely heavily on GPT-4.1, partially confounding temperature with model-specific effects.
+
+\textbf{Grammar metric exclusion.} The planned three-metric coherence filter was reduced to two due to LanguageTool failures.
+
+\textbf{Calibration set size.} Thirty-one concepts per domain provide a limited basis for centroid estimation in 768--1024 dimensional space.
+
+\textbf{Threshold sensitivity.} The semantic consistency threshold was lowered from 0.30 to 0.15 based on pilot analysis, representing a researcher degree of freedom.
+
+\textbf{Text preprocessing.} Regex-based sentence splitting may introduce systematic bias if models produce different formatting styles.
+
+
+\section{Conclusion}
+
+We have presented a multi-dimensional characterization of 6,703 LLM-generated scientific concept descriptions from five models across five domains, measuring 39 metrics across five dimensions with post-hoc pairwise comparisons confirming systematic differences across all model pairs. Our key findings are: (1)~structural variation between models dominates semantic variation by 4--25$\times$ in effect size; (2)~prompt framing systematically shifts output characteristics; (3)~temperature effects are monotonic and powerful; and (4)~semantic position measurements are moderately model-dependent ($\rho = 0.39$--$0.67$). By separating measurement from interpretation, we provide a rigorous empirical foundation for future research on LLM conceptual generation.
+
+
+\section*{Data Availability}
+
+The complete dataset, all analysis scripts (Stages 1--8), and the full enriched JSONL with all 39 metrics are available at \url{https://github.com/jalilahmadpour/llm-creativity-study}.
+
+\section*{Ethics Statement}
+
+This study involves no human participants. All data was generated by commercial LLM APIs. We note that characterization of LLM concept generation capabilities has potential dual-use implications; we mitigate this by focusing on characterization methodology rather than optimization of novelty-appearing outputs.
+
+\section*{Conflict of Interest}
+
+The author declares no conflicts of interest. No funding or support was received from OpenAI or Anthropic.
+
+\section*{Acknowledgments}
+
+The author acknowledges the computational costs of API-based generation and embedding computation. Total API costs were approximately \$70 USD.
+
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+
+\appendix
+
+\section{Complete Metric Definitions}
+\label{app:metrics}
+
+\begin{table*}[t]
+\caption{Complete list of 39 characterization metrics across five dimensions.}
+\label{tab:metrics}
+\small
+\begin{tabular}{llll}
+\toprule
+Dim. & Metric & Definition & Interpretation \\
+\midrule
+D1 & Perplexity & GPT-2 cross-entropy (exponentiated) & Lower = more coherent \\
+D1 & Semantic consistency & Mean pairwise cosine sim of sentences & Higher = more consistent \\
+D2 & Keyword density & Domain terms / total words $\times$ 100 & Higher = more domain-specific \\
+D2 & Core keyword hits & Count of high-precision domain terms & Higher = more domain-specific \\
+D3 & Type-token ratio & Unique words / total words & Higher = more diverse \\
+D3 & OOV rate & Non-dictionary words / total words & Higher = more technical \\
+D3 & Vocabulary overlap & Shared tokens with calibration / unique words & Higher = more overlap \\
+D3 & Technical density & 3+ syllable words / total words & Higher = more complex \\
+D3 & Hapax ratio & Once-occurring words / unique words & Higher = less repetitive \\
+D3 & Avg syllables & Mean syllables per word & Higher = more complex vocab \\
+D4 & Avg sentence length & Mean words per sentence & Higher = more complex syntax \\
+D4 & Sentence count & Total sentences & Higher = longer output \\
+D4 & Paragraph count & Total paragraphs & Higher = more structured \\
+D4 & FK grade & Flesch-Kincaid grade level & Higher = harder to read \\
+D4 & FK ease & Flesch reading ease score & Lower = harder to read \\
+D4 & Definition density & Definitional sentences / total & Higher = more definitional \\
+D5 & Centroid dist.\ (cos) & Cosine dist.\ to domain centroid & Higher = further \\
+D5 & Centroid dist.\ (euc) & Euclidean dist.\ to domain centroid & Higher = further \\
+D5 & Nearest known dist. & Cosine dist.\ to closest calibration & Higher = less similar \\
+D5 & Avg dist.\ to known & Mean cosine dist.\ to all calibration & Higher = less similar \\
+D5 & Percentile in known & Rank in calibration distance dist. & Higher = more distant \\
+D5 & Cross-model pct.\ mean & Mean percentile across 4 models & --- \\
+D5 & Cross-model pct.\ std & SD of percentile across 4 models & Higher = less consistent \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+%% JAIR Reproducibility Checklist — MANDATORY
+%% Fill Yes/No/N/A for each item
+\section{Reproducibility Checklist}
+\label{app:checklist}
+
+\begin{enumerate}
+\item For all authors\ldots
+\begin{enumerate}
+\item Do the main claims made in the abstract and introduction accurately reflect the paper's contributions and scope? \textbf{Yes}
+\item Did you describe the limitations of your work? \textbf{Yes} (Section~5.4)
+\item Did you discuss any potential negative societal impacts of your work? \textbf{Yes} (Ethics Statement)
+\item Have you read the ethics review guidelines and ensured that your paper conforms to them? \textbf{Yes}
+\end{enumerate}
+
+\item If you are including theoretical results\ldots
+\begin{enumerate}
+\item Did you state the full set of assumptions of all theoretical results? \textbf{N/A}
+\item Did you include complete proofs of all theoretical results? \textbf{N/A}
+\end{enumerate}
+
+\item If you ran experiments\ldots
+\begin{enumerate}
+\item Did you include the code, data, and instructions needed to reproduce the main experimental results? \textbf{Yes} (GitHub repository)
+\item Did you specify all the training details? \textbf{Yes} (Section~3)
+\item Did you report error bars? \textbf{Yes} (IQR in tables, SD reported)
+\item Did you include the total amount of compute and the type of resources used? \textbf{Yes} (Acknowledgments)
+\item Did you report the number of parameters in the models used? \textbf{Yes} (Table~2)
+\end{enumerate}
+
+\item If you are using existing assets (e.g., code, data, models)\ldots
+\begin{enumerate}
+\item Did you cite the creators of assets you used? \textbf{Yes}
+\item Did you mention the license of the assets? \textbf{Yes} (MIT license for repository)
+\item Did you include any new assets either in the supplemental material or as a URL? \textbf{Yes}
+\item Did you discuss whether and how consent was obtained from people whose data you're using/curating? \textbf{N/A} (no human participant data)
+\item Did you discuss whether the data you are using/curating contains personally identifiable information or offensive content? \textbf{N/A}
+\end{enumerate}
+\end{enumerate}
+
+\end{document}

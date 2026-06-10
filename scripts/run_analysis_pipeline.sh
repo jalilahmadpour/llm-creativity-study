@@ -97,6 +97,38 @@ python3 "$SCRIPTS_DIR/08_posthoc_tests.py" \
     --input with_semantic.jsonl \
     --output-dir results/
 
+# ─── Stage 9: Centroid Robustness (revision) ───────────────────────
+echo ""
+echo "━━━ [Stage 9] Centroid Robustness ━━━"
+python3 "$SCRIPTS_DIR/09_centroid_robustness.py" \
+    --embeddings-dir embeddings/ \
+    --semantic-jsonl with_semantic.jsonl \
+    --output results/robustness_report.json \
+    --n-bootstrap 1000 --leave-out 6 --seed 42
+
+# ─── Stage 10: Threshold Sensitivity (revision) ────────────────────
+echo ""
+echo "━━━ [Stage 10] Threshold Sensitivity ━━━"
+python3 "$SCRIPTS_DIR/10_threshold_sensitivity.py" \
+    --semantic-jsonl with_semantic.jsonl \
+    --output results/threshold_sensitivity.json \
+    --thresholds 0.10 0.15 0.20 0.25 0.30
+
+# ─── Stage 11: Temperature Correlations (revision) ─────────────────
+echo ""
+echo "━━━ [Stage 11] Temperature Correlations ━━━"
+python3 "$SCRIPTS_DIR/11_temperature_correlation.py" \
+    --semantic-jsonl with_semantic.jsonl \
+    --output results/temperature_correlations.json \
+    --model gpt-4.1
+
+# ─── Stage 12: Embedding-Dimension Consistency (revision) ──────────
+echo ""
+echo "━━━ [Stage 12] Embedding-Dimension Consistency ━━━"
+python3 "$SCRIPTS_DIR/12_dimension_consistency.py" \
+    --semantic-report embeddings/semantic_report.json \
+    --output results/dimension_consistency.json
+
 echo ""
 echo "═══════════════════════════════════════════════════════════"
 echo "  PIPELINE COMPLETE"
@@ -109,6 +141,10 @@ echo "    results/posthoc_by_prompt_type.json"
 echo "    results/posthoc_by_temperature.json"
 echo "    embeddings/semantic_report.json"
 echo "    domain/domain_report.json"
+echo "    results/robustness_report.json        (Stage 9)"
+echo "    results/threshold_sensitivity.json     (Stage 10)"
+echo "    results/temperature_correlations.json  (Stage 11)"
+echo "    results/dimension_consistency.json     (Stage 12)"
 echo ""
 echo "  Full enriched data:"
 echo "    with_semantic.jsonl (39 metrics per record)"
